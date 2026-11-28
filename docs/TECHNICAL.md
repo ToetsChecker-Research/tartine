@@ -184,6 +184,35 @@ Resumable: the model, the optimizer and the position in the lr schedule are
 stored in the checkpoint. The runbook for the rented GPU is in
 [`scripts/cloud/README.md`](../scripts/cloud/README.md).
 
+### More than one GPU
+
+`train.py` runs on several GPUs through `torchrun` or Slurm (`srun`), with two
+modes:
+
+| `--verdeling` | what each GPU holds | when |
+|---|---|---|
+| `ddp` (default) | the whole model, its own part of the batch | up to about 0.5B |
+| `fsdp` | a slice of the weights, gradients and optimizer state (FSDP2, one unit per block) | from about 1.5B, where AdamW in fp32 no longer fits on a 64 GB GPU |
+
+Under FSDP the weights are gathered in bf16 and the gradients summed in fp32.
+Checkpoints stay ordinary full state dicts, so export and finetuning read them
+without FSDP. Each rank keeps its own data generator state in the checkpoint,
+so a resumed run does not repeat windows. On SIGTERM (which Slurm sends before
+the time limit with `--signal=TERM@300`) the run writes `laatste.pt` and the
+next job resumes from it. `--vocab-veelvoud 128` pads the vocabulary for new
+runs so the output projection is aligned.
+
+Tested so far with two ranks on a CPU (gloo): training, resuming, and loading
+an FSDP checkpoint into a plain model with identical validation loss. Not yet
+tested on AMD hardware. The Slurm script for LUMI-G is
+[`scripts/lumi/train.sbatch`](../scripts/lumi/train.sbatch); the lines marked
+`VERIFIEER` need checking on the system itself.
+
+```bash
+sbatch --nodes=4 --time=12:00:00 scripts/lumi/train.sbatch \
+    --preset 1.5B --verdeling fsdp --vocab-veelvoud 128 --naam boterham-1.5B
+```
+
 ### Finetuning
 
 `finetune.py`. What it does and why:
@@ -531,6 +560,10 @@ model needs to become fluent rather than encyclopedic.
 | `tiny` | 21.7M | 9.4M | 6 | 384 |
 | `lite` | 100.1M | 75.5M | 12 | 768 |
 | `base` | 488.3M | 447.4M | 26 | 1280 |
+| `1.5B` | 1.48B | 1.42B | 32 | 2048 |
+| `3B` | 2.84B | 2.75B | 40 | 2560 |
+
+The `1.5B` and `3B` presets are untrained and meant for `--verdeling fsdp`.
 
 Architecture: pre-norm RMSNorm, grouped-query attention, RoPE, SwiGLU, tied
 embeddings, QK-norm and z-loss. See [`src/model.py`](../src/model.py).

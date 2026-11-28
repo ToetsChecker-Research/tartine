@@ -521,6 +521,16 @@ PRESETS: dict[str, dict] = {
     "base": dict(hidden_size=1280, intermediate_size=3456, num_hidden_layers=26,
                  num_attention_heads=20, num_key_value_heads=4,
                  max_position_embeddings=2048, rope_theta=100000.0, name="boterham-0.5B"),
+
+    # Voor de proef op LUMI. Breedte en diepte volgen de gangbare verhouding
+    # (kopdimensie 128, SwiGLU ~8/3 x breedte afgerond op 128). Alleen met
+    # --verdeling fsdp: AdamW in fp32 past bij deze groottes niet meer op een GCD.
+    "1.5B": dict(hidden_size=2048, intermediate_size=5504, num_hidden_layers=32,
+                 num_attention_heads=16, num_key_value_heads=4,
+                 max_position_embeddings=4096, rope_theta=500000.0, name="boterham-1.5B"),
+    "3B": dict(hidden_size=2560, intermediate_size=6912, num_hidden_layers=40,
+               num_attention_heads=20, num_key_value_heads=4,
+               max_position_embeddings=4096, rope_theta=500000.0, name="boterham-3B"),
 }
 
 

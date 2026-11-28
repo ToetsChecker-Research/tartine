@@ -3,3 +3,4 @@
 # meteen: `set -euo pipefail` wordt dan `pipefail\r` en bash noemt dat een
 # onbekende optie. Gemeten 20-09-2026 op de eerste gehuurde kaart.
 *.sh text eol=lf
+*.sbatch text eol=lf

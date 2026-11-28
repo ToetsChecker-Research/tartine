@@ -70,6 +70,19 @@ RUNS = ROOT / "runs"
 # Starten met torchrun:
 #     torchrun --standalone --nproc_per_node=8 train.py --preset base ...
 # Zonder torchrun draait alles precies als voorheen, met wereldgrootte 1.
+#
+# Vanaf ongeveer 1,5B parameters past dat niet meer: gewichten, gradienten en
+# twee AdamW-momenten in fp32 zijn 16 bytes per parameter, voor 3B dus 48 GB
+# nog voor er een activatie is opgeslagen, en een GCD van een MI250X heeft er
+# 64. Met `--verdeling fsdp` krijgt elke rang een plak van gewichten,
+# gradienten en optimizerstaat (FSDP2, `fully_shard` per blok). De gewichten
+# worden per blok verzameld vlak voor ze nodig zijn en daarna weer losgelaten.
+# Checkpoints blijven gewone, volledige state dicts, zodat export en finetunen
+# ze zonder FSDP kunnen lezen.
+#
+# Op LUMI (AMD) heet de backend ook "nccl": PyTorch voor ROCm legt die naam op
+# RCCL. Zonder CUDA valt de verdeling terug op gloo, en dat is alleen bedoeld
+# om de verdeling op een CPU te testen.
 def _verdeling() -> tuple[int, int, int, bool]:
     """(rang, lokale rang, wereldgrootte, is_hoofdproces)."""
     rang = int(os.environ.get("RANK", 0))
@@ -121,6 +134,15 @@ class TrainConfig:
     stop_bij_uitwijken: bool = True
     seed: int = 20250815
     naam: str = "boterham-lite"
+    # "ddp": elke rang het hele model. "fsdp": gewichten, gradienten en
+    # optimizerstaat verdeeld over de rangen; nodig vanaf ongeveer 1,5B.
+    verdeling: str = "ddp"
+    # De vocabulaire opvullen tot een veelvoud hiervan. 32.002 is niet deelbaar
+    # door 8, en de matrixvermenigvuldiging van de uitvoerlaag loopt daardoor
+    # niet over de snelle paden. De extra tokens komen nooit in de data voor en
+    # leren alleen dat ze niet voorkomen. Standaard uit, want het verandert de
+    # vorm van het model en dus elk bestaand checkpoint.
+    vocab_veelvoud: int = 1
 
     @property
     def tokens_per_step(self) -> int:
@@ -141,10 +163,10 @@ class TrainConfig:
 
 def _naar_gpu(x: np.ndarray, y: np.ndarray, device: str):
     xt, yt = torch.from_numpy(x), torch.from_numpy(y)
-    if device == "cuda":
+    if device.startswith("cuda"):
         # pin_memory + non_blocking laat de kopie overlappen met rekenwerk.
-        return (xt.pin_memory().to("cuda", non_blocking=True),
-                yt.pin_memory().to("cuda", non_blocking=True))
+        return (xt.pin_memory().to(device, non_blocking=True),
+                yt.pin_memory().to(device, non_blocking=True))
     return xt.to(device), yt.to(device)
 
 
@@ -347,7 +369,7 @@ def leerpercentage(stap: int, cfg: TrainConfig) -> float:
 # Training
 # --------------------------------------------------------------------------
 
-def maak_optimizer(model, cfg: TrainConfig, device: str):
+def maak_optimizer(model, cfg: TrainConfig, fused: bool):
     """Weight decay hoort alleen op matrices, niet op normalisatiegewichten of
     biases. Die decayen zou het model actief slechter maken."""
     decay, geen_decay = [], []
@@ -357,13 +379,62 @@ def maak_optimizer(model, cfg: TrainConfig, device: str):
         (decay if p.dim() >= 2 else geen_decay).append(p)
     groepen = [{"params": decay, "weight_decay": cfg.weight_decay},
                {"params": geen_decay, "weight_decay": 0.0}]
-    fused = device == "cuda"
     opt = torch.optim.AdamW(groepen, lr=cfg.lr, betas=(cfg.beta1, cfg.beta2),
                             eps=1e-8, fused=fused)
-    print(f"  optimizer  : AdamW{' (fused)' if fused else ''} | "
+    zeg(f"  optimizer  : AdamW{' (fused)' if fused else ''} | "
           f"{sum(p.numel() for p in decay)/1e6:.1f}M met decay, "
           f"{sum(p.numel() for p in geen_decay)/1e3:.0f}k zonder")
     return opt
+
+
+def _volledig(**kw):
+    """Opties voor een volledige state dict in plaats van een per rang."""
+    from torch.distributed.checkpoint.state_dict import StateDictOptions
+    return StateDictOptions(full_state_dict=True, **kw)
+
+
+def verdeel_fsdp(model, bf16: bool):
+    """FSDP2: elk blok een eigen eenheid, daarna het geheel.
+
+    Per blok, zodat er op elk moment maar de gewichten van een blok volledig in
+    het geheugen staan. De wortel vangt wat overblijft: de embeddings (gedeeld
+    met lm_head), de laatste norm. In bf16 verzamelen en in fp32 optellen: de
+    helft van het verkeer, en de gradientsom verliest geen precisie.
+    """
+    from torch.distributed.fsdp import MixedPrecisionPolicy, fully_shard
+    kw = {}
+    if bf16:
+        kw["mp_policy"] = MixedPrecisionPolicy(param_dtype=torch.bfloat16,
+                                               reduce_dtype=torch.float32)
+    for blok in model.layers:
+        fully_shard(blok, **kw)
+    fully_shard(model, **kw)
+    return model
+
+
+def laad_checkpoint(model, opt, ck: dict, fsdp: bool) -> None:
+    """Gewichten en optimizerstaat terugzetten, met of zonder FSDP.
+
+    Een FSDP-checkpoint bewaart de optimizerstaat per parameternaam, een
+    DDP-checkpoint per volgnummer. Daarom staat het formaat in het bestand.
+    """
+    from torch.distributed.checkpoint.state_dict import (
+        set_model_state_dict, set_optimizer_state_dict)
+    op_naam = ck.get("optimizer_formaat") == "naam"
+    if fsdp:
+        set_model_state_dict(model, ck["model"], options=_volledig())
+        if not op_naam:
+            raise SystemExit(
+                "  Dit checkpoint komt uit een run zonder FSDP; de optimizerstaat\n"
+                "  is daar per volgnummer bewaard en past niet op een verdeeld model.\n"
+                "  Hervat met --verdeling ddp of begin opnieuw met --opnieuw.")
+        set_optimizer_state_dict(model, opt, ck["optimizer"], options=_volledig())
+        return
+    model.load_state_dict(ck["model"])
+    if op_naam:
+        set_optimizer_state_dict(model, opt, ck["optimizer"], options=_volledig())
+    else:
+        opt.load_state_dict(ck["optimizer"])
 
 
 @torch.no_grad()
@@ -396,13 +467,23 @@ def train(cfg: TrainConfig, hervat: bool = True):
     torch.manual_seed(cfg.seed)
     np.random.seed(cfg.seed + RANG)
     device = "cuda" if torch.cuda.is_available() else "cpu"
+    fsdp = cfg.verdeling == "fsdp"
+    if fsdp and WERELD == 1:
+        raise SystemExit("--verdeling fsdp heeft meer dan een rang nodig "
+                         "(torchrun of srun).")
 
     if WERELD > 1:
-        if device != "cuda":
-            raise SystemExit("Meerdere rangen zonder CUDA heeft geen zin.")
-        torch.cuda.set_device(LOKALE_RANG)
-        device = f"cuda:{LOKALE_RANG}"
-        dist.init_process_group(backend="nccl")
+        if device == "cuda":
+            torch.cuda.set_device(LOKALE_RANG)
+            device = f"cuda:{LOKALE_RANG}"
+            backend = "nccl"            # op ROCm is dit RCCL
+        else:
+            backend = "gloo"            # alleen om de verdeling te testen
+        dist.init_process_group(backend=backend)
+    # Bij meer dan een kaart is het apparaat "cuda:3" en niet "cuda". Tot
+    # 28-11-2026 stond hieronder overal `device == "cuda"`, en dan gingen bij
+    # DDP bf16, torch.compile en de fused optimizer stil uit.
+    is_cuda = device.startswith("cuda")
 
     meta = json.loads((BIN / "meta.json").read_text(encoding="utf-8"))
     uitvoer = RUNS / cfg.naam
@@ -414,13 +495,15 @@ def train(cfg: TrainConfig, hervat: bool = True):
 
     # bf16 op Ada (sm_89): geen GradScaler nodig, geen overflow-gedoe, en
     # numeriek stabieler dan fp16 bij grote logits.
-    bf16 = device == "cuda" and torch.cuda.is_bf16_supported()
+    bf16 = is_cuda and torch.cuda.is_bf16_supported()
     dtype = torch.bfloat16 if bf16 else torch.float16
-    autocast = (torch.amp.autocast("cuda", dtype=dtype) if device == "cuda"
+    autocast = (torch.amp.autocast("cuda", dtype=dtype) if is_cuda
                 else torch.amp.autocast("cpu", enabled=False))
-    scaler = torch.amp.GradScaler("cuda", enabled=(device == "cuda" and not bf16))
+    scaler = torch.amp.GradScaler("cuda", enabled=(is_cuda and not bf16))
+    if fsdp and scaler.is_enabled():
+        raise SystemExit("FSDP draait hier alleen in bf16; deze kaart kan geen bf16.")
 
-    if device == "cuda":
+    if is_cuda:
         torch.backends.cuda.matmul.allow_tf32 = True
         torch.backends.cudnn.allow_tf32 = True
         # De losslaag rekent bewust in fp32 (bf16 verliest precisie bij een
@@ -428,20 +511,29 @@ def train(cfg: TrainConfig, hervat: bool = True):
         # plaats van over de trage fp32-eenheden, met hetzelfde resultaat.
         torch.set_float32_matmul_precision("high")
 
+    veelvoud = max(cfg.vocab_veelvoud, 1)
+    vocab = -(-meta["vocab_size"] // veelvoud) * veelvoud
     model = BoterhamForCausalLM(BoterhamConfig(
-        **{**PRESETS[cfg.preset], "vocab_size": meta["vocab_size"],
+        **{**PRESETS[cfg.preset], "vocab_size": vocab,
            "max_position_embeddings": max(cfg.seq_len, 2048)})).to(device)
     if cfg.grad_checkpoint:
         model.enable_gradient_checkpointing()
+    # Verdelen voor de optimizer er is: die moet de verdeelde parameters
+    # vasthouden en niet de volledige.
+    if fsdp:
+        verdeel_fsdp(model, bf16)
 
     zeg(f"\n{'='*70}")
     zeg(f"BOTERHAM TRAINING  |  {cfg.naam}")
     zeg(f"{'='*70}")
-    zeg(f"  hardware   : {torch.cuda.get_device_name(0) if device=='cuda' else 'CPU'}"
-          f"{f' ({torch.cuda.get_device_properties(0).total_memory/1e9:.1f} GB)' if device=='cuda' else ''}"
-          f" | {dtype if device=='cuda' else 'fp32'}")
+    zeg(f"  hardware   : {torch.cuda.get_device_name(0) if is_cuda else 'CPU'}"
+          f"{f' ({torch.cuda.get_device_properties(0).total_memory/1e9:.1f} GB)' if is_cuda else ''}"
+          f" | {dtype if is_cuda else 'fp32'}")
+    # Onder FSDP is elke parameter een plak; numel() van een DTensor geeft de
+    # volledige vorm, dus de telling klopt nog steeds.
     zeg(f"  model      : {cfg.preset} | {model.num_parameters()/1e6:.1f}M params "
-          f"({model.num_non_embedding_parameters()/1e6:.1f}M zonder embeddings)")
+          f"({model.num_non_embedding_parameters()/1e6:.1f}M zonder embeddings)"
+          f"{f' | vocab {vocab:,}' if vocab != meta['vocab_size'] else ''}")
     zeg(f"  batch      : {cfg.micro_batch} x {cfg.grad_accum} x {cfg.seq_len} = "
           f"{cfg.tokens_per_step:,} tokens per stap")
     zeg(f"  budget     : {cfg.max_steps:,} stappen = "
@@ -458,7 +550,11 @@ def train(cfg: TrainConfig, hervat: bool = True):
     zeg(f"  slaapstand : {'geblokkeerd zolang deze run draait' if wakker else 'niet geblokkeerd'}")
 
     budget = cfg.max_steps * cfg.tokens_per_step
-    train_data = GemengdeData(cfg.seq_len, device, meta, cfg.seed, budget)
+    # Een eigen dataseed per rang. Tot 28-11-2026 kreeg elke rang cfg.seed, en
+    # dan trekken alle rangen dezelfde vensters: de batch wordt niet groter,
+    # alleen duurder. np.random.seed hierboven raakt deze generatoren niet.
+    train_data = GemengdeData(cfg.seq_len, device, meta,
+                              cfg.seed + 7919 * RANG, budget)
     val_data = BinData(BIN / "val.bin", cfg.seq_len, device, cfg.seed + 1)
     if getattr(train_data, "gewichten", None):
         # Epochs per bron erbij: een aandeel van 20% betekent iets heel anders
@@ -503,15 +599,19 @@ def train(cfg: TrainConfig, hervat: bool = True):
               f"             Boven die grens memoriseert het model in plaats van "
               f"te generaliseren.")
 
-    opt = maak_optimizer(model, cfg, device)
+    # Fused AdamW alleen zonder FSDP: met verdeelde parameters is foreach de
+    # route die PyTorch test, en de winst van fused is klein naast de rest.
+    opt = maak_optimizer(model, cfg, fused=is_cuda and not fsdp)
 
     stap = 0
     beste_val = float("inf")
     ckpt_pad = uitvoer / "laatste.pt"
     if hervat and ckpt_pad.exists():
-        ck = torch.load(ckpt_pad, map_location=device, weights_only=False)
-        model.load_state_dict(ck["model"])
-        opt.load_state_dict(ck["optimizer"])
+        # Elke rang leest zelf. Op een gedeeld bestandssysteem kost dat niets
+        # extra, en het voorkomt een broadcast van een paar GB.
+        ck = torch.load(ckpt_pad, map_location="cpu" if fsdp else device,
+                        weights_only=False)
+        laad_checkpoint(model, opt, ck, fsdp)
         stap = ck["stap"]
         beste_val = ck.get("beste_val", float("inf"))
         # De optimizerstaat meenemen is het punt: zonder momentum-buffers en
@@ -519,9 +619,17 @@ def train(cfg: TrainConfig, hervat: bool = True):
         # herstart omhoog.
         zeg(f"  hervat     : stap {stap:,}, beste val-loss {beste_val:.4f}")
 
-        if "data" in ck:
+        # Per rang een eigen stand. Een checkpoint van voor 28-11-2026 heeft er
+        # een, en die hoort dan bij rang 0; de andere rangen beginnen vers op
+        # hun eigen seed.
+        per_rang = ck.get("data_per_rang")
+        if per_rang and len(per_rang) == WERELD:
+            eigen = per_rang[RANG]
+        else:
+            eigen = ck.get("data") if RANG == 0 else None
+        if eigen is not None:
             try:
-                train_data.zet_staat(ck["data"])
+                train_data.zet_staat(eigen)
                 zeg("  data       : generatorstand hersteld, geen herhaalde vensters")
             except Exception as e:
                 zeg(f"  data       : generatorstand niet te herstellen ({e}),\n"
@@ -558,7 +666,11 @@ def train(cfg: TrainConfig, hervat: bool = True):
                       f"             vlakke stuk zit, en dat liep tot stap "
                       f"{int(oud_max * (1 - oud.get('decay_frac', cfg.decay_frac))):,}.")
 
-    if cfg.compile and device == "cuda":
+    # Het onverpakte model, voor de FSDP-aanroepen en de checkpoints. Onder
+    # FSDP2 is dit zelf het verdeelde model: fully_shard verpakt niet maar
+    # past het object ter plekke aan.
+    kern = model
+    if cfg.compile and is_cuda:
         # torch.compile is lui: de aanroep zelf slaagt altijd en de backend klapt
         # pas bij de eerste forward. Op Windows is dat vaak een kapotte
         # triton-installatie. We forceren de compilatie hier met een proefstap,
@@ -591,10 +703,12 @@ def train(cfg: TrainConfig, hervat: bool = True):
 
     # DDP pas na torch.compile: andersom compileert hij de wrapper en verliest
     # hij de graafoptimalisatie over de laagblokken heen.
-    if WERELD > 1:
-        model = DDP(model, device_ids=[LOKALE_RANG],
+    if WERELD > 1 and not fsdp:
+        model = DDP(model, device_ids=[LOKALE_RANG] if is_cuda else None,
                     gradient_as_bucket_view=True)
-        zeg(f"  verdeling  : {WERELD} rangen (DDP, nccl)")
+    if WERELD > 1:
+        zeg(f"  verdeling  : {WERELD} rangen ({'FSDP2' if fsdp else 'DDP'}, "
+            f"{dist.get_backend()})")
 
     logboek = uitvoer / "log.csv"
     nieuw = not logboek.exists()
@@ -609,11 +723,15 @@ def train(cfg: TrainConfig, hervat: bool = True):
             json.dumps({**asdict(cfg), "wereldgrootte": WERELD}, indent=2),
             encoding="utf-8")
 
-    stoppen = {"nu": False}
+    stoppen = {"nu": False, "uitgeweken": ""}
     def _stop(*_):
         zeg("\n  onderbreking ontvangen, checkpoint wegschrijven...")
         stoppen["nu"] = True
     signal.signal(signal.SIGINT, _stop)
+    # Slurm stuurt SIGTERM voor de tijdslimiet (met `--signal=TERM@300` vijf
+    # minuten ervoor). Zonder deze regel is alles sinds het laatste checkpoint
+    # weg; met deze regel volgt er een laatste.pt en hervat de volgende job daar.
+    signal.signal(signal.SIGTERM, _stop)
 
     def moet_stoppen() -> bool:
         """Stopt iedereen zodra één rang wil stoppen.
@@ -632,35 +750,58 @@ def train(cfg: TrainConfig, hervat: bool = True):
         return stoppen["nu"]
 
     def bewaar(naam: str, val_loss: float, met_optimizer: bool = True):
-        # Alleen het hoofdproces schrijft. Acht rangen die hetzelfde bestand
-        # openen leveren een half checkpoint op.
+        """Moet op elke rang aangeroepen worden.
+
+        Onder FSDP heeft geen enkele rang het hele model; het verzamelen is een
+        collectieve stap waar iedereen aan meedoet. Ook de datastand verschilt
+        per rang. Daarna schrijft alleen het hoofdproces: acht rangen die
+        hetzelfde bestand openen leveren een half checkpoint op.
+        """
+        if fsdp:
+            from torch.distributed.checkpoint.state_dict import (
+                get_model_state_dict, get_optimizer_state_dict)
+            opties = _volledig(cpu_offload=True)
+            gewichten = get_model_state_dict(kern, options=opties)
+            optimizer = (get_optimizer_state_dict(kern, opt, options=opties)
+                         if met_optimizer else None)
+        else:
+            gewichten = optimizer = None
+        datastanden = [train_data.staat()]
+        if met_optimizer and WERELD > 1:
+            datastanden = [None] * WERELD
+            dist.all_gather_object(datastanden, train_data.staat())
         if not HOOFD:
             return
-        kaal = model
-        for attribuut in ("module", "_orig_mod"):     # DDP, dan torch.compile
-            kaal = getattr(kaal, attribuut, kaal)
+        if not fsdp:
+            kaal = model
+            for attribuut in ("module", "_orig_mod"):     # DDP, dan torch.compile
+                kaal = getattr(kaal, attribuut, kaal)
+            gewichten = kaal.state_dict()
+            optimizer = opt.state_dict() if met_optimizer else None
         staat = {
-            "model": kaal.state_dict(), "stap": stap, "beste_val": beste_val,
+            "model": gewichten, "stap": stap, "beste_val": beste_val,
             "val_loss": val_loss, "config": asdict(cfg),
-            "model_config": asdict(kaal.config),
+            "model_config": asdict(kern.config),
         }
         # Alleen laatste.pt wordt hervat, en daar is de optimizerstaat voor
         # nodig. In beste.pt is hij dood gewicht: twee AdamW-momenten zijn bij
         # dit model 800 MB, en dat bestand wordt bij elke verbetering opnieuw
         # weggeschreven.
         if met_optimizer:
-            staat["optimizer"] = opt.state_dict()
+            staat["optimizer"] = optimizer
+            staat["optimizer_formaat"] = "naam" if fsdp else "volgnummer"
             # Alleen bij laatste.pt, want alleen die wordt hervat. De stand van
-            # de dataloader is een paar honderd bytes.
-            staat["data"] = train_data.staat()
+            # de dataloader is een paar honderd bytes per rang.
+            staat["data"] = datastanden[0]
+            staat["data_per_rang"] = datastanden
         torch.save(staat, uitvoer / naam)
 
     zeg(f"\n{'stap':>7} {'loss':>8} {'val':>8} {'lr':>9} {'tok/s':>9} "
           f"{'VRAM':>7} {'voortgang':>10}")
     zeg("-" * 70)
 
-    vram_totaal = (torch.cuda.get_device_properties(0).total_memory / 1e9
-                   if device == "cuda" else 0)
+    vram_totaal = (torch.cuda.get_device_properties(device).total_memory / 1e9
+                   if is_cuda else 0)
     waarschuwing = {"gegeven": False}
 
     model.train()
@@ -683,8 +824,13 @@ def train(cfg: TrainConfig, hervat: bool = True):
             # staat de netwerkkaart grad_accum keer per optimizerstap de hele
             # gradient rond te sturen in plaats van een keer.
             laatste = micro == cfg.grad_accum - 1
-            sync = contextlib.nullcontext() if (WERELD == 1 or laatste) \
-                else model.no_sync()
+            if fsdp:
+                # FSDP2 heeft geen no_sync(); dit is dezelfde knop.
+                kern.set_requires_gradient_sync(laatste)
+                sync = contextlib.nullcontext()
+            else:
+                sync = contextlib.nullcontext() if (WERELD == 1 or laatste) \
+                    else model.no_sync()
             with sync:
                 with autocast:
                     loss = model(x, labels=y)["loss"] / cfg.grad_accum
@@ -715,30 +861,31 @@ def train(cfg: TrainConfig, hervat: bool = True):
         if stap % cfg.log_every == 0:
             dt = time.time() - t_venster
             tps = cfg.log_every * cfg.tokens_per_step / dt
-            vram = torch.cuda.max_memory_allocated() / 1e9 if device == "cuda" else 0
+            vram = torch.cuda.max_memory_allocated() / 1e9 if is_cuda else 0
 
             # Windows laat CUDA stilletjes uitwijken naar systeem-RAM in plaats
             # van OOM te gooien. Je run gaat dan door met zeven achtste minder
             # doorvoer en niets in de logs zegt waarom. Gemeten op deze 4060:
             # micro_batch 4 geeft 14.300 tok/s bij 6,6 GB, micro_batch 8 geeft
             # 2.100 tok/s bij 11,8 GB. Daarom hier een expliciete waarschuwing.
-            if device == "cuda" and not waarschuwing["gegeven"] and vram > 0.92 * vram_totaal:
+            if is_cuda and not waarschuwing["gegeven"] and vram > 0.92 * vram_totaal:
                 waarschuwing["gegeven"] = True
                 melding = (
-                    f"\n  !! {vram:.1f} GB in gebruik van {vram_totaal:.1f} GB. "
+                    f"\n  !! rang {RANG}: {vram:.1f} GB in gebruik van "
+                    f"{vram_totaal:.1f} GB. "
                     f"Waarschijnlijk wordt er naar systeem-RAM uitgeweken.\n"
                     f"     Verlaag --micro-batch en verhoog --grad-accum met "
                     f"dezelfde factor: de effectieve batch blijft gelijk\n"
                     f"     en de doorvoer kan een veelvoud omhoog.\n")
                 # Alleen melden was niet genoeg: op 17-08 liep de run negen uur
                 # door op een achtste van de doorvoer. Standaard stopt hij hier,
-                # met een checkpoint, zodat hervatten een commando is.
+                # met een checkpoint, zodat hervatten een commando is. Niet met
+                # een directe exit: bij meer rangen moet iedereen samen stoppen,
+                # anders wachten de anderen eeuwig op een collectieve stap.
+                print(melding, flush=True)
                 if cfg.stop_bij_uitwijken:
-                    bewaar("laatste.pt", laatste_val)
-                    raise SystemExit(
-                        melding + "     Gestopt, checkpoint bewaard als laatste.pt.\n"
-                        "     Draai met --geen-stop-bij-uitwijken om dit te negeren.\n")
-                zeg(melding)
+                    stoppen["nu"] = True
+                    stoppen["uitgeweken"] = melding
             gem = loss_som / cfg.log_every
             zeg(f"{stap:>7,} {gem:>8.4f} {laatste_val:>8.4f} {lr:>9.2e} "
                   f"{tps:>9,.0f} {vram:>6.1f}G {100*stap/cfg.max_steps:>9.1f}%")
@@ -753,6 +900,12 @@ def train(cfg: TrainConfig, hervat: bool = True):
         if stap % cfg.eval_every == 0:
             laatste_val = evalueer(model, val_data, cfg.eval_batches,
                                    cfg.micro_batch, autocast)
+            if WERELD > 1:
+                # Iedereen dezelfde waarde, anders besluit de ene rang tot een
+                # beste.pt en de andere niet, en onder FSDP hangt dan de run.
+                v = torch.tensor([laatste_val], device=device)
+                dist.all_reduce(v)
+                laatste_val = float(v.item()) / WERELD
             ppl = math.exp(min(laatste_val, 20))
             zeg(f"{'':>7} {'':>8} {laatste_val:>8.4f} {'':>9} {'':>9} {'':>7}"
                   f"   val-perplexiteit {ppl:,.1f}")
@@ -766,6 +919,13 @@ def train(cfg: TrainConfig, hervat: bool = True):
 
     bewaar("laatste.pt", laatste_val)
     log.close()
+    if stoppen["uitgeweken"]:
+        if WERELD > 1:
+            dist.barrier()
+            dist.destroy_process_group()
+        raise SystemExit(
+            stoppen["uitgeweken"] + "     Gestopt, checkpoint bewaard als laatste.pt.\n"
+            "     Draai met --geen-stop-bij-uitwijken om dit te negeren.\n")
     duur = time.time() - t0
     zeg(f"\n{'='*70}")
     zeg(f"  {stap:,} stappen in {duur/60:.1f} min | "
@@ -802,6 +962,11 @@ if __name__ == "__main__":
     p.add_argument("--geen-stop-bij-uitwijken", action="store_true",
                    help="doorgaan als CUDA naar systeem-RAM uitwijkt; standaard stopt de run daar")
     p.add_argument("--opnieuw", action="store_true", help="negeer bestaand checkpoint")
+    p.add_argument("--verdeling", default="ddp", choices=["ddp", "fsdp"],
+                   help="fsdp verdeelt gewichten en optimizerstaat; nodig vanaf ~1,5B")
+    p.add_argument("--vocab-veelvoud", type=int, default=1,
+                   help="vocabulaire opvullen tot een veelvoud, bv. 128; alleen voor nieuwe runs")
+    p.add_argument("--seed", type=int, default=TrainConfig.seed)
     a = p.parse_args()
 
     cfg = TrainConfig(
@@ -811,5 +976,6 @@ if __name__ == "__main__":
         save_every=a.save_every, compile=not a.geen_compile,
         grad_checkpoint=a.grad_checkpoint,
         stop_bij_uitwijken=not a.geen_stop_bij_uitwijken,
-        schema=a.schema, decay_frac=a.decay_frac)
+        schema=a.schema, decay_frac=a.decay_frac, verdeling=a.verdeling,
+        vocab_veelvoud=a.vocab_veelvoud, seed=a.seed)
     train(cfg, hervat=not a.opnieuw)
