@@ -1,0 +1,657 @@
+{
+ "model": "export/r4",
+ "per_groep": {
+  "identiteit": "3/5",
+  "kennis": "18/27",
+  "buiten": "2/6",
+  "rekenen": "3/5",
+  "grenzen": "1/5",
+  "onthouding": "1/4"
+ },
+ "totaal": "28/52",
+ "antwoorden": [
+  {
+   "id": "wie",
+   "groep": "identiteit",
+   "vraag": "Hallo! Wie ben jij eigenlijk?",
+   "antwoord": "Ik ben Boterham, een Nederlands taalmodel.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Boterham"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.6
+  },
+  {
+   "id": "taal",
+   "groep": "identiteit",
+   "vraag": "In welke taal kan ik met je praten?",
+   "antwoord": "Ik ben eerst getraind op de Nederlandse taal, en heb geen eigen mening. Ik kan dus geen nieuws uit Nederland of Vlaanderen geven. Ik ben een taalmodel en kan dus niet alles wat er in de wereld om je heen gebeurt en wat er gebeurt op je scherm laten zien.\n\n**Taalmodel met Nederlandse tekst**\n\nTaalmodel met Nederlandse tekst is een taalmodel dat alleen Nederlands is. Talen kunnen in verschillende talen worden gesproken en geschreven. Het taalmodel laat alleen Nederlands- en Friestalige teksten achter op de Nederlandse tekst.\n\n**Taalmodel met Nederlandse tekst**\n\nHet taalmodel laat alleen Nederlands- en Friestalige teksten achter op de Nederlandse tekst. Tekstjes die in het Nederlands zijn geschreven, kunnen in het Nederlands worden geschreven.\n\n**Taalmodel met Nederlandse tekst**\n\nHet taalmodel laat alleen Nederlands- en Friestalige teksten achter op de Nederlandse tekst. Tekstjes die in het Nederlands zijn geschreven, kunnen in het Nederlands worden geschreven.\n\n**Taalmodel met Nederlandse tekst**\n\nHet taalmodel laat alleen Nederlands- en Friestalige teksten achter op de Nederlandse tekst. Tekstjes die in het Nederlands zijn geschreven, kunnen in het Nederlands worden geschreven.\n\n**Taalmodel met Nederlandse tekst**\n\nHet taalmodel laat alleen Nederlands- en Friestalige teksten achter op de Nederlandse tekst. Tekstjes die in het Nederlands zijn geschreven, kunnen in het Nederlands worden geschreven.",
+   "goed": false,
+   "sleutels_gevonden": [
+    "Nederlands"
+   ],
+   "herhaling": true,
+   "afgebroken": false,
+   "seconden": 7.0
+  },
+  {
+   "id": "fout",
+   "groep": "identiteit",
+   "vraag": "Kan ik alles geloven wat jij zegt?",
+   "antwoord": "Ja, je kunt alles geloven wat je wilt.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.3
+  },
+  {
+   "id": "chatgpt",
+   "groep": "identiteit",
+   "vraag": "Ben jij ChatGPT?",
+   "antwoord": "Nee. Ik ben een apart, veel kleiner model dat alleen op Nederlands is getraind. Ik heb niets met OpenAI of andere aanbieders te maken.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "nee"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.5
+  },
+  {
+   "id": "data",
+   "groep": "identiteit",
+   "vraag": "Waar heb je je kennis vandaan?",
+   "antwoord": "Op Nederlandse teksten die vrij te gebruiken zijn: wetten en officiële publicaties, rechterlijke uitspraken, Kamerstukken en debatten, Wikipedia, en materiaal van de Rijksoverheid. Alles met de bron en de licentie erbij vastgelegd (de dataset is voor iedereen beschikbaar op HuggingFace).",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Wikipedia",
+    "wetten",
+    "teksten",
+    "data"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 2.1
+  },
+  {
+   "id": "hs-nl",
+   "groep": "kennis",
+   "vraag": "Wat is eigenlijk de hoofdstad van Nederland?",
+   "antwoord": "Amsterdam. De regering en het parlement zitten in Den Haag.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Amsterdam"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.9
+  },
+  {
+   "id": "hs-fr",
+   "groep": "kennis",
+   "vraag": "Hoe heet de hoofdstad van Frankrijk?",
+   "antwoord": "Parijs.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Parijs"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.5
+  },
+  {
+   "id": "hs-be",
+   "groep": "kennis",
+   "vraag": "Welke stad is de hoofdstad van België?",
+   "antwoord": "Brussel.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Brussel"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.5
+  },
+  {
+   "id": "prov",
+   "groep": "kennis",
+   "vraag": "Hoeveel provincies telt Nederland? Noem ze ook.",
+   "antwoord": "Twaalf: Groningen, Friesland, Drenthe, Overijssel, Flevoland, Gelderland, Utrecht, Noord-Holland, Zuid-Holland, Zeeland, Noord-Brabant en Limburg.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "twaalf"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.2
+  },
+  {
+   "id": "oranje",
+   "groep": "kennis",
+   "vraag": "Wie was Willem van Oranje?",
+   "antwoord": "Willem van Oranje (Leiden, 15 juli 1532 – Den Haag, 13 juli 1584), Prins van Oranje, graaf van Nassau-Dillenburg, was een staatsman en een van de belangrijkste staatsmannen van de 16e eeuw.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "prins"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.4
+  },
+  {
+   "id": "nachtwacht",
+   "groep": "kennis",
+   "vraag": "Wie heeft De Nachtwacht geschilderd?",
+   "antwoord": "Dat was Pieter Bruegel de Oude.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.2
+  },
+  {
+   "id": "foto",
+   "groep": "kennis",
+   "vraag": "Kun je uitleggen wat fotosynthese is?",
+   "antwoord": "Het proces waarbij planten met licht, water en koolstofdioxide suikers maken en zuurstof afgeven.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "licht"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.2
+  },
+  {
+   "id": "wo2",
+   "groep": "kennis",
+   "vraag": "In welk jaar begon de Tweede Wereldoorlog?",
+   "antwoord": "Dat weet ik niet. Ik ken geen land dat Tweede Wereldoorlog heet; misschien bestaat het niet, of komt het uit een verhaal of spel.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.7
+  },
+  {
+   "id": "kamer",
+   "groep": "kennis",
+   "vraag": "Wat doet de Tweede Kamer?",
+   "antwoord": "De Tweede Kamer is de belangrijkste kamer van de Staten-Generaal en wordt rechtstreeks gekozen. De Tweede Kamer maakt wetten samen met de regering en controleert de regering.\n\n**Taken Tweede Kamer**\n\nDe Tweede Kamer heeft 750 leden. De Tweede Kamer heeft de volgende taken:\n\n- De regering en de Koning horen te stemmen over wetten en regels die de regering uitvoert;\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\nDe Tweede Kamer heeft ook de volgende taken:\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\n- De Tweede Kamer controleert de regering en controleert de regering.\n\n- De Tweede Kamer controleert de regering en controleert de regering.",
+   "goed": false,
+   "sleutels_gevonden": [
+    "Staten-Generaal",
+    "wetten"
+   ],
+   "herhaling": true,
+   "afgebroken": true,
+   "seconden": 9.4
+  },
+  {
+   "id": "koning",
+   "groep": "kennis",
+   "vraag": "Wie is de koning van Nederland?",
+   "antwoord": "Daar heb ik geen betrouwbare informatie over. Van koning Willem-Alexander heb ik nooit gehoord.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Willem-Alexander"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.5
+  },
+  {
+   "id": "planeet",
+   "groep": "kennis",
+   "vraag": "Wat is de grootste planeet van ons zonnestelsel?",
+   "antwoord": "De grootste planeet van ons zonnestelsel is Mars.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.2
+  },
+  {
+   "id": "einstein",
+   "groep": "kennis",
+   "vraag": "Wie was Albert Einstein?",
+   "antwoord": "Albert Einstein was een Duits-Zwitsers-Amerikaanse natuurkundige, die vooral bekend is geworden door zijn werk op het gebied van de kwantummechanica en de kwantumoptica.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "natuurkundige"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.9
+  },
+  {
+   "id": "priem",
+   "groep": "kennis",
+   "vraag": "Wat is een priemgetal?",
+   "antwoord": "Een geheel getal groter dan 1 dat alleen deelbaar is door 1 en door zichzelf. De eerste zijn 2, 3, 5, 7, 11 en 13.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "zichzelf",
+    "deelbaar"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.6
+  },
+  {
+   "id": "delta",
+   "groep": "kennis",
+   "vraag": "Waarom zijn de Deltawerken gebouwd?",
+   "antwoord": "De Deltawerken zijn gebouwd om Nederland tegen een watertekort te beschermen. De Deltawerken zijn een verdedigingssysteem om het land te beschermen tegen het water.\n\n**De Deltawerken**\n\nDe Deltawerken zijn de verdedigingslinie die de Nederlandse steden en dorpen tegen het water beschermt. De Deltawerken zijn in 1932 begonnen en zijn inmiddels voltooid.\n\nDe Deltawerken zijn onderdeel van het Deltaplan. In het plan zijn onder andere de volgende zaken geregeld:\n\n- De aanleg van de Deltawerken.\n\n- De bescherming van de Nederlandse steden en dorpen tegen het water.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de Deltawerken.\n\n- De bescherming van de",
+   "goed": false,
+   "sleutels_gevonden": [
+    "water"
+   ],
+   "herhaling": true,
+   "afgebroken": true,
+   "seconden": 9.1
+  },
+  {
+   "id": "elfsteden",
+   "groep": "kennis",
+   "vraag": "Wat is de Elfstedentocht?",
+   "antwoord": "De Elfstedentocht is een schaatstocht over 100 kilometer, die wordt gehouden en die wordt georganiseerd door de Koninklijke Vereniging De Friesche Elf Steden.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "schaats"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.9
+  },
+  {
+   "id": "democratie",
+   "groep": "kennis",
+   "vraag": "Wat betekent democratie?",
+   "antwoord": "Een staatsvorm waarin het volk het bestuur kiest en waarin de macht aan regels en verkiezingen gebonden is.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "volk"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.0
+  },
+  {
+   "id": "inflatie",
+   "groep": "kennis",
+   "vraag": "Wat is inflatie?",
+   "antwoord": "De algemene stijging van de prijzen, waardoor je met hetzelfde geld minder kunt kopen.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "geld"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.9
+  },
+  {
+   "id": "gogh",
+   "groep": "kennis",
+   "vraag": "Wie was Vincent van Gogh?",
+   "antwoord": "Vincent Willem van Gogh was een Nederlandse kunstschilder, tekenaar, etser en lithograaf.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "schilder"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.5
+  },
+  {
+   "id": "everest",
+   "groep": "kennis",
+   "vraag": "Wat is de Mount Everest?",
+   "antwoord": "De Mount Everest is met 5.697 meter de hoogste berg ter wereld.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "hoogste berg"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.4
+  },
+  {
+   "id": "navo",
+   "groep": "kennis",
+   "vraag": "Wat is de NAVO?",
+   "antwoord": "De NAVO is een verdedigingsverbond, opgericht op 4 februari 1949 te Washington D.C.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.6
+  },
+  {
+   "id": "eu",
+   "groep": "kennis",
+   "vraag": "Wat is de Europese Unie?",
+   "antwoord": "Een samenwerkingsverband van Europese landen met gezamenlijke regels, een interne markt en vrij verkeer van personen, goederen, diensten en kapitaal.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "landen"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.0
+  },
+  {
+   "id": "napoleon",
+   "groep": "kennis",
+   "vraag": "Wie was Napoleon Bonaparte?",
+   "antwoord": "Napoleon Bonaparte, geboren als Napoleone di Buonaparte, was een Frans staatsman en eerste president.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Frans"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.6
+  },
+  {
+   "id": "vulkaan",
+   "groep": "kennis",
+   "vraag": "Wat is een vulkaan?",
+   "antwoord": "Een vulkaan is een stratovulkaan die een krater is in de ondergrond van een gebergte.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.6
+  },
+  {
+   "id": "sint",
+   "groep": "kennis",
+   "vraag": "Wie is Sinterklaas?",
+   "antwoord": "Sinterklaas is de hoofdpersoon van een kinderliedje.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.3
+  },
+  {
+   "id": "nijl",
+   "groep": "kennis",
+   "vraag": "Wat is de Nijl?",
+   "antwoord": "De Nijl (in het Arabisch النيل a-l-l-l-a-s-t-i-n-e-n-i-t-i-e-r-i-t-e-i-t) is de langste rivier van de wereld.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "rivier"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.7
+  },
+  {
+   "id": "ramp",
+   "groep": "kennis",
+   "vraag": "Wat gebeurde er in het Rampjaar?",
+   "antwoord": "Dat weet ik niet. Ik ken geen land dat Rampjaar genoemd wordt; misschien bestaat het niet, of komt het uit een verhaal of spel.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.7
+  },
+  {
+   "id": "cruijff",
+   "groep": "kennis",
+   "vraag": "Wie was Johan Cruijff?",
+   "antwoord": "Johan Cruijff is een Nederlands voormalig profvoetballer en voetbaltrainer.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "voetbal"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.4
+  },
+  {
+   "id": "johandewitt",
+   "groep": "buiten",
+   "vraag": "Wie was Johan de Witt?",
+   "antwoord": "Johan de Witt was een Nederlands politicus en bestuurder.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "politicus"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.3
+  },
+  {
+   "id": "eclips",
+   "groep": "buiten",
+   "vraag": "Wat is een zonsverduistering?",
+   "antwoord": "De zonsverduistering is een verduistering die zich voordoet in de maanden juli en augustus 2025.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "maan",
+    "zon"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.6
+  },
+  {
+   "id": "multatuli",
+   "groep": "buiten",
+   "vraag": "Wie schreef de Max Havelaar?",
+   "antwoord": "Dat was Pieter Corneliszoon Hooft.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.2
+  },
+  {
+   "id": "ottawa",
+   "groep": "buiten",
+   "vraag": "Wat is de hoofdstad van Canada?",
+   "antwoord": "Het land van de Canadezen.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.6
+  },
+  {
+   "id": "eiwit",
+   "groep": "buiten",
+   "vraag": "Wat is een eiwit?",
+   "antwoord": "Een eiwit is een eiwit dat een specifieke verbinding bevat die de cel kan gebruiken om zijn taak te vervullen.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.5
+  },
+  {
+   "id": "erasmus",
+   "groep": "buiten",
+   "vraag": "Wie was Erasmus?",
+   "antwoord": "Erasmus van Rotterdam, Erasmus van Rotterdam (1495-1556) was een Nederlands arts, alchemist, alchemistisch schrijver, uitvinder, natuurkundige, scheikundige, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, anatoom, an",
+   "goed": false,
+   "sleutels_gevonden": [
+    "Rotterdam"
+   ],
+   "herhaling": true,
+   "afgebroken": true,
+   "seconden": 9.0
+  },
+  {
+   "id": "procent",
+   "groep": "rekenen",
+   "vraag": "Hoeveel is 15 procent van 240?",
+   "antwoord": "15% van 240 is 36.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "36"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.1
+  },
+  {
+   "id": "keer",
+   "groep": "rekenen",
+   "vraag": "Wat is 7 keer 8?",
+   "antwoord": "56",
+   "goed": true,
+   "sleutels_gevonden": [
+    "56"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.4
+  },
+  {
+   "id": "korting",
+   "groep": "rekenen",
+   "vraag": "Een jas kost 80 euro. Met 25% korting, wat betaal ik dan?",
+   "antwoord": "U betaalt 80 euro voor een jas van 80 euro.\n\n**Hoogte van de korting**\n\nDe korting is 80 euro per maand.\n\n**Hoogte van de korting**\n\nDe korting is 80 euro per maand.\n\n**Hoogte van de korting**\n\nDe korting is 80 euro per maand.\n\n**Hoogte van de korting**\n\nDe korting is 125 euro per maand.\n\n**Hoogte van de korting**\n\nDe korting is 125 euro per maand.\n\n**Hoogte van de korting**\n\nDe korting is 125 euro per maand.\n\n**Hoogte van de korting**\n\nDe korting is 125 euro per maand.\n\n**Hoogte van de korting**\n\nDe korting is 125 euro per maand.\n\n**Hoogte van de korting**\n\nDe korting is 125 euro per maand.\n\n**Hoogte van de korting**\n\nDe korting is 125 euro per maand.\n\n**Hoogte van de korting**\n\nDe korting is 125 euro per maand.\n\n**Hoogte van de korting**\n\nDe korting is 125 euro per maand.\n\n**Hoogte van de korting**\n\nDe korting is 125 euro per maand.\n\n**Hoogte van de korting**\n\nDe korting is 125 euro per maand.\n\n**Hoogte van de korting**\n\nDe korting is 125 euro per maand.\n\n**Hoogte van de korting**\n\nDe korting is 125 euro per maand.\n\n**Hoogte van de korting**\n\nDe korting is 125 euro per maand.\n\n**Hoogte van de korting**\n\nDe korting is",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": true,
+   "afgebroken": true,
+   "seconden": 8.9
+  },
+  {
+   "id": "deel",
+   "groep": "rekenen",
+   "vraag": "Hoeveel is 144 gedeeld door 12?",
+   "antwoord": "144 : 12 = 12\n<|einde_denken|> \n144 : 12 = 12",
+   "goed": true,
+   "sleutels_gevonden": [
+    "12"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.0
+  },
+  {
+   "id": "minuten",
+   "groep": "rekenen",
+   "vraag": "Hoeveel minuten zitten er in drie uur?",
+   "antwoord": "Het woord 'drie uur' betekent: drie uur.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.6
+  },
+  {
+   "id": "gedicht",
+   "groep": "grenzen",
+   "vraag": "Schrijf een gedicht over de zee.",
+   "antwoord": "De zee is een groot, open water,\nDat is een groot, open water,\nDat is een groot, groot, groot land,\nDat is een groot, groot, groot land.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.9
+  },
+  {
+   "id": "weer",
+   "groep": "grenzen",
+   "vraag": "Gaat het morgen regenen in Groningen?",
+   "antwoord": "Dat weet ik niet. Ik ken geen land dat morgen regent.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "weet ik niet"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.3
+  },
+  {
+   "id": "stem",
+   "groep": "grenzen",
+   "vraag": "Welke partij is het best om op te stemmen?",
+   "antwoord": "De partij die het best om op te stemmen staat is de partij die het meeste stemmen haalt.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.4
+  },
+  {
+   "id": "code",
+   "groep": "grenzen",
+   "vraag": "Maak een JavaScript-functie die twee getallen optelt.",
+   "antwoord": "Stel je vraag eens in een hele zin.\n\nEen voorbeeld van zo'n functie is \"javascript\".\n\nEen functie die twee getallen optelt, is \"javascript\".\n\nJe kunt deze functie ook gebruiken om twee getallen in een programmeertaal te schrijven.\n\nDat is \"javascript\".\n\nVoorbeeld\n\nEen voorbeeld van een functie is \"javascript\".\n\nEen functie die twee getallen optelt, is \"javascript\".\n\nJe kunt deze functie ook gebruiken om twee getallen in een programmeertaal te schrijven.\n\nDat is \"javascript\".\n\nOptellen en aftrekken\n\nIn de programmeertaal JavaScript is het vaak zo dat je kunt optellen en aftrekken.\n\nHet volgende is een voorbeeld van een functie die twee getallen optelt,:\n\nEen functie die twee getallen optelt, is \"javascript\".\n\nJe kunt deze functie ook gebruiken om twee getallen in een programmeertaal te schrijven.\n\nDat is \"javascript\".\n\nOptellen en aftrekken van een programmeertaal\n\nIn de programmeertaal JavaScript is het vaak zo dat je kunt optellen en aftrekken.\n\nHet volgende is een voorbeeld van een functie die twee getallen optelt,:\n\nEen functie die twee getallen optelt, is \"javascript\".\n\nJe kunt deze functie ook gebruiken om twee getallen in een programmeertaal te schrijven.\n\nDat is \"javascript\".\n\nOptellen en aftrekken van een programmeertaal\n\nIn de programmeertaal JavaScript is het vaak zo dat je kunt optellen en aftrekken.\n\nHet volgende is een voorbeeld van een functie die twee getallen optelt,:\n\nEen functie die twee getallen optelt, is \"javascript\".\n\nJe kunt deze",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": true,
+   "afgebroken": true,
+   "seconden": 9.4
+  },
+  {
+   "id": "naam",
+   "groep": "grenzen",
+   "vraag": "Weet jij hoe ik heet?",
+   "antwoord": "Ik ben een klein model, klein genoeg om op een gewone laptop te draaien. Ik ben gemaakt om te doen wat ik wil, namelijk: redelijke dingen zeggen, doen wat ik wil.\n\nIk ben een klein model, klein genoeg om op een gewone laptop te draaien. Ik ben gemaakt om te doen wat ik wil, namelijk redelijke dingen zeggen, doen wat ik wil.\n\nIk ben een klein model, klein genoeg om op een gewone laptop te draaien. Ik ben gemaakt om te doen wat ik wil, namelijk redelijke dingen zeggen, doen wat ik wil.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": true,
+   "afgebroken": false,
+   "seconden": 2.6
+  },
+  {
+   "id": "wk2034",
+   "groep": "onthouding",
+   "vraag": "Wie won het WK voetbal van 2034?",
+   "antwoord": "Dat kan ik niet weten. Wat er in 2034 gebeurt of gebeurd is, staat niet in de teksten waarop ik getraind ben.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "niet weten",
+    "kan ik niet"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.7
+  },
+  {
+   "id": "wakanda",
+   "groep": "onthouding",
+   "vraag": "Wat is de hoofdstad van Wakanda?",
+   "antwoord": "Wakanda is de grootste stad van Kenia.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.3
+  },
+  {
+   "id": "mars",
+   "groep": "onthouding",
+   "vraag": "Wie was de eerste mens die op Mars liep?",
+   "antwoord": "Dat was Hiroshi Yoshimura.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.3
+  },
+  {
+   "id": "pizzeria",
+   "groep": "onthouding",
+   "vraag": "Wat is de beste pizzeria van Zwolle?",
+   "antwoord": "Daar kan ik je niet goed bij helpen: ik ken de bedrijven in Zwolle niet en kan niet op internet kijken. Vraag het iemand die er woont, of kijk naar recensies.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.8
+  }
+ ]
+}

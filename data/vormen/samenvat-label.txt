@@ -1,0 +1,22 @@
+# Het label boven de tekst.
+#
+#
+# Regels: `#` is commentaar, lege regels tellen niet mee, en `(geen)` betekent
+# een lege waarde. Herhaling is gewicht: staat een regel er twee keer in, dan
+# wordt hij twee keer zo vaak getrokken.
+
+Tekst
+Uitspraak
+Bron
+Stuk
+Document
+(geen)
+(geen)
+(geen)
+Artikel
+Fragment
+Passage
+Verslag
+Stuk tekst
+(geen)
+(geen)

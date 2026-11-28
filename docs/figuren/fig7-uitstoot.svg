@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="627.067645pt" height="314.940888pt" viewBox="0 0 627.067645 314.940888" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-09T17:59:30.745936</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 314.940888 
+L 627.067645 314.940888 
+L 627.067645 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_2">
+    <path d="M 230.852708 226.899987 
+C 242.567873 217.28586 251.028842 204.280749 255.07104 189.674682 
+C 259.113243 175.068615 258.542293 159.563943 253.436794 145.29473 
+C 248.331295 131.025518 238.936749 118.677922 226.54621 109.951457 
+C 214.155671 101.224993 199.364963 96.539294 184.209879 96.539294 
+L 184.20988 121.537694 
+C 194.212236 121.537694 203.974103 124.630255 212.151859 130.389722 
+C 220.329615 136.149188 226.530015 144.298602 229.899644 153.716282 
+C 233.269274 163.133962 233.6461 173.367046 230.978247 183.00705 
+C 228.310396 192.647054 222.726156 201.230428 214.994147 207.575751 
+z
+" style="fill: #0d3a73; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 112.305535 185.414796 
+C 114.939203 197.751116 120.703822 209.204562 129.042828 218.669336 
+C 137.381834 228.13411 148.017936 235.295483 159.924264 239.462063 
+C 171.830592 243.628638 184.611215 244.661871 197.032227 242.461996 
+C 209.45324 240.262121 221.101604 234.902297 230.852708 226.899987 
+L 214.994147 207.575751 
+C 208.558419 212.857276 200.870498 216.39476 192.67263 217.846677 
+C 184.474762 219.298595 176.03955 218.616661 168.181374 215.866721 
+C 160.323198 213.116779 153.303371 208.390272 147.799627 202.143522 
+C 142.295882 195.896771 138.491234 188.337497 136.753013 180.195526 
+z
+" style="fill: #5598e7; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 171.672293 97.61615 
+C 161.920931 99.30369 152.609914 102.942759 144.298568 108.314757 
+C 135.987219 113.686755 128.845374 120.681916 123.302076 128.880006 
+C 117.758778 137.078096 113.927282 146.311614 112.037773 156.025863 
+C 110.148261 165.74011 110.239345 175.736589 112.305535 185.414796 
+L 136.753013 180.195526 
+C 135.389328 173.807909 135.329212 167.210233 136.576291 160.798829 
+C 137.823366 154.387425 140.352154 148.293303 144.01073 142.882564 
+C 147.669307 137.471825 152.382924 132.855019 157.868415 129.3095 
+C 163.353904 125.763981 169.499175 123.362196 175.935074 122.248419 
+z
+" style="fill: #cde2fb; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 184.209883 96.539294 
+C 182.109702 96.539294 180.010468 96.629283 177.917991 96.809005 
+C 175.825514 96.988728 173.741715 97.258023 171.672293 97.61615 
+L 175.935074 122.248419 
+C 177.300892 122.012055 178.676199 121.834321 180.057234 121.715704 
+C 181.438269 121.597087 182.823763 121.537694 184.209883 121.537694 
+z
+" style="fill: url(#h284e241bac); stroke: #5598e7; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 271.61729 145.062374 
+Q 257.631674 147.137229 243.646058 149.212084 
+" style="fill: none; stroke: #c3c2b7; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #0b0b0b" transform="translate(275.589419 137.267723)">voortrainen (H100)</text>
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #0b0b0b" transform="translate(275.589419 146.21077)">780 g (39%)</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 145.824658 243.275682 
+Q 154.178862 236.120824 162.533065 228.965966 
+" style="fill: none; stroke: #c3c2b7; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #0b0b0b" transform="translate(130.116928 252.13194)">opslag</text>
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #0b0b0b" transform="translate(112.748569 261.11483)">650 g (33%)</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 107.725398 127.975982 
+Q 119.733366 131.63672 131.741335 135.297458 
+" style="fill: none; stroke: #c3c2b7; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #0b0b0b" transform="translate(58.129548 117.241754)">finetunen (L4)</text>
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #0b0b0b" transform="translate(64.407282 126.184801)">511 g (26%)</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 154.553344 92.032626 
+Q 165.95471 100.072256 177.356076 108.111886 
+" style="fill: none; stroke: #c3c2b7; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #0b0b0b" transform="translate(101.039351 78.135054)">finale ronde 4, geschat</text>
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #0b0b0b" transform="translate(144.586226 87.117945)">54 g (3%)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #0b0b0b" x="184.209882" y="167.973039" transform="rotate(-0 184.209882 167.973039)">2,0 kg</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="184.209882" y="186.810191" transform="rotate(-0 184.209882 186.810191)">CO2e</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #0b0b0b" x="184.209882" y="284.027294" transform="rotate(-0 184.209882 284.027294)">Evenveel als ongeveer 19 km autorijden</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4"/>
+   <g id="patch_10">
+    <path d="M 395.6988 166.128749 
+C 395.307345 173.432029 396.0078 180.753012 397.776993 187.849566 
+C 399.546187 194.946119 402.364399 201.739142 406.13842 208.003956 
+C 409.912441 214.26877 414.600191 219.935529 420.046651 224.816842 
+C 425.49311 229.698154 431.637557 233.73959 438.276768 236.80749 
+C 444.915978 239.87539 451.975955 241.93555 459.223183 242.919836 
+C 466.470412 243.904117 473.824103 243.80156 481.041062 242.615538 
+C 488.258021 241.429521 495.257791 239.17327 501.80886 235.921405 
+C 508.359931 232.66954 514.389274 228.458316 519.697481 223.427007 
+C 525.005689 218.395698 529.533586 212.600394 533.131421 206.232764 
+C 536.729255 199.865134 539.35692 192.996158 540.927512 185.853024 
+C 542.498103 178.709889 542.994109 171.372218 542.399126 164.082697 
+C 541.804143 156.793175 540.124811 149.633076 537.416663 142.839178 
+C 534.708516 136.045279 531.001738 129.693334 526.418934 123.993417 
+C 521.83613 118.293501 516.42838 113.309158 510.374544 109.205233 
+C 504.320708 105.101308 497.688266 101.923554 490.696576 99.77707 
+C 483.704886 97.630585 476.431877 96.539294 469.118114 96.539294 
+L 469.118116 121.537694 
+C 473.945199 121.537694 478.745385 122.257946 483.3599 123.674626 
+C 487.974416 125.091306 492.351827 127.188624 496.347359 129.897214 
+C 500.342891 132.605804 503.912006 135.89547 506.936657 139.657415 
+C 509.961307 143.41936 512.40778 147.611644 514.195158 152.095617 
+C 515.982535 156.57959 517.090895 161.305256 517.483583 166.11634 
+C 517.876272 170.927424 517.548908 175.770287 516.512318 180.484756 
+C 515.475727 185.199224 513.741469 189.732748 511.366898 193.935384 
+C 508.992327 198.13802 506.003915 201.962921 502.500498 205.283585 
+C 498.997081 208.604249 495.017714 211.383657 490.694007 213.529888 
+C 486.370302 215.676118 481.750454 217.165244 476.987261 217.948015 
+C 472.224068 218.730789 467.370632 218.798477 462.587461 218.148851 
+C 457.80429 217.499223 453.144705 216.139517 448.762827 214.114703 
+C 444.380948 212.089889 440.325613 209.422542 436.730949 206.200875 
+C 433.136286 202.979209 430.042371 199.239148 427.551517 195.104371 
+C 425.060663 190.969593 423.200643 186.486199 422.032976 181.802473 
+C 420.865308 177.118748 420.403008 172.286899 420.661368 167.466735 
+z
+" style="fill: #0d3a73; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 450.533067 98.92696 
+C 435.451208 102.867202 422.006186 111.503467 412.151281 123.58108 
+C 402.296375 135.658693 396.53312 150.563023 395.6988 166.128749 
+L 420.661368 167.466735 
+C 421.212019 157.193355 425.015768 147.356498 431.520005 139.385273 
+C 438.024243 131.414048 446.897957 125.714113 456.851984 123.113554 
+z
+" style="fill: #5598e7; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 469.118083 96.539294 
+C 465.985545 96.539294 462.856205 96.739492 459.749202 97.138655 
+C 456.6422 97.537818 453.563879 98.135141 450.533067 98.92696 
+L 456.851984 123.113554 
+C 458.85232 122.590953 460.884012 122.19672 462.934634 121.933272 
+C 464.985255 121.669824 467.050619 121.537694 469.118095 121.537694 
+z
+" style="fill: #cde2fb; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 538.010375 224.36075 
+Q 525.492572 219.706722 512.974769 215.052694 
+" style="fill: none; stroke: #c3c2b7; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #0b0b0b" transform="translate(535.88288 232.609012)">voortrainen (H100)</text>
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #0b0b0b" transform="translate(535.88288 241.552058)">1,05 L (76%)</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 397.798374 122.688199 
+Q 408.876586 126.741598 419.954798 130.794996 
+" style="fill: none; stroke: #c3c2b7; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #0b0b0b" transform="translate(371.885951 110.777062)">opslag</text>
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #0b0b0b" transform="translate(350.657436 119.759953)">278 ml (20%)</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 445.052097 92.646952 
+Q 452.502012 100.370915 459.951927 108.094878 
+" style="fill: none; stroke: #c3c2b7; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #0b0b0b" transform="translate(411.069072 78.537228)">finetunen (L4)</text>
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #0b0b0b" transform="translate(421.572588 87.480275)">56 ml (4%)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #0b0b0b" x="469.118118" y="168.009367" transform="rotate(-0 469.118118 168.009367)">1,4 L</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="469.118118" y="186.810191" transform="rotate(-0 469.118118 186.810191)">water</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #0b0b0b" x="469.118118" y="284.027294" transform="rotate(-0 469.118118 284.027294)">Evenveel als ongeveer 10 seconden douchen</text>
+   </g>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start" x="28.8" y="36.573281" transform="rotate(-0 28.8 36.573281)">Wat het trainen van Boterham de omgeving kostte</text>
+  </g>
+ </g>
+ <defs>
+  <pattern id="h284e241bac" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#ffffff"/>
+   <path d="M -36 36 
+L 36 -36 
+M -33 39 
+L 39 -33 
+M -30 42 
+L 42 -30 
+M -27 45 
+L 45 -27 
+M -24 48 
+L 48 -24 
+M -21 51 
+L 51 -21 
+M -18 54 
+L 54 -18 
+M -15 57 
+L 57 -15 
+M -12 60 
+L 60 -12 
+M -9 63 
+L 63 -9 
+M -6 66 
+L 66 -6 
+M -3 69 
+L 69 -3 
+M 0 72 
+L 72 0 
+M 3 75 
+L 75 3 
+M 6 78 
+L 78 6 
+M 9 81 
+L 81 9 
+M 12 84 
+L 84 12 
+M 15 87 
+L 87 15 
+M 18 90 
+L 90 18 
+M 21 93 
+L 93 21 
+M 24 96 
+L 96 24 
+M 27 99 
+L 99 27 
+M 30 102 
+L 102 30 
+M 33 105 
+L 105 33 
+M 36 108 
+L 108 36 
+" style="fill: #5598e7; stroke: #5598e7; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+ </defs>
+</svg>

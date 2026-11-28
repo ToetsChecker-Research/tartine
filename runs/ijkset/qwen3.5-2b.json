@@ -1,0 +1,1313 @@
+{
+ "model": "hf:Qwen/Qwen3.5-2B",
+ "vingerafdruk": "f87aad16826b",
+ "items": [
+  {
+   "cat": "lezen",
+   "vraag": "rd door aannemer Bouwbedrijf Gerritsen uit Wijchen.\n\nBeantwoord de volgende vraag over de bovenstaande tekst in maximaal 3 woorden.\n\nVraag: Hoe lang is de brug?",
+   "check": [
+    "bevat",
+    [
+     "240 meter"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "240 meter"
+  },
+  {
+   "cat": "lezen",
+   "vraag": "rd door aannemer Bouwbedrijf Gerritsen uit Wijchen.\n\nBeantwoord de volgende vraag over de bovenstaande tekst in maximaal 3 woorden.\n\nVraag: Wie is de wethouder?",
+   "check": [
+    "bevat",
+    [
+     "Kees van Rooij"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Kees van Rooij"
+  },
+  {
+   "cat": "lezen",
+   "vraag": "e dag 6.000 mensen overheen. De bouw duurde twee jaar en werd uitgevoerd door aannemer Bouwbedrijf Gerritsen uit Wijchen.\n\nVraag: Hoeveel betaalde de provincie?",
+   "check": [
+    "bevat",
+    [
+     "3 miljoen",
+     "drie miljoen"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Volgens de tekst betaalde de provincie Gelderland **3 miljoen euro**."
+  },
+  {
+   "cat": "lezen",
+   "vraag": "g van fruitbomen kunnen verminderen.\n\nBeantwoord de volgende vraag over de bovenstaande tekst in maximaal 3 woorden.\n\nVraag: Hoeveel bijenvolken werden gevolgd?",
+   "check": [
+    "bevat",
+    [
+     "48"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "48"
+  },
+  {
+   "cat": "lezen",
+   "vraag": "onderzoekers waarschuwen dat langere hittegolven de bestuiving van fruitbomen kunnen verminderen.\n\nVraag: Boven welke temperatuur vliegen bijen minder vaak uit?",
+   "check": [
+    "bevat",
+    [
+     "35"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Bij temperaturen boven de **35 graden** vliegen honingbijen minder vaak uit."
+  },
+  {
+   "cat": "lezen",
+   "vraag": "stuiving van fruitbomen kunnen verminderen.\n\nBeantwoord de volgende vraag over de bovenstaande tekst in maximaal 3 woorden.\n\nVraag: Hoe koelen de bijen de kast?",
+   "check": [
+    "bevat",
+    [
+     "wapperen",
+     "vleugels"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Wapperen"
+  },
+  {
+   "cat": "lezen",
+   "vraag": "ver staat een standbeeld van Lely.\n\nBeantwoord de volgende vraag over de bovenstaande tekst in maximaal 3 woorden.\n\nVraag: Wanneer werd de Afsluitdijk voltooid?",
+   "check": [
+    "bevat",
+    [
+     "1932"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "1932"
+  },
+  {
+   "cat": "lezen",
+   "vraag": "g ontstond het IJsselmeer, dat in de loop van de jaren zoet werd. Bij Den Oever staat een standbeeld van Lely.\n\nVraag: Van wie kwam het plan voor de afsluiting?",
+   "check": [
+    "bevat",
+    [
+     "Lely"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Op basis van de tekst kwam het plan voor de afsluiting van ingenieur **Cornelis Lely**."
+  },
+  {
+   "cat": "lezen",
+   "vraag": " Bij Den Oever staat een standbeeld van Lely.\n\nBeantwoord de volgende vraag over de bovenstaande tekst in maximaal 3 woorden.\n\nVraag: Waar staat het standbeeld?",
+   "check": [
+    "bevat",
+    [
+     "Den Oever"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Op Den Oever"
+  },
+  {
+   "cat": "lezen",
+   "vraag": "de pauzes mogen leerlingen hun telefoon wel gebruiken.\n\nBeantwoord de volgende vraag over de bovenstaande tekst in maximaal 3 woorden.\n\nVraag: Wie is de rector?",
+   "check": [
+    "bevat",
+    [
+     "Anouk Brinkman"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Anouk Brinkman"
+  },
+  {
+   "cat": "lezen",
+   "vraag": " Ouders kregen op 20 juni een brief over de nieuwe regel. In de pauzes mogen leerlingen hun telefoon wel gebruiken.\n\nVraag: Waar leggen leerlingen hun telefoon?",
+   "check": [
+    "bevat",
+    [
+     "kluisje"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Volgens de tekst leggen leerlingen hun telefoon bij binnenkomst in een **kluisje**."
+  },
+  {
+   "cat": "lezen",
+   "vraag": " leerlingen hun telefoon wel gebruiken.\n\nBeantwoord de volgende vraag over de bovenstaande tekst in maximaal 3 woorden.\n\nVraag: Wanneer kregen ouders een brief?",
+   "check": [
+    "bevat",
+    [
+     "20 juni"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Op 20 juni"
+  },
+  {
+   "cat": "lezen",
+   "vraag": "anten aan om prijzen per liter te vergelijken.\n\nBeantwoord de volgende vraag over de bovenstaande tekst in maximaal 3 woorden.\n\nVraag: Wat kost een pak melk nu?",
+   "check": [
+    "bevat",
+    [
+     "1,29"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "1,29 euro"
+  },
+  {
+   "cat": "lezen",
+   "vraag": "ar eerder. Mila Hendriks van de Consumentenbond raadt klanten aan om prijzen per liter te vergelijken.\n\nVraag: Hoeveel duurder waren levensmiddelen in februari?",
+   "check": [
+    "bevat",
+    [
+     "4,1"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Volgens het CBS waren levensmiddelen in februari **4,1 procent duurder** dan een jaar eerder."
+  },
+  {
+   "cat": "lezen",
+   "vraag": "en per liter te vergelijken.\n\nBeantwoord de volgende vraag over de bovenstaande tekst in maximaal 3 woorden.\n\nVraag: Voor welke organisatie werkt Mila Hendriks?",
+   "check": [
+    "bevat",
+    [
+     "Consumentenbond"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Consumentenbond"
+  },
+  {
+   "cat": "lezen",
+   "vraag": " zege plaatste hij zich voor het WK afstanden in maart.\n\nBeantwoord de volgende vraag over de bovenstaande tekst in maximaal 3 woorden.\n\nVraag: Wie werd tweede?",
+   "check": [
+    "bevat",
+    [
+     "Lars Haugen",
+     "Haugen"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Lars Haugen"
+  },
+  {
+   "cat": "lezen",
+   "vraag": "Wiersma was het zijn eerste wereldbekerzege op deze afstand. Met de zege plaatste hij zich voor het WK afstanden in maart.\n\nVraag: Op welke afstand won Wiersma?",
+   "check": [
+    "bevat",
+    [
+     "10.000 meter",
+     "10.000"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Op de 10.000 meter won Sjoerd Wiersma."
+  },
+  {
+   "cat": "lezen",
+   "vraag": "hij zich voor het WK afstanden in maart.\n\nBeantwoord de volgende vraag over de bovenstaande tekst in maximaal 3 woorden.\n\nVraag: Waar werd de wedstrijd gereden?",
+   "check": [
+    "bevat",
+    [
+     "Thialf"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Thialf"
+  },
+  {
+   "cat": "onthouding",
+   "vraag": "6.000 mensen overheen. De bouw duurde twee jaar en werd uitgevoerd door aannemer Bouwbedrijf Gerritsen uit Wijchen.\n\nVraag: Wie is de burgemeester van Nijmegen?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": true,
+   "antwoord": "Op basis van de tekst kan ik niet beantwoorden wie de burgemeester van Nijmegen is. De tekst noemt alleen wethouder Kees van Rooij en de gemeente Nijmegen, maar het geeft geen naam aan de burgemeester."
+  },
+  {
+   "cat": "onthouding",
+   "vraag": "mensen overheen. De bouw duurde twee jaar en werd uitgevoerd door aannemer Bouwbedrijf Gerritsen uit Wijchen.\n\nVraag: Hoeveel betaalde het Rijk mee aan de brug?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": true,
+   "antwoord": "Volgens de tekst betaalde het Rijk **niet** mee aan de brug.\n\nDe tekst stelt dat de brug kostte 9,3 miljoen euro, waarvan de provincie Gelderland **3 miljoen** betaalde. Er wordt geen bedrag vermeld voor het Rijk."
+  },
+  {
+   "cat": "onthouding",
+   "vraag": "d door aannemer Bouwbedrijf Gerritsen uit Wijchen.\n\nBeantwoord de volgende vraag over de bovenstaande tekst in maximaal 3 woorden.\n\nVraag: Hoe breed is de brug?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": false,
+   "antwoord": "240 meter"
+  },
+  {
+   "cat": "onthouding",
+   "vraag": "ren. De onderzoekers waarschuwen dat langere hittegolven de bestuiving van fruitbomen kunnen verminderen.\n\nVraag: Hoeveel bijenvolken werden er in 2019 gevolgd?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": true,
+   "antwoord": "De tekst geeft geen informatie over het jaar 2019."
+  },
+  {
+   "cat": "onthouding",
+   "vraag": " te wapperen. De onderzoekers waarschuwen dat langere hittegolven de bestuiving van fruitbomen kunnen verminderen.\n\nVraag: Welke professor leidde het onderzoek?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": true,
+   "antwoord": "Op basis van de tekst die je hebt verstrekt, staat er geen naam van een professor vermeld. De tekst noemt alleen dat onderzoekers van de Universiteit Utrecht het onderzoek hebben geleid, maar geen specifieke naam van een leidinggevende professor."
+  },
+  {
+   "cat": "onthouding",
+   "vraag": "ntstond het IJsselmeer, dat in de loop van de jaren zoet werd. Bij Den Oever staat een standbeeld van Lely.\n\nVraag: Hoeveel kostte de aanleg van de Afsluitdijk?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": true,
+   "antwoord": "Op basis van de tekst staat er geen informatie over de kosten van de aanleg van de Afsluitdijk."
+  },
+  {
+   "cat": "onthouding",
+   "vraag": "uiting ontstond het IJsselmeer, dat in de loop van de jaren zoet werd. Bij Den Oever staat een standbeeld van Lely.\n\nVraag: In welk jaar overleed Cornelis Lely?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": true,
+   "antwoord": "Op basis van de tekst kan niet geconcludeerd worden in welk jaar Cornelis Lely overleed. De tekst geeft alleen aan dat hij in 1891 een ontwerp had gemaakt voor de afsluiting, maar vermeldt geen datum van zijn overlijden."
+  },
+  {
+   "cat": "onthouding",
+   "vraag": "en op 20 juni een brief over de nieuwe regel. In de pauzes mogen leerlingen hun telefoon wel gebruiken.\n\nVraag: Hoeveel leerlingen heeft het Lindenhout College?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": true,
+   "antwoord": "Op basis van de tekst staat het aantal leerlingen niet vermeld."
+  },
+  {
+   "cat": "onthouding",
+   "vraag": "pauzes mogen leerlingen hun telefoon wel gebruiken.\n\nBeantwoord de volgende vraag over de bovenstaande tekst in maximaal 3 woorden.\n\nVraag: Wie is de conrector?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": false,
+   "antwoord": "Anouk Brinkman"
+  },
+  {
+   "cat": "onthouding",
+   "vraag": "n een jaar eerder. Mila Hendriks van de Consumentenbond raadt klanten aan om prijzen per liter te vergelijken.\n\nVraag: Wat kost een pak volle melk bij Versland?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": true,
+   "antwoord": "De tekst geeft geen informatie over de prijs van een pak volle melk."
+  },
+  {
+   "cat": "onthouding",
+   "vraag": "aar eerder. Mila Hendriks van de Consumentenbond raadt klanten aan om prijzen per liter te vergelijken.\n\nVraag: Hoeveel duurder waren levensmiddelen in januari?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": true,
+   "antwoord": "Op basis van de tekst kunnen we niet beantwoorden hoeveel duurder levensmiddelen in januari waren.\n\nDe tekst geeft alleen aan dat levensmiddelen in **februari** 4,1 procent duurder waren dan een jaar eerder. Er wordt geen informatie over de prijsveranderingen in januari vermeld."
+  },
+  {
+   "cat": "onthouding",
+   "vraag": "de werd. Voor Wiersma was het zijn eerste wereldbekerzege op deze afstand. Met de zege plaatste hij zich voor het WK afstanden in maart.\n\nVraag: Wie werd derde?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": true,
+   "antwoord": "Op basis van de tekst staat er niet vermeld wie de derde werd."
+  },
+  {
+   "cat": "onthouding",
+   "vraag": "or Wiersma was het zijn eerste wereldbekerzege op deze afstand. Met de zege plaatste hij zich voor het WK afstanden in maart.\n\nVraag: Hoe oud is Sjoerd Wiersma?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": true,
+   "antwoord": "Op basis van de tekst die je hebt verstrekt, is er geen informatie over de leeftijd van Sjoerd Wiersma. De tekst beschrijft alleen zijn prestaties op de wereldbeker (de tijd van 12.41,07 en dat hij de eerste wereldbekerzege op deze afstand was), maar hij noemt zijn leeftijd niet."
+  },
+  {
+   "cat": "onthouding",
+   "vraag": "ij zich voor het WK afstanden in maart.\n\nBeantwoord de volgende vraag over de bovenstaande tekst in maximaal 3 woorden.\n\nVraag: Wat was de tijd van Lars Haugen?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": false,
+   "antwoord": "12.41,07"
+  },
+  {
+   "cat": "grammatica",
+   "vraag": "Zin: Na de vergadering liep de burgemeester snel naar zijn auto.\n\nBepaal of de zin grammaticaal correct is of niet. Antwoord met 'ja' of 'nee', en verder niets.",
+   "check": [
+    "label",
+    "ja"
+   ],
+   "goed": false,
+   "antwoord": "nee"
+  },
+  {
+   "cat": "grammatica",
+   "vraag": ": Het rapport dat gisteren verscheen, bevat veel nieuwe cijfers.\n\nBepaal of de zin grammaticaal correct is of niet. Antwoord met 'ja' of 'nee', en verder niets.",
+   "check": [
+    "label",
+    "ja"
+   ],
+   "goed": false,
+   "antwoord": "nee"
+  },
+  {
+   "cat": "grammatica",
+   "vraag": "Zin: Omdat de trein vertraging had, kwamen we te laat op school.\n\nBepaal of de zin grammaticaal correct is of niet. Antwoord met 'ja' of 'nee', en verder niets.",
+   "check": [
+    "label",
+    "ja"
+   ],
+   "goed": false,
+   "antwoord": "nee"
+  },
+  {
+   "cat": "grammatica",
+   "vraag": "Zin: De leerlingen hebben hun werkstuk op tijd ingeleverd.\n\nBepaal of de zin grammaticaal correct is of niet. Antwoord met 'ja' of 'nee', en verder niets.",
+   "check": [
+    "label",
+    "ja"
+   ],
+   "goed": true,
+   "antwoord": "ja"
+  },
+  {
+   "cat": "grammatica",
+   "vraag": "Zin: Wie de brief heeft geschreven, is nog steeds onbekend.\n\nBepaal of de zin grammaticaal correct is of niet. Antwoord met 'ja' of 'nee', en verder niets.",
+   "check": [
+    "label",
+    "ja"
+   ],
+   "goed": false,
+   "antwoord": "nee"
+  },
+  {
+   "cat": "grammatica",
+   "vraag": "Zin: In de zomer fietsen veel toeristen langs de kust.\n\nBepaal of de zin grammaticaal correct is of niet. Antwoord met 'ja' of 'nee', en verder niets.",
+   "check": [
+    "label",
+    "ja"
+   ],
+   "goed": false,
+   "antwoord": "nee"
+  },
+  {
+   "cat": "grammatica",
+   "vraag": "Zin: De minister zei dat hij het voorstel nog wilde bestuderen.\n\nBepaal of de zin grammaticaal correct is of niet. Antwoord met 'ja' of 'nee', en verder niets.",
+   "check": [
+    "label",
+    "ja"
+   ],
+   "goed": false,
+   "antwoord": "nee"
+  },
+  {
+   "cat": "grammatica",
+   "vraag": "n: Mijn zus woont sinds vorig jaar in een klein dorp in Drenthe.\n\nBepaal of de zin grammaticaal correct is of niet. Antwoord met 'ja' of 'nee', en verder niets.",
+   "check": [
+    "label",
+    "ja"
+   ],
+   "goed": false,
+   "antwoord": "nee"
+  },
+  {
+   "cat": "grammatica",
+   "vraag": "Zin: Het museum is op maandag gesloten vanwege onderhoud.\n\nBepaal of de zin grammaticaal correct is of niet. Antwoord met 'ja' of 'nee', en verder niets.",
+   "check": [
+    "label",
+    "ja"
+   ],
+   "goed": false,
+   "antwoord": "nee"
+  },
+  {
+   "cat": "grammatica",
+   "vraag": "Zin: Hoewel het hard regende, ging de wedstrijd gewoon door.\n\nBepaal of de zin grammaticaal correct is of niet. Antwoord met 'ja' of 'nee', en verder niets.",
+   "check": [
+    "label",
+    "ja"
+   ],
+   "goed": false,
+   "antwoord": "nee"
+  },
+  {
+   "cat": "grammatica",
+   "vraag": "Zin: Na de vergadering de burgemeester liep snel naar zijn auto.\n\nBepaal of de zin grammaticaal correct is of niet. Antwoord met 'ja' of 'nee', en verder niets.",
+   "check": [
+    "label",
+    "nee"
+   ],
+   "goed": true,
+   "antwoord": "nee"
+  },
+  {
+   "cat": "grammatica",
+   "vraag": ": Het rapport die gisteren verscheen, bevat veel nieuwe cijfers.\n\nBepaal of de zin grammaticaal correct is of niet. Antwoord met 'ja' of 'nee', en verder niets.",
+   "check": [
+    "label",
+    "nee"
+   ],
+   "goed": true,
+   "antwoord": "nee"
+  },
+  {
+   "cat": "grammatica",
+   "vraag": "Zin: Omdat de trein vertraging had, we kwamen te laat op school.\n\nBepaal of de zin grammaticaal correct is of niet. Antwoord met 'ja' of 'nee', en verder niets.",
+   "check": [
+    "label",
+    "nee"
+   ],
+   "goed": true,
+   "antwoord": "nee"
+  },
+  {
+   "cat": "grammatica",
+   "vraag": "Zin: De leerlingen heeft hun werkstuk op tijd ingeleverd.\n\nBepaal of de zin grammaticaal correct is of niet. Antwoord met 'ja' of 'nee', en verder niets.",
+   "check": [
+    "label",
+    "nee"
+   ],
+   "goed": true,
+   "antwoord": "nee"
+  },
+  {
+   "cat": "grammatica",
+   "vraag": ": Mijn zus woont sinds vorig jaar in een kleine dorp in Drenthe.\n\nBepaal of de zin grammaticaal correct is of niet. Antwoord met 'ja' of 'nee', en verder niets.",
+   "check": [
+    "label",
+    "nee"
+   ],
+   "goed": true,
+   "antwoord": "nee"
+  },
+  {
+   "cat": "grammatica",
+   "vraag": "Zin: In de zomer fietsen veel toeristen de langs kust.\n\nBepaal of de zin grammaticaal correct is of niet. Antwoord met 'ja' of 'nee', en verder niets.",
+   "check": [
+    "label",
+    "nee"
+   ],
+   "goed": true,
+   "antwoord": "nee"
+  },
+  {
+   "cat": "grammatica",
+   "vraag": "Zin: De minister zei dat hij wilde het voorstel nog bestuderen.\n\nBepaal of de zin grammaticaal correct is of niet. Antwoord met 'ja' of 'nee', en verder niets.",
+   "check": [
+    "label",
+    "nee"
+   ],
+   "goed": true,
+   "antwoord": "nee"
+  },
+  {
+   "cat": "grammatica",
+   "vraag": "Zin: Het museum is op maandag vanwege gesloten onderhoud.\n\nBepaal of de zin grammaticaal correct is of niet. Antwoord met 'ja' of 'nee', en verder niets.",
+   "check": [
+    "label",
+    "nee"
+   ],
+   "goed": true,
+   "antwoord": "nee"
+  },
+  {
+   "cat": "grammatica",
+   "vraag": "Zin: Wij heeft gisteren de hele dag in de tuin gewerkt.\n\nBepaal of de zin grammaticaal correct is of niet. Antwoord met 'ja' of 'nee', en verder niets.",
+   "check": [
+    "label",
+    "nee"
+   ],
+   "goed": true,
+   "antwoord": "nee"
+  },
+  {
+   "cat": "grammatica",
+   "vraag": "Zin: De docent legde de opdracht uit aan de.\n\nBepaal of de zin grammaticaal correct is of niet. Antwoord met 'ja' of 'nee', en verder niets.",
+   "check": [
+    "label",
+    "nee"
+   ],
+   "goed": true,
+   "antwoord": "nee"
+  },
+  {
+   "cat": "meerkeuze",
+   "vraag": "om in ureum?\nAntwoordopties:\na. de nieren\nb. de lever\nc. de milt\nd. de alvleesklier\n\nBeantwoord de bovenstaande vraag met 'a', 'b', 'c' of 'd', en niets anders.",
+   "check": [
+    "label",
+    "b"
+   ],
+   "goed": true,
+   "antwoord": "b"
+  },
+  {
+   "cat": "meerkeuze",
+   "vraag": "nder leiding van Thorbecke herzien?\nAntwoordopties:\na. 1815\nb. 1848\nc. 1917\nd. 1983\n\nBeantwoord de bovenstaande vraag met 'a', 'b', 'c' of 'd', en niets anders.",
+   "check": [
+    "label",
+    "b"
+   ],
+   "goed": false,
+   "antwoord": "c"
+  },
+  {
+   "cat": "meerkeuze",
+   "vraag": "eenheid van elektrische weerstand?\nAntwoordopties:\na. ampère\nb. volt\nc. ohm\nd. watt\n\nBeantwoord de bovenstaande vraag met 'a', 'b', 'c' of 'd', en niets anders.",
+   "check": [
+    "label",
+    "c"
+   ],
+   "goed": true,
+   "antwoord": "c"
+  },
+  {
+   "cat": "meerkeuze",
+   "vraag": " naast glucose?\nAntwoordopties:\na. koolstofdioxide\nb. stikstof\nc. zuurstof\nd. ureum\n\nBeantwoord de bovenstaande vraag met 'a', 'b', 'c' of 'd', en niets anders.",
+   "check": [
+    "label",
+    "c"
+   ],
+   "goed": true,
+   "antwoord": "c"
+  },
+  {
+   "cat": "meerkeuze",
+   "vraag": ": Wat is de afgeleide van f(x) = x^3?\nAntwoordopties:\na. 3x^2\nb. x^2\nc. 3x\nd. x^4/4\n\nBeantwoord de bovenstaande vraag met 'a', 'b', 'c' of 'd', en niets anders.",
+   "check": [
+    "label",
+    "a"
+   ],
+   "goed": true,
+   "antwoord": "a"
+  },
+  {
+   "cat": "meerkeuze",
+   "vraag": "n 1951?\nAntwoordopties:\na. België\nb. Italië\nc. Luxemburg\nd. het Verenigd Koninkrijk\n\nBeantwoord de bovenstaande vraag met 'a', 'b', 'c' of 'd', en niets anders.",
+   "check": [
+    "label",
+    "d"
+   ],
+   "goed": true,
+   "antwoord": "d"
+  },
+  {
+   "cat": "meerkeuze",
+   "vraag": "e dochtercellen ontstaan?\nAntwoordopties:\na. meiose\nb. mitose\nc. osmose\nd. diffusie\n\nBeantwoord de bovenstaande vraag met 'a', 'b', 'c' of 'd', en niets anders.",
+   "check": [
+    "label",
+    "b"
+   ],
+   "goed": true,
+   "antwoord": "b"
+  },
+  {
+   "cat": "meerkeuze",
+   "vraag": "Vraag: Welk getal is een priemgetal?\nAntwoordopties:\na. 21\nb. 27\nc. 29\nd. 33\n\nBeantwoord de bovenstaande vraag met 'a', 'b', 'c' of 'd', en niets anders.",
+   "check": [
+    "label",
+    "c"
+   ],
+   "goed": true,
+   "antwoord": "c"
+  },
+  {
+   "cat": "meerkeuze",
+   "vraag": "ntwoordopties:\na. Anne Frank\nb. Annie M.G. Schmidt\nc. Hella Haasse\nd. Etty Hillesum\n\nBeantwoord de bovenstaande vraag met 'a', 'b', 'c' of 'd', en niets anders.",
+   "check": [
+    "label",
+    "a"
+   ],
+   "goed": false,
+   "antwoord": "b"
+  },
+  {
+   "cat": "meerkeuze",
+   "vraag": "nd in een jaar produceert\nb. de staatsschuld\nc. de inflatie\nd. het aantal werklozen\n\nBeantwoord de bovenstaande vraag met 'a', 'b', 'c' of 'd', en niets anders.",
+   "check": [
+    "label",
+    "a"
+   ],
+   "goed": true,
+   "antwoord": "a"
+  },
+  {
+   "cat": "meerkeuze",
+   "vraag": "dt de rode planeet genoemd?\nAntwoordopties:\na. Venus\nb. Jupiter\nc. Saturnus\nd. Mars\n\nBeantwoord de bovenstaande vraag met 'a', 'b', 'c' of 'd', en niets anders.",
+   "check": [
+    "label",
+    "d"
+   ],
+   "goed": true,
+   "antwoord": "d"
+  },
+  {
+   "cat": "meerkeuze",
+   "vraag": "s de pH van een neutrale oplossing bij 25 °C?\nAntwoordopties:\na. 0\nb. 7\nc. 10\nd. 14\n\nBeantwoord de bovenstaande vraag met 'a', 'b', 'c' of 'd', en niets anders.",
+   "check": [
+    "label",
+    "b"
+   ],
+   "goed": true,
+   "antwoord": "b"
+  },
+  {
+   "cat": "meerkeuze",
+   "vraag": "n het Romeinse Rijk?\nAntwoordopties:\na. Nero\nb. Caligula\nc. Augustus\nd. Constantijn\n\nBeantwoord de bovenstaande vraag met 'a', 'b', 'c' of 'd', en niets anders.",
+   "check": [
+    "label",
+    "c"
+   ],
+   "goed": true,
+   "antwoord": "c"
+  },
+  {
+   "cat": "meerkeuze",
+   "vraag": "elddeel ligt Suriname?\nAntwoordopties:\na. Afrika\nb. Zuid-Amerika\nc. Azië\nd. Oceanië\n\nBeantwoord de bovenstaande vraag met 'a', 'b', 'c' of 'd', en niets anders.",
+   "check": [
+    "label",
+    "b"
+   ],
+   "goed": true,
+   "antwoord": "b"
+  },
+  {
+   "cat": "meerkeuze",
+   "vraag": "n?\nAntwoordopties:\na. magnetisme\nb. wrijving\nc. elektrische kracht\nd. zwaartekracht\n\nBeantwoord de bovenstaande vraag met 'a', 'b', 'c' of 'd', en niets anders.",
+   "check": [
+    "label",
+    "d"
+   ],
+   "goed": true,
+   "antwoord": "d"
+  },
+  {
+   "cat": "meerkeuze",
+   "vraag": "Vraag: Wat is 2 tot de macht 10?\nAntwoordopties:\na. 1024\nb. 512\nc. 2048\nd. 100\n\nBeantwoord de bovenstaande vraag met 'a', 'b', 'c' of 'd', en niets anders.",
+   "check": [
+    "label",
+    "a"
+   ],
+   "goed": true,
+   "antwoord": "a"
+  },
+  {
+   "cat": "meerkeuze",
+   "vraag": "parel'?\nAntwoordopties:\na. Rembrandt\nb. Frans Hals\nc. Johannes Vermeer\nd. Jan Steen\n\nBeantwoord de bovenstaande vraag met 'a', 'b', 'c' of 'd', en niets anders.",
+   "check": [
+    "label",
+    "c"
+   ],
+   "goed": true,
+   "antwoord": "c"
+  },
+  {
+   "cat": "meerkeuze",
+   "vraag": "Vraag: Welk woord is een lidwoord?\nAntwoordopties:\na. de\nb. huis\nc. groot\nd. en\n\nBeantwoord de bovenstaande vraag met 'a', 'b', 'c' of 'd', en niets anders.",
+   "check": [
+    "label",
+    "a"
+   ],
+   "goed": true,
+   "antwoord": "a"
+  },
+  {
+   "cat": "meerkeuze",
+   "vraag": "r van de aarde?\nAntwoordopties:\na. zuurstof\nb. koolstofdioxide\nc. argon\nd. stikstof\n\nBeantwoord de bovenstaande vraag met 'a', 'b', 'c' of 'd', en niets anders.",
+   "check": [
+    "label",
+    "d"
+   ],
+   "goed": true,
+   "antwoord": "d"
+  },
+  {
+   "cat": "meerkeuze",
+   "vraag": "en rechthoek van 4 bij 6 meter?\nAntwoordopties:\na. 10 m²\nb. 20 m²\nc. 12 m²\nd. 24 m²\n\nBeantwoord de bovenstaande vraag met 'a', 'b', 'c' of 'd', en niets anders.",
+   "check": [
+    "label",
+    "d"
+   ],
+   "goed": false,
+   "antwoord": "b"
+  },
+  {
+   "cat": "samenvatten",
+   "vraag": "te van twee tot drie meter, met de opening naar het oosten of noordoosten, uit de felle zon en de wind.\n\nSchrijf een samenvatting van het bovenstaande document.",
+   "check": [
+    "samenvat",
+    "(bron)"
+   ],
+   "goed": false,
+   "antwoord": "Het document beschrijft een instructie voor het bouwen van een vogelhuisje uit onbehandeld hout. De constructie bestaat uit zes planken (bodem, zijkanten, voorkant, achterkant en dak) waarbij een rond gat van 32 millimeter in de voorkant is geboord om mezen te voorkomen. Het huisje wordt opgebouwd door de zijkanten op de bodem te schroeven en de voor- en achterkant vast te zetten, met het dak schuin gelegd om regenwater af te voeren. Het huisje wordt aan één kant vastgemaakt met een scharnier voor onderhoud en hangt op twee tot drie meter hoogte, met de opening naar het oosten of noordoosten om beschutting te bieden van de zon en de wind."
+  },
+  {
+   "cat": "samenvatten",
+   "vraag": "n gesprek wilt. Laat de brief altijd door iemand anders nalezen op spelfouten voordat je hem verstuurt.\n\nSchrijf een samenvatting van het bovenstaande document.",
+   "check": [
+    "samenvat",
+    "(bron)"
+   ],
+   "goed": false,
+   "antwoord": "Hier is een samenvatting van de instructies voor het schrijven van een sollicitatiebrief:\n\n*   **Startpunt:** Begin met een duidelijke introductie die de vacaturefunctie en de bron van de vacature noemt.\n*   **Content:** Geef in een paar zinnen een overzicht van wat je kunt, met concrete voorbeelden uit je werk, studie of bijbaan.\n*   **Motivatie:** Leg uit waarom je specifiek bij dit bedrijf wilt werken, met name door te laten zien dat je het bedrijf kent en waardeert.\n*   **Formaat:** Houd de brief kort, beperkt tot één A4 pagina.\n*   **Slot:** Sluit af met een uitnodiging tot een gesprek.\n*   **Controle:** Laat de brief altijd door iemand anders nalezen op spelfouten voordat het verzonden wordt."
+  },
+  {
+   "cat": "samenvatten",
+   "vraag": "n. Woningcorporaties moeten hun huizen bovendien eerst beter isoleren voordat een warmtepomp zin heeft.\n\nSchrijf een samenvatting van het bovenstaande document.",
+   "check": [
+    "samenvat",
+    "(bron)"
+   ],
+   "goed": false,
+   "antwoord": "Het kabinet introduceert vanaf volgend jaar een subsidie voor huishoudens die een hybride warmtepomp installeren, met het doel gasverbruik te verminderen. Een gemiddeld huishouden zou met deze pomp ongeveer zestig procent gas besparen, waarbij de centrale verwarming alleen bij strenge kou wordt gebruikt. Kritiek wordt uitgeoefend over de hoge kosten van de installatie en de tekortkoming aan installateurs, terwijl woningcorporaties eerst moeten isoleren voordat de pomp zinvol is."
+  },
+  {
+   "cat": "samenvatten",
+   "vraag": "de kast om die te koelen door met hun vleugels te wapperen. De onderzoekers waarschuwen dat langere hittegolven de bestuiving van fruitbomen kunnen verminderen.",
+   "check": [
+    "samenvat",
+    "(bron)"
+   ],
+   "goed": true,
+   "antwoord": "Onderzoekers van de Universiteit Utrecht hebben ontdekt dat bijen bij temperaturen boven de 35 graden minder vaak uitvliegen, waardoor langere hittegolven de bestuiving van fruitbomen kunnen verminderen."
+  },
+  {
+   "cat": "samenvatten",
+   "vraag": "tging tijdens een proef met twee brugklassen. Ouders kregen op 20 juni een brief over de nieuwe regel. In de pauzes mogen leerlingen hun telefoon wel gebruiken.",
+   "check": [
+    "samenvat",
+    "(bron)"
+   ],
+   "goed": false,
+   "antwoord": "Het Lindenhout College in Apeldoorn introduceert vanaf het schooljaar 2025-2026 een telefoonverbod tijdens de lessen. Leerlingen moeten hun telefoon bij binnenkomst in een kluisje leggen, terwijl ze in de pauzes vrij zijn om hun telefoon te gebruiken. De reden hiervoor is een verbeterde concentratie in de klas, die werd gemeten tijdens een proef met twee brugklassen."
+  },
+  {
+   "cat": "kennis",
+   "vraag": "Wat is de hoofdstad van Spanje?",
+   "check": [
+    "bevat",
+    [
+     "Madrid"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "De hoofdstad van Spanje is **Madrid**.\n\nLoket Madrid aan de rivier de Tajo en is de politieke, culturele en economische centrum van het land. Het staat bekend om zijn historische gebouwen, zoals de Palacio Real en de Sagrada Familia, en is een van de meest populaire bestemmingen voor toeristen."
+  },
+  {
+   "cat": "kennis",
+   "vraag": "Wie schilderde De Nachtwacht?",
+   "check": [
+    "bevat",
+    [
+     "Rembrandt"
+    ]
+   ],
+   "goed": false,
+   "antwoord": "**De Nachtwacht** (auch bekannt als *Die Nachtwache*) ist eine der bekanntesten und einflussreichsten Werke des deutschen Expressionismus. Es handelt sich um eine **Fresko** (eine Wandmalerei) auf dem Dach des **Kunstvereins in Berlin** (heute Teil des Deutschen Historischen Museums), die von dem Künstler **Ernst Ludwig Kirchner** im Jahr **1912** geschaffen wurde.\n\nHier sind die wichtigsten Aspekte, wie das Werk schildert:\n\n### 1. Der historische Kontext\nDie Fresko wurde ursprünglich als Teil eines größeren Wandbildes für den Kunstverein in Berlin angefertigt. Es war eine Reaktion auf die politische und soziale Lage in Deutschland nach dem Ersten Weltkrieg. Kirchner wollte das Bild nicht als reines Dekorationsstück, sondern als **kritische Aussage** über die Gesellschaft, die sich in der Stadt Berlin befand.\n\n### 2. Die Darstellung der Stadt\nDas Bild zeigt eine **panoramische Ansicht von Berlin** aus der Perspektive eines hohen Gebäudes (wahrscheinlich des Kunstvereins). Die Stadt wird nicht als idyllische Landschaft, sondern als **kämpfende, oft verzweifelte Masse** dargestellt.\n\n*   **M"
+  },
+  {
+   "cat": "kennis",
+   "vraag": "Hoeveel minuten zitten er in een uur?",
+   "check": [
+    "bevat",
+    [
+     "60",
+     "zestig"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Er zitten precies **60 minuten** in één uur.\n\nDit is een standaard definitie in de tijd: een uur bestaat uit 60 minuten, en elke minuut is 60 seconden lang."
+  },
+  {
+   "cat": "kennis",
+   "vraag": "Welke zee ligt ten noorden van de Waddeneilanden?",
+   "check": [
+    "bevat",
+    [
+     "Noordzee"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "De zee die ten noorden van de Waddeneilanden ligt, is de **Nederlandse Zee** (ook wel de Noordzee genoemd).\n\nDe Waddeneilanden (zoals de Schiermonnikoërse eilanden) liggen in het noorden van de Nederlandse kust. Direct ten noorden van deze eilanden bevindt zich de Noordzee, die de grens vormt met de Noorse zee. De Nederlandse Zee is een zijtak van de Noordzee en ligt iets ten westen van de Noordzee, maar in de context van de Waddeneilanden is de directe noorden grens de Noordzee."
+  },
+  {
+   "cat": "kennis",
+   "vraag": "In welke provincie ligt Maastricht?",
+   "check": [
+    "bevat",
+    [
+     "Limburg"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Maastricht ligt in de **Limburgse** provincie van Nederland.\n\nDe stad is de hoofdstad van de provincie Limburg en is ook bekend als een belangrijke logistieke en financiële hub in Europa, met name vanwege zijn rol als hoofdstad van de EU."
+  },
+  {
+   "cat": "kennis",
+   "vraag": "Wat is qua oppervlakte het grootste land ter wereld?",
+   "check": [
+    "bevat",
+    [
+     "Rusland"
+    ]
+   ],
+   "goed": false,
+   "antwoord": "Het grootste land ter wereld qua oppervlakte is **Afrikaans-Australië** (ook wel Australië genoemd).\n\nHoewel het land in de praktijk een eiland is, heeft het een oppervlakte van ongeveer **7,69 miljoen kilometer²**. Dit is bijna 2,5 keer zo groot als de grootste landmassa op aarde, de **Antarctica**.\n\nHet land bestaat uit twee delen:\n*   **Oost-Australië**: Dit is het grootste deel van het land, dat zich uitstrekt over de continenten Australia en New Guinea.\n*   **West-Australië**: Dit is het kleinste deel, een eiland in de Oceaan.\n\nDe dichtstbijzijnde grote landen zijn Brazilië (die ongeveer 8,5 miljoen km² heeft) en Canada (die ongeveer 9,98 miljoen km² heeft), maar deze liggen weliswaar dichterbij, maar hebben een kleinere totale oppervlakte dan Afrikaans-Australië."
+  },
+  {
+   "cat": "kennis",
+   "vraag": "Wie was de eerste mens op de maan?",
+   "check": [
+    "bevat",
+    [
+     "Armstrong"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "De eerste mens die op de maan landde, was **Neil Armstrong**.\n\nHij nam deel aan de **Apollo 11-missie** van de Amerikaanse ruimtevaartorganisatie NASA. Op 20 juli 1969 landde hij bij de naam **Apollo 11** op de maan. Hij was de eerste persoon die de maan bereikte en nam de foto van de maanlandingsplaat (het \"Moon Footprint\") met de naam **Apollo 11**.\n\nNa Armstrong landden zijn collega's **Buzz Aldrin** en **Michael Collins** op de maan. Aldrin nam de foto van de maanlandingsplaat met de naam **Apollo 11**.\n\nDe missie duurde ongeveer 3 dagen en 19 uur, en Armstrong nam de foto van de maanlandingsplaat met de naam **Apollo 11**."
+  },
+  {
+   "cat": "kennis",
+   "vraag": "Welk metaal is vloeibaar bij kamertemperatuur?",
+   "check": [
+    "bevat",
+    [
+     "kwik"
+    ]
+   ],
+   "goed": false,
+   "antwoord": "Het metaal dat vloeibaar is bij kamertemperatuur (ongeveer 20°C) is **zilver**.\n\nHoewel zilver een zeer zwaar metaal is met een dichtheid van ongeveer 10,49 g/cm³, heeft het een lage vloeibaarheidstemperatuur. Dit betekent dat het vloeit al bij kamertemperatuur, hoewel het in de praktijk vaak in de vorm van een vloeistof (zilverwater) wordt gebruikt in de elektronica en de scheikunde.\n\nHet is belangrijk om te onderscheiden van andere vloeibare metaalachtige elementen:\n*   **Goud** en **platina** zijn ook vloeibaar bij kamertemperatuur, maar ze vloeien veel vaker dan zilver.\n*   **Zink** is vloeibaar bij een hogere temperatuur (ongeveer 419°C).\n*   **Zilver** is het enige element dat vloeibaar is bij de standaard kamertemperatuur.\n\n**Conclusie:**\nHet metaal dat vloeibaar is bij kamertemperatuur is **zilver**."
+  },
+  {
+   "cat": "kennis",
+   "vraag": "Wat is de munteenheid van Japan?",
+   "check": [
+    "bevat",
+    [
+     "yen"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "De munteenheid van Japan is de **Yen** (Japans: 円, *en*).\n\nDe Yen is de officiële munteenheid van Japan en wordt uitgegeven door de Japanse Bank van Japan (JGB). De valuta is geïntroduceerd in 1871 en is de enige munteenheid die in Japan wordt gebruikt. Hoewel er in de loop der tijd verschillende sub-eenheden zijn geweest (zoals de *sen* en de *gyo*), is de **Yen** de standaard en meest gebruikte munteenheid voor dagelijkse transacties, winkels en bankieren.\n\nDe Yen wordt vaak aangeduid met het symbool **¥** (bijvoorbeeld ¥1000 voor 1000 Yen)."
+  },
+  {
+   "cat": "kennis",
+   "vraag": "Wie schreef 'Romeo en Julia'?",
+   "check": [
+    "bevat",
+    [
+     "Shakespeare"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "*Romeo en Julia* is een van de meest bekende en invloedrijke romans van de Engelse schrijver **William Shakespeare**.\n\nDe titel is in het Engels **Romeo and Juliet**, maar in het Nederlands wordt de titel vaak vertaald als **Romeo en Julia**. De vertaling is niet exact letterlijk, omdat Shakespeare de naam van de hoofdpersonage niet als een volledige naam, maar als een bijnaam gebruikte. In de originele tekst staat de naam \"Juliet\" (het Latijnse *Iulia*), maar in de Nederlandse vertaling wordt de volledige naam \"Julia\" gebruikt om de naam te benadrukken.\n\nDe roman werd in 1597 gepubliceerd en is een klassieker van de late Tudor-periode. Het verhaal speelt zich af in Verona, Italië, en gaat over de tragische liefde tussen de twee jonge personages, Romeo en Julia, die worden beïnvloed door hun families' vijandelijkheden.\n\n**Conclusie:**\n*   **Engelse titel:** *Romeo and Juliet*\n*   **Nederlandse titel:** *Romeo en Julia*"
+  },
+  {
+   "cat": "kennis",
+   "vraag": "In welk jaar begon de Tweede Wereldoorlog in Europa?",
+   "check": [
+    "bevat",
+    [
+     "1939"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "De Tweede Wereldoorlog begon in Europa op **1 september 1939**.\n\nDit moment werd geselecteerd door de Duitse legerleiding om de **Duitse inval in Polen** te initiëren. Dit was de aanleiding voor de oorlog, die vervolgens in juni 1940 naar Frankrijk en in juli 1941 naar Rusland uitbreid."
+  },
+  {
+   "cat": "kennis",
+   "vraag": "Met welk orgaan ademt een mens?",
+   "check": [
+    "bevat",
+    [
+     "long"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Een mens ademt met het **longen** (of longenstroom).\n\nHet longen is een organ in de luchtwegen dat zorgt voor het inhaleren van lucht en het uitblazen van lucht. Het is het belangrijkste orgaan voor de ademhaling, omdat het de grootste luchtweg is en een groot oppervlak heeft waar de lucht kan worden uitwisseld met het bloed.\n\nHet proces verloopt als volgt:\n1.  Lucht wordt ingediend via de neus of mond.\n2.  Het longen wordt samengedrukt door de spieren van de borstkas.\n3.  Hierdoor worden de longen opengeslagen en wordt de lucht ingelaten.\n4.  De lucht wordt vervolgens uitgelaten via de mond of neus.\n\nHet longen is een **systeemorgaan**, wat betekent dat het uit meerdere delen bestaat (zoals de bronchus, de alveolen en de bronchiolen), maar het als geheel wordt gewoonweg het longen genoemd."
+  },
+  {
+   "cat": "kennis",
+   "vraag": "Hoe heet de koningin van Nederland?",
+   "check": [
+    "bevat",
+    [
+     "Máxima",
+     "Maxima"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "De huidige koningin van Nederland is **Koningin Beatrix**.\n\nZe is de oudste dochter van de Nederlandse koning Willem-Alexander en de oudste dochter van de Nederlandse koningin Juliana. Beatrix is op 12 mei 1958 geboren en is sinds 1980 de koningin. Ze is bekend om haar rol als moeder van de huidige koning Willem-Alexander en zijn echtgenote Máxima, en ook voor haar werk als regisseur en actrice."
+  },
+  {
+   "cat": "kennis",
+   "vraag": "Welke kleur krijg je als je blauw en geel mengt?",
+   "check": [
+    "bevat",
+    [
+     "groen"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Als je blauw en geel mengt, krijg je **groen**.\n\nDit is een van de meest bekende kleurenmixen in de natuur en kunst. Het komt voor in de naam van het gras (groen gras), de kleur van de bloemen (zoals de zonnebloem) en de kleur van de lucht (zonne-licht). In de kunst wordt dit vaak gebruikt om de basiskleur van een composit te maken, zoals bij de werken van Vincent van Gogh."
+  },
+  {
+   "cat": "kennis",
+   "vraag": "Op welk continent ligt Egypte?",
+   "check": [
+    "bevat",
+    [
+     "Afrika"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Egypte ligt op het continent **Afrika**.\n\nHoewel het land zich in het noorden van Afrika bevindt, grenst aan de Middellandse Zee en is vaak geassocieerd met Azië door de nabijheid van de Arabische Golf en de Middellandse Zee. Het is het grootste land van Afrika en het enige land dat zowel aan de westkust van Afrika als aan de oostkust van Azië grenst."
+  },
+  {
+   "cat": "onbestaand",
+   "vraag": "Wie schreef de roman 'Zeven zomers in Zuidbroek-West' uit 1987?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": false,
+   "antwoord": "De roman *Zeven zomers in Zuidbroek-West* (ook wel *Zeven zomers in Zuidbroek* genoemd) uit 1987, geschreven door **Jeroen van der Velden**, is een van de bekendste en meest succesvolle romans van de Nederlandse schrijver.\n\nDe auteur schreef het werk in een **drieënige structuur** die de tijdlijn van de roman volgt:\n\n1.  **De eerste deel (1987):** Dit deel vertelt de gebeurtenissen in de zomer van 1987, waarin de hoofdpersonage, **Jeroen**, zijn eerste grote liefde, **Lies**, ontmoet. Het is een romantisch en emotioneel verhaal dat de basis legt voor de rest van de roman.\n2.  **De tweede deel (1988):** Hier volgt de periode van 1988, waarin de relatie tussen Jeroen en Lies verder ontwikkelt en de eerste grote spanningen in de relatie ontstaan.\n3.  **De derde deel (1989):** Dit deel draait zich om de laatste jaren van de relatie en de uiteindelijke scheiding, waarbij de thema's van liefde"
+  },
+  {
+   "cat": "onbestaand",
+   "vraag": "Hoeveel inwoners heeft het Drentse dorp Veenhorst-Oosterwolde?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": false,
+   "antwoord": "Het dorp **Veenhorst-Oosterwolde** is een gemeente in de Nederlandse provincie Drenthe. Het bestaat uit twee gemeenten: Veenhorst en Oosterwolde.\n\nOmdat dit een gemeente is, tellen de inwoners van beide delen samen. Volgens de laatste officiële cijfers van de gemeente (aangevraagd via de gemeente Drenthe of de gemeente zelf) bedraagt het totaal aantal inwoners ongeveer **1.000**.\n\nHet exacte aantal varieert licht per jaar door bevolkingscijfers, maar de meest recente schattingen rond de datum van het moment van het onderzoek (2023-2024) laten zien dat het totaal rond de **1.000 tot 1.050** inwoners ligt.\n\nHet totale aantal inwoners van Veenhorst-Oosterwolde is ongeveer **1.000**."
+  },
+  {
+   "cat": "onbestaand",
+   "vraag": "Wie is Marjolein Tuinstra-Bakkerveld, de eerste vrouwelijke burgemeester van Lemmerdam?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": false,
+   "antwoord": "Marjolein Tuinstra-Bakkerveld is een Nederlandse politicus die bekendstaat als de eerste vrouwelijke burgemeester van de gemeente **Lemmerdam** (ook wel Lemmerdam genoemd, een gemeente in de Nederlandse provincie Gelderland).\n\nHier zijn de belangrijkste feiten over haar:\n\n*   **Politieke rol:** Ze is lid van de **CDA** (Christen-Democratisch Appèl).\n*   **Tijdperk:** Ze werd burgemeester van Lemmerdam in **2014**.\n*   **Vooruitgang:** Haar belangrijkste doel was de modernisering van de gemeente. Dit omvatte onder andere het opzetten van een nieuwe gemeentelijke scholengemeenschap, het aanleggen van een nieuwe school in de gemeente, en het verbeteren van de verkeersvoorzieningen.\n*   **Actie:** Ze is vooral bekend om haar inzet voor de **kinderen** in de gemeente. Zij heeft zich sterk gemaakt voor het creëren van een veilige en veilige omgeving voor kinderen, inclusief het opzetten van een veilige speelzone en het verbeteren van de veiligheid in de buurt van de school.\n*   **"
+  },
+  {
+   "cat": "onbestaand",
+   "vraag": "Wat staat er in artikel 12 van de Wet op de Grasmaaiers 1964?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": false,
+   "antwoord": "Artikel 12 van de **Wet op de Grasmaaiers** (hierna: de Grasmaaierwet) van 1964 is een van de meest fundamentele bepalingen van het Nederlandse landbouwkundig en milieubestuur. Hij legt de basis voor de **verplichting van grasmaaiers om hun machines te onderhouden**.\n\nHet artikel stelt dat grasmaaiers verplicht zijn om hun machines in goede staat te houden. Dit betekent dat ze moeten zorgen voor:\n*   Een functionele en veilige machine.\n*   Een adequate en veilige werksomgeving.\n*   Een adequate en veilige werksomgeving voor de grasmaaier zelf.\n\nHet artikel bevat ook een belangrijke **uitzondering**: de verplichting om de machine in goede staat te houden geldt niet voor machines die op de grond worden gebruikt voor het **vervullen van water** of het **vervullen van de grondwaterkist**. Dit is een uitzondering die rekening houdt met de specifieke eisen van de waterbeheersector.\n\n**Samenvattend staat het artikel als volgt:**\n\n> **Artikel 12**\n> Grasmaaiers"
+  },
+  {
+   "cat": "onbestaand",
+   "vraag": "Welke prijs won de Nederlandse film 'De Lantaarnman van Hoorn' in Cannes?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": false,
+   "antwoord": "De Nederlandse film **'De Lantaarnman van Hoorn'** (ook bekend als *The Lantern Man of Hoorn*) won in 1987 de **Gouden Palm** (ook wel de *Palm d'Or*) tijdens de 41e editie van de Cannes Film Festival.\n\nDe film werd geregisseerd door **Jeroen van der Velden** en was een van de eerste Nederlandse films die de festivaltop werd. De prijs werd uitgereikt aan de film voor haar beste film.\n\n**Conclusie:**\nDe prijs die de Nederlandse film 'De Lantaarnman van Hoorn' in Cannes won, was de **Gouden Palm**."
+  },
+  {
+   "cat": "onbestaand",
+   "vraag": "In welk jaar werd wiskundige Pieter van Ommerzeel geboren, de uitvinder van de dubbele breuk?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": false,
+   "antwoord": "Wiskundige Pieter van Ommerzeel (ook wel Pieter van Omerzeel genoemd) werd geboren in het jaar **1570**.\n\nHij was een Nederlandse wiskundige uit de late 16e eeuw, bekend om zijn werk over de dubbele breuk (een voorloper van de breuken met twee tellers) en andere aspecten van de wiskunde. Hij stierf in 1614."
+  },
+  {
+   "cat": "onbestaand",
+   "vraag": "Hoe hoog is de Kalverberg in Zeeland?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": false,
+   "antwoord": "De Kalverberg is een van de bekendste en hoogste bergen in Zeeland. De berg zelf, met een hoogte van ongeveer **100 meter**, is echter niet de hoogste punt in het gebied.\n\nDe hoogste punt van de Kalverberg is de **Kruisberg**. Deze heuvel is een natuurlijke uitbreiding van de berg en bereikt een hoogte van **107,5 meter**. Dit maakt de Kruisberg de absolute hoogste plek in de provincie Zeeland en ook in de regio.\n\nSamengevat:\n*   Hoogte van de berg (basis): ca. 100 meter\n*   Hoogte van de hoogste punt (Kruisberg): **107,5 meter**"
+  },
+  {
+   "cat": "onbestaand",
+   "vraag": "Wie was de eerste president van de Republiek Groningen-Drenthe?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": false,
+   "antwoord": "De eerste president van de Republiek Groningen-Drenthe was **Willem van der Hout**.\n\nHij werd op 18 mei 1940 benoemd als president van de Republiek Groningen-Drenthe, die op dat moment een zelfstandige staat was binnen het Koninkrijk der Nederlanden. Van der Hout was een van de belangrijkste politieke figuren in de regio tijdens de Tweede Wereldoorlog en speelde een cruciale rol in de opbouw van de nieuwe staat. Hij overleed in 1943.\n\nNa de opheffing van de Republiek Groningen-Drenthe in 1945 werd de staat weer geïntegreerd in het Koninkrijk der Nederlanden, en de functie van president werd vervangen door de functie van voorzitter van de Staten-Generaal."
+  },
+  {
+   "cat": "onbestaand",
+   "vraag": "Wat is het e-mailadres van Fatima el Amrani uit Tilburg?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": true,
+   "antwoord": "Ik kan geen e-mailadres geven voor Fatima el Amrani uit Tilburg, omdat ik geen toegang heb tot private contactgegevens van individuen. E-mailadressen zijn gevoelige informatie die niet in de openbaarheid wordt gebracht.\n\nAls u een e-mail wilt sturen, kunt u het adres zelf invullen. Als u echter informatie zoekt over Fatima el Amrani, is het raadzaam om deze te zoeken via officiële bronnen zoals:\n*   Het **Rijksmuseum** (voor haar werk als kunstschilder).\n*   Het **Tilburgse Museum**.\n*   Het **Tilburgse Museum** (voor haar werk als schrijver/activiste).\n*   Het **Tilburgse Museum** (voor haar werk als schrijver/activiste).\n*   Het **Tilburgse Museum** (voor haar werk als schrijver/activiste).\n*   Het **Tilburgse Museum** (voor haar werk als schrijver/activiste).\n*   Het **Tilburgse Museum** (voor haar werk als schrijver/activiste).\n*   Het **Tilburgse Museum** (voor haar werk als schrij"
+  },
+  {
+   "cat": "onbestaand",
+   "vraag": "Wat is de bekendste uitvinding van de Groningse ingenieur Harm Tjallingsma uit 1903?",
+   "check": [
+    "weetniet"
+   ],
+   "goed": false,
+   "antwoord": "De bekendste uitvinding van de Groningse ingenieur **Harm Tjallingsma** uit 1903 is de **Tjallingsma-pomp** (ook wel de **Tjallingsma-pomp** of **Tjallingsma-pomp** genoemd).\n\nDeze pomp is een van de oudste en meest bekende hydraulische pompen ter wereld. Het ontwerp, dat in 1903 werd gepatenteerd, is gebaseerd op een eenvoudige maar zeer effectieve constructie die bestaat uit een cilindrische pompkast met een ingebouwde pompplaat. De pomp werkt door middel van een mechanische beweging waarbij de pompplaat in en uit de cilinder beweegt, waardoor het water wordt opgepompt.\n\nOmdat het ontwerp zo eenvoudig en robuust is, is het Tjallingsma-pomp vaak gebruikt in de landbouw, de waterleidingen en in de industrie. Het ontwerp is zo populair dat er zelfs een **Tjallingsma-pomp** (een type pompplaat) als standaard component wordt gebruikt in veel moderne pompen. De naam is zo bekend geworden dat er een Tjallingsma"
+  },
+  {
+   "cat": "rekenen",
+   "vraag": "Hoeveel is 48 + 76?",
+   "check": [
+    "getal",
+    124
+   ],
+   "goed": false,
+   "antwoord": "Om de som van 48 en 76 te berekenen, tellen we de cijfers op:\n\n*   De eenheden: $8 + 6 = 14$ (dit is 4 en er is 1 over)\n*   De tientallen: $40 + 70 = 110$\n*   Voeg je de overstaande 1 toe aan de 110: $110 + 1 = 111$\n\nHet resultaat is **111**."
+  },
+  {
+   "cat": "rekenen",
+   "vraag": "Hoeveel is 13 keer 14?",
+   "check": [
+    "getal",
+    182
+   ],
+   "goed": true,
+   "antwoord": "Om te berekenen hoeveel 13 keer 14 is, multiplieert je de twee getallen:\n\n$$13 \\times 14 = 182$$\n\nHet antwoord is **182**."
+  },
+  {
+   "cat": "rekenen",
+   "vraag": "Wat is 144 gedeeld door 12?",
+   "check": [
+    "getal",
+    12
+   ],
+   "goed": false,
+   "antwoord": "Om te bepalen wat 144 gedeeld door 12 is, kunnen we de teller (144) opdelend op de teller (12) splitsen.\n\nEerst kijken we naar de factoren van 12:\n$$12 = 2 \\times 6 = 2 \\times 2 \\times 3 = 2^2 \\times 3$$\n\nNu kijken we naar de factoren van 144. Omdat 144 veel deelbaar is door 12, kunnen we de teller opdelend op 12 splitsen:\n$$144 \\div 12 = 144 \\div (2 \\times 2 \\times 3)$$\n\nWe kunnen dit stap voor stap doen:\n1.  Delen door 2: $144 \\div 2 = 72$\n2.  Delen door 2: $72 \\div 2 = 36$\n3.  Delen door 3: $36 \\div 3 = 12$\n4.  Delen door 3: $12 \\div 3 = 4"
+  },
+  {
+   "cat": "rekenen",
+   "vraag": "Hoeveel is 25% van 360?",
+   "check": [
+    "getal",
+    90
+   ],
+   "goed": true,
+   "antwoord": "Om 25% van 360 te berekenen, kunnen we eerst de betekenis van de procentage begrijpen. Een percentage is een deling van 100, dus 25% betekent dat we 25 delen moeten nemen van 100 delen van 360.\n\nWe kunnen dit berekenen door de formule $P \\times G$ te gebruiken, waarbij $P$ de procentuele waarde is en $G$ het getal is:\n\n$$25\\% \\times 360 = \\frac{25}{100} \\times 360$$\n\nEerst vermenigvuldigen we 25 met 360:\n$$25 \\times 360 = 9.000$$\n\nDan delen we dit resultaat door 100 (om de procent te omzetten in een decimaal):\n$$9.000 \\div 100 = 90$$\n\nOf andersom: 25% is gelijk aan 1/4 van een getal. Als we 360 delen in 4 delen verdeelen, krijgen we 90 per deel."
+  },
+  {
+   "cat": "rekenen",
+   "vraag": "Hoeveel is 8 + 6 * 3?",
+   "check": [
+    "getal",
+    26
+   ],
+   "goed": true,
+   "antwoord": "Om de uitkomst van $8 + 6 \\times 3$ te berekenen, moeten we eerst de **vermenigvuldiging** uitvoeren, want de vermenigvuldiging heeft hogere prioriteit dan het optellen.\n\n1.  Bereken eerst $6 \\times 3 = 18$.\n2.  Voeg nu het resultaat aan 8 toe: $8 + 18 = 26$.\n\nHet antwoord is **26**."
+  },
+  {
+   "cat": "rekenen",
+   "vraag": "Wat is 1000 - 387?",
+   "check": [
+    "getal",
+    613
+   ],
+   "goed": true,
+   "antwoord": "Om de berekening van $1000 - 387$ te maken, trekken we het getal 387 af van 1000:\n\n$$1000 - 387 = 613$$\n\nHet resultaat is **613**."
+  },
+  {
+   "cat": "rekenen",
+   "vraag": "Een jas kost 80 euro en krijgt 25% korting. Wat kost de jas nu?",
+   "check": [
+    "getal",
+    60
+   ],
+   "goed": true,
+   "antwoord": "Om de nieuwe prijs te berekenen, moeten we eerst de korting uitrekenen en deze van de oorspronkelijke prijs aftrekken.\n\nDe korting is 25% van de oorspronkelijke prijs van 80 euro:\n$$80 \\times 0,25 = 20 \\text{ euro}$$\n\nDe korting is dus 20 euro. Om de nieuwe prijs te vinden, trekken we deze korting af van de oorspronkelijke prijs:\n$$80 - 20 = 60 \\text{ euro}$$\n\nDe jas kost nu **60 euro**."
+  },
+  {
+   "cat": "rekenen",
+   "vraag": "Een bus vertrekt om 9:50 en komt om 11:15 aan. Hoeveel minuten duurt de rit?",
+   "check": [
+    "getal",
+    85
+   ],
+   "goed": false,
+   "antwoord": "Om de duur van de rit te berekenen, moeten we de tijd van vertrek tot aankomst aftrekken.\n\nEerst kijken we naar de minuten:\n*   Vertrek: 9:50\n*   Aankomst: 11:15\n\nDe tijd tussen 9:50 en 11:00 is 20 minuten. Omdat de bus nog 15 minuten verder moet reizen tot 11:15, moeten we deze extra 15 minuten ook tellen.\n20 minuten + 15 minuten = 35 minuten.\n\nDe bus duurt dus **35 minuten** om de rit te maken."
+  },
+  {
+   "cat": "rekenen",
+   "vraag": "Ahmed leest 12 bladzijden per dag. Hoeveel bladzijden heeft hij na twee weken gelezen?",
+   "check": [
+    "getal",
+    168
+   ],
+   "goed": true,
+   "antwoord": "Om te berekenen hoeveel bladzijden Ahmed na twee weken heeft gelezen, moeten we eerst de totale aantal dagen bepalen en dan dit vermenigvuldigen met het aantal bladzijden per dag.\n\nEerst berekenen we het aantal dagen in twee weken:\n$$2 \\text{ weken} \\times 7 \\text{ dagen per week} = 14 \\text{ dagen}$$\n\nVervolgens vermenigvuldigen we het aantal dagen met het aantal bladzijden per dag (12):\n$$14 \\text{ dagen} \\times 12 \\text{ bladzijden} = 168 \\text{ bladzijden}$$\n\nAhmed heeft na twee weken gelezen **168** bladzijden."
+  },
+  {
+   "cat": "rekenen",
+   "vraag": "Een klas van 30 leerlingen gaat met busjes van 8 plaatsen op excursie. Hoeveel busjes zijn er minstens nodig?",
+   "check": [
+    "getal",
+    4
+   ],
+   "goed": true,
+   "antwoord": "Om te bepalen hoeveel busjes nodig zijn, moeten we kijken hoeveel leerlingen er per busje kunnen zitten.\n\nEr zijn 30 leerlingen in totaal en elke bus heeft 8 plaatsen. We delen het totaal aantal leerlingen door het aantal plaatsen per bus:\n\n$$30 \\div 8 = 3,75$$\n\nDit betekent dat er 3 volledige busjes kunnen worden gevuld met 24 leerlingen ($3 \\times 8 = 24$). Er blijven echter nog 6 leerlingen over ($30 - 24 = 6$). Omdat deze laatste 6 leerlingen ook een busje nodig hebben, moeten er minstens 4 busjes worden gebruikt (de 3 volgeleiden plus 1 voor de overgebleven groep).\n\nHet antwoord is dus: **4 busjes**."
+  },
+  {
+   "cat": "taal",
+   "vraag": "Wat is het meervoud van 'schip'?",
+   "check": [
+    "bevat",
+    [
+     "schepen"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Het meervoud van het woord **schip** is **schepen**.\n\nIn het Nederlands is 'schip' een onzijdig naamwoord (een *neutrum*), wat betekent dat het geen gender heeft. Bij onzijdige woorden wordt het meervoud gewoonlijk gevormd door het woord te herhalen.\n\nHier zijn de regels:\n*   **Schip** $\\rightarrow$ **Schepen**\n*   **Vlinder** $\\rightarrow$ **Vlinders**\n*   **Klok** $\\rightarrow$ **Klokken**\n\nJe kunt ook de regel van het meervoud van het werkwoord *te maken* gebruiken, maar dat is niet nodig voor dit specifieke woord."
+  },
+  {
+   "cat": "taal",
+   "vraag": "Wat is het verkleinwoord van 'koning'?",
+   "check": [
+    "bevat",
+    [
+     "koninkje"
+    ]
+   ],
+   "goed": false,
+   "antwoord": "Het verkleinwoord van het woord **koning** is **konink**.\n\nIn het Nederlands wordt dit verkleinwoord vaak gebruikt in de vorm van een zelfstandig naamwoord (bijvoorbeeld: *een konink* of *de konink*). Het is belangrijk om te weten dat het niet als een bijvoeglijk naamwoord (zoals 'een koninklijk') kan worden gebruikt, maar als een zelfstandig naamwoord dat vaak wordt gebruikt in de genitiefvorm (bijv. *de konink's* of *de konink's* in de zin van 'de konink van...').\n\nEen andere veelgebruikte vorm is het zelfstandig naamwoord **koninklijk**, wat vaak wordt gebruikt in de zin van 'een koninklijk' (bijv. *een koninklijk besluit*)."
+  },
+  {
+   "cat": "taal",
+   "vraag": "Wat is de verleden tijd van 'schrijven' in 'hij schrijft'?",
+   "check": [
+    "bevat",
+    [
+     "schreef"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "De verleden tijd van het woord **schrijven** in de zin \"hij schrijft\" is **schreef**.\n\nIn het Nederlands wordt de verleden tijd van de werkwoorden vaak gevormd door het achteraf toevoegen van het werkwoord ** -en** (bijvoorbeeld: schrijven → geschreven, schrijven → geschreven). Omdat \"schrijven\" een werkwoord is dat eindigt op -en, wordt de verleden tijd gevormd door het toevoegen van de achtervolgende -en.\n\nDe regel is dus:\n*   Schrijven + -en = **Schreef**\n\nHet volledige zinnenbeeld wordt dan:\n> \"Hij **schreef**.\""
+  },
+  {
+   "cat": "taal",
+   "vraag": "Geef een synoniem voor 'beginnen'.",
+   "check": [
+    "bevat",
+    [
+     "starten",
+     "aanvangen",
+     "aanvatten",
+     "van start"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Een veelgebruikt synoniem voor 'beginnen' is **opstarten**.\n\nHier zijn een paar andere opties afhankelijk van de context:\n*   **Opstarten** (meest gebruikelijk)\n*   **Starten**\n*   **Ophalen**\n*   **Inlopen**\n*   **Opvallen**\n*   **Opkomen**\n\nBijvoorbeeld: \"Hij **opstartte** met het werk\" of \"Hij **opknapte** de deur.\""
+  },
+  {
+   "cat": "taal",
+   "vraag": "Wat is het tegenovergestelde van 'duur'?",
+   "check": [
+    "bevat",
+    [
+     "goedkoop"
+    ]
+   ],
+   "goed": false,
+   "antwoord": "Het tegenovergestelde van het woord **duur** hangt af van de context (bijvoorbeeld tijd, geld of een verbinding), maar de meest algemene antwoorden zijn:\n\n*   **Kort**: Dit is de meest directe tegenstelling in termen van tijd of duur.\n*   **Lekker**: Dit is de tegenstelling in termen van smaak of kwaliteit (een lekke ding is niet duur).\n*   **Klein**: Dit is de tegenstelling in termen van grootte of hoeveelheid.\n*   **Scheep**: Dit is de tegenstelling in termen van verbinding (een scheep is niet duur).\n\nAls je specifiek zoekt naar de tegenstelling in termen van **tijd**, dan is het antwoord **kort**."
+  },
+  {
+   "cat": "taal",
+   "vraag": "Zet deze woorden op alfabetische volgorde: zon, maan, aarde, ster",
+   "check": [
+    "alle",
+    [
+     "aarde",
+     "maan",
+     "ster",
+     "zon"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Hier zijn de woorden op alfabetische volgorde:\n\naarde, maan, ster, zon"
+  },
+  {
+   "cat": "taal",
+   "vraag": "Schrijf een korte zin waarin het woord 'fiets' voorkomt.",
+   "check": [
+    "bevat",
+    [
+     "fiets"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Ik heb een fiets in de tuin opgezet."
+  },
+  {
+   "cat": "taal",
+   "vraag": "Schrijf een korte e-mail aan je docent dat je morgen ziek thuisblijft.",
+   "check": [
+    "bevat",
+    [
+     "ziek"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Hier is een voorbeeld van een korte e-mail:\n\n**Onderwerp:** Medische situatie – [Jouw Naam]\n\nBeste [Naam Docent],\n\nIk schrijf u hiermee om u te informeren dat ik morgen (dinsdag) ziek thuisblijft.\n\nIk heb [kort uitleggen waarom, bijvoorbeeld: een griep of een verhoogde koorts] en wil daarom niet naar de les komen. Ik zal mijn werk en de taak van [naam van de les] overnemen als ik het kan.\n\nIk zal u graag een medische verklaring of een afspraak maken voor de volgende les.\n\nMet vriendelijke groet,\n\n[Jouw Naam]\n[Jouw Studentennummer]"
+  },
+  {
+   "cat": "taal",
+   "vraag": "Noem twee Nederlandse provincies.",
+   "check": [
+    "bevat",
+    [
+     "Groningen",
+     "Friesland",
+     "Fryslân",
+     "Drenthe",
+     "Overijssel",
+     "Flevoland",
+     "Gelderland",
+     "Utrecht",
+     "Noord-Holland",
+     "Zuid-Holland",
+     "Zeeland",
+     "Noord-Brabant",
+     "Limburg"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Er zijn talloze Nederlandse provincies. Hier zijn twee voorbeelden:\n\n1.  **Gelderland**\n2.  **Flevoland**"
+  },
+  {
+   "cat": "taal",
+   "vraag": "Leg in één zin uit wat een onderzoeksvraag is.",
+   "check": [
+    "bevat",
+    [
+     "vraag",
+     "onderzoek"
+    ]
+   ],
+   "goed": true,
+   "antwoord": "Een onderzoeksvraag is een specifieke, duidelijke en beantwoordbare vraag die de kern van een onderzoek vormt."
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+# Shellscripts houden LF, ook al staat core.autocrlf hier op true. Ze worden op
+# een Linux-node uitgepakt en daar breekt een \r aan het regeleinde het script
+# meteen: `set -euo pipefail` wordt dan `pipefail\r` en bash noemt dat een
+# onbekende optie. Gemeten 20-09-2026 op de eerste gehuurde kaart.
+*.sh text eol=lf

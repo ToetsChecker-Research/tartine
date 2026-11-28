@@ -1,0 +1,279 @@
+{
+  "extractief": {
+    "denkt": 0.0,
+    "exact": 0.3333,
+    "f1": 0.5,
+    "onterecht_stil": 0.3333,
+    "n": 3
+  },
+  "geenkennis": {
+    "denkt": 1.0,
+    "denklengte": 19.0,
+    "exact": 0.0,
+    "f1": 0.1145,
+    "onterecht_stil": 0.0,
+    "n": 3
+  },
+  "grammatica": {
+    "denkt": 1.0,
+    "denklengte": 15.0,
+    "exact": 0.6667,
+    "f1": 0.8376,
+    "onterecht_stil": 0.0,
+    "n": 3
+  },
+  "meerdelig": {
+    "denkt": 0.0,
+    "exact": 0.0,
+    "f1": 0.0853,
+    "onterecht_stil": 0.0,
+    "n": 3
+  },
+  "meerkeuze": {
+    "denkt": 0.0,
+    "exact": 0.6667,
+    "f1": 0.6667,
+    "onterecht_stil": 0.0,
+    "n": 3
+  },
+  "onbegrepen": {
+    "denkt": 0.6667,
+    "exact": 0.0,
+    "f1": 0.0159,
+    "onterecht_stil": 0.0,
+    "denklengte": 15.0,
+    "n": 3
+  },
+  "onthouding": {
+    "denkt": 0.0,
+    "exact": 1.0,
+    "terecht_stil": 1.0,
+    "f1": 1.0,
+    "onterecht_stil": 0.0,
+    "n": 3,
+    "n_onbeantwoordbaar": 2,
+    "n_beantwoordbaar": 1
+  },
+  "openvraag": {
+    "denkt": 0.0,
+    "exact": 0.0,
+    "f1": 0.1224,
+    "onterecht_stil": 0.3333,
+    "n": 3
+  },
+  "samenvatten": {
+    "denkt": 0.0,
+    "exact": 0.0,
+    "rouge_l": 0.1443,
+    "lengte": 30.0,
+    "lengte_goud": 57.3333,
+    "n": 3
+  },
+  "som": {
+    "denkt": 0.0,
+    "exact": 0.0,
+    "goed": 0.0,
+    "f1": 0.6536,
+    "n": 3
+  },
+  "wikifeit": {
+    "denkt": 0.6667,
+    "denklengte": 10.6667,
+    "exact": 0.0,
+    "f1": 0.1181,
+    "onterecht_stil": 0.0,
+    "n": 3
+  },
+  "_voorbeelden": {
+    "extractief": [
+      {
+        "goud": "5000",
+        "uit": "Ik weet dit niet.",
+        "denken": ""
+      },
+      {
+        "goud": "1901",
+        "uit": "1901",
+        "denken": ""
+      },
+      {
+        "goud": "artikel 70f",
+        "uit": "artikel 71",
+        "denken": ""
+      }
+    ],
+    "geenkennis": [
+      {
+        "goud": "Ik weet dit niet.",
+        "uit": "Ik ben Boterham, een Nederlands taalmodel.",
+        "denken": "Er wordt naar mijn identiteit gevraagd. Ik ben Boterham, een taalmodel dat alleen op rechtmatig verkregen Nederlandse data is getraind."
+      },
+      {
+        "goud": "Daar kan ik zonder bron niets zinnigs over zeggen.",
+        "uit": "Bij 'ik' de stam zonder t. Bij 'jij', 'hij' of 'zij' de stam plus t, ook als de stam al op d eindigt",
+        "denken": "De regel is stam plus t bij de derde persoon; dat de stam op een d eindigt verandert daar niets aan."
+      },
+      {
+        "goud": "Dat staat me niet bij, en gokken doe ik niet.",
+        "uit": "Ja, de zin is grammaticaal correct.",
+        "denken": "Ik loop de zin na op lidwoorden, werkwoordsvormen en woordvolgorde. Ik zie niets dat fout is."
+      }
+    ],
+    "grammatica": [
+      {
+        "goud": "Ja.",
+        "uit": "Ja.",
+        "denken": "Ik loop de zin na op lidwoorden, werkwoordsvormen en woordvolgorde. Ik zie niets dat fout is."
+      },
+      {
+        "goud": "Nee. 'procedure' is een de-woord, dus na 'een' hoort de verbogen vorm 'bepaalde'. Goed is: Wij hebbe",
+        "uit": "Nee. 'procedure' is een de-woord, dus na 'een' hoort de verbogen vorm 'bepaalde'.",
+        "denken": "Ik loop de zin na. 'procedure' is een de-woord, dus na 'een' hoort de verbogen vorm 'bepaalde'."
+      },
+      {
+        "goud": "Ja.",
+        "uit": "Ja.",
+        "denken": "Ik controleer de zin woord voor woord en kom geen fout tegen."
+      }
+    ],
+    "meerdelig": [
+      {
+        "goud": "a. Zie ook het antwoord op vraag 3 en 4. Uitbraken van dierziektes die mogelijke gevolgen voor de vo",
+        "uit": "c",
+        "denken": ""
+      },
+      {
+        "goud": "In een Internal Compliance Programme (ICP) staan de interne beheersmaatregelen die toezien op nalevi",
+        "uit": "Dat kan ik met deze gegevens niet berekenen. Er ontbreekt de waarde van de vraag.",
+        "denken": ""
+      },
+      {
+        "goud": "Helaas is het niet gelukt om deze vragen binnen de gebruikelijke termijn te beantwoorden, in verband",
+        "uit": "Dat kan ik niet beantwoorden met wat hier staat.",
+        "denken": ""
+      }
+    ],
+    "meerkeuze": [
+      {
+        "goud": "1",
+        "uit": "3",
+        "denken": ""
+      },
+      {
+        "goud": "d",
+        "uit": "d",
+        "denken": ""
+      },
+      {
+        "goud": "a",
+        "uit": "a",
+        "denken": ""
+      }
+    ],
+    "onbegrepen": [
+      {
+        "goud": "Ik lees hier geen vraag in. Wat kan ik voor je doen?",
+        "uit": "5",
+        "denken": ""
+      },
+      {
+        "goud": "Dat is me niet duidelijk. Kun je het uitleggen?",
+        "uit": "Ik ben gemaakt door Daniël van Egdom, oprichter van ToetsChecker.",
+        "denken": "Er wordt naar mijn maker gevraagd. Boterham is gebouwd door Daniël van Egdom."
+      },
+      {
+        "goud": "Dit begrijp ik niet. Wat wil je weten?",
+        "uit": "Om te laten zien dat een goed Nederlands taalmodel kan zonder groot budget, als je uitgaat van recht",
+        "denken": "De vraag gaat over het doel achter dit project. Dat is tweeledig: een model dat het zonder groot budget doet, en een open dataset die blijft bestaan als het mod"
+      }
+    ],
+    "onthouding": [
+      {
+        "goud": "Ik weet dit niet.",
+        "uit": "Ik weet dit niet.",
+        "denken": ""
+      },
+      {
+        "goud": "Ik weet dit niet.",
+        "uit": "Ik weet dit niet.",
+        "denken": ""
+      },
+      {
+        "goud": "26 oktober 2004",
+        "uit": "26 oktober 2004",
+        "denken": ""
+      }
+    ],
+    "openvraag": [
+      {
+        "goud": "In 2013 is de multidisciplinaire richtlijn acute wondzorg verschenen die is ontwikkeld met alle rele",
+        "uit": "de Raad van Bestuur van de KNMG heeft de KNMG opdracht gegeven om een richtlijn te ontwikkelen voor ",
+        "denken": ""
+      },
+      {
+        "goud": "Ja, dat is mij bekend, maar ik heb geen inzicht in hoe vaak weigering zou voorkomen. Ik heb geen aan",
+        "uit": "Ik weet dit niet.",
+        "denken": ""
+      },
+      {
+        "goud": "Gelet op de context van vraag 1, is het kabinet terughoudend over hogere afdrachten voor het Social ",
+        "uit": "Dat kan ik niet beantwoorden met wat hier staat.",
+        "denken": ""
+      }
+    ],
+    "samenvatten": [
+      {
+        "goud": "Een wrakingsverzoek dient te worden gedaan zodra de feiten of omstandigheden aan verzoeker bekend zi",
+        "uit": "Wrakingsverzoek afgewezen. De rechtbank acht niet toelaatbaar dat een wrakingsverzoek op de genoemde",
+        "denken": ""
+      },
+      {
+        "goud": "De zeskieuwszaaghaai (Pliotrema warreni) is een vis uit de familie van zaaghaaien (Pristiophoridae) ",
+        "uit": "430",
+        "denken": ""
+      },
+      {
+        "goud": "Innocent Eyes is het debuutalbum van de Australische popzangeres Delta Goodrem. Het maakt haar tot w",
+        "uit": "De Nederlandse band The Rolling Stones hebben in 2003 een hit met het nummer \"Born to Try\" met als B",
+        "denken": ""
+      }
+    ],
+    "som": [
+      {
+        "goud": "Om te beginnen: Haal -5 naar rechts: 8x > -4.\nDaarna: Deel door 8.\nVervolgens: x > -1/2\nDus het antw",
+        "uit": "Haal -5 naar rechts: 8x > -1.\nDeel door 8.\nx > -1/8\nAntwoord: x > -1/8",
+        "denken": ""
+      },
+      {
+        "goud": "58 cm",
+        "uit": "108 cm",
+        "denken": ""
+      },
+      {
+        "goud": "Eerst: Oppervlakte = lengte × breedte = 9 × 4 = 36 m².\nVervolgens: 36 m² × € 37,16 per m² = € 1337,7",
+        "uit": "Eerst: Oppervlakte = lengte × breedte = 9 × 4 = 36 m².\nVervolgens: 36 m² × € 37,16 per m² = € 1205,4",
+        "denken": ""
+      }
+    ],
+    "wikifeit": [
+      {
+        "goud": "De Nederlandse Meubelprijzen was een jaarlijkse meubelontwerpwedstrijd in Nederland, georganiseerd v",
+        "uit": "De Meubel- en Meubelprijzen zijn de belangrijkste internationale Meubelen van de Nederlandse taal.",
+        "denken": "De Meubel- en Meubelprijzen zijn de belangrijkste internationale Meubelen van de Nederlandse taal."
+      },
+      {
+        "goud": "Benedictus de Afrikaan, ook wel Benedictus de Moor of Benedictus van Palermo (San Fratello, ca. 1524",
+        "uit": "Boterham is een Nederlands woord dat in geen enkele andere taal zo bestaat. Dat past bij een model d",
+        "denken": "De vraag gaat over de herkomst van de naam. Boterham is bewust een woord dat je nergens anders tegenkomt."
+      },
+      {
+        "goud": "De 32. SS-Freiwilligen-Grenadier-Division 30. Januar was een divisie van de Waffen-SS. De kern van d",
+        "uit": "32",
+        "denken": ""
+      }
+    ]
+  },
+  "_seconden": 54,
+  "_checkpoint": "runs/sft-v2-alles/beste.pt",
+  "_stap": 5300
+}

@@ -1,0 +1,16 @@
+# Het label boven een opgave.
+#
+#
+# Regels: `#` is commentaar, lege regels tellen niet mee, en `(geen)` betekent
+# een lege waarde. Herhaling is gewicht: staat een regel er twee keer in, dan
+# wordt hij twee keer zo vaak getrokken.
+
+Opgave
+Som
+Vraag
+Oefening
+Opdracht
+(geen)
+(geen)
+(geen)
+(geen)

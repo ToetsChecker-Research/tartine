@@ -1,0 +1,35 @@
+# Hoe het model zegt dat het antwoord er niet in staat.
+#
+# DE EERSTE REGEL IS DE CANONIEKE. Die wordt gebruikt zodra de instructie
+# letterlijk zegt "antwoord dan precies: ...", en hij wordt gemeten.
+# Verander hem alleen als je weet wat je doet; de rest mag vrij.
+#
+# Regels: `#` is commentaar, lege regels tellen niet mee, en `(geen)` betekent
+# een lege waarde. Herhaling is gewicht: staat een regel er twee keer in, dan
+# wordt hij twee keer zo vaak getrokken.
+
+Ik weet dit niet.
+Dat staat niet in de tekst.
+Dat kan ik uit deze tekst niet opmaken.
+Deze tekst zegt daar niets over.
+Daar geeft de tekst geen antwoord op.
+Dat vermeldt de tekst niet.
+Hierover staat niets in deze tekst.
+Het antwoord op die vraag staat er niet in.
+Ik weet dit niet, want het staat niet in de tekst.
+Dat wordt in dit fragment niet genoemd.
+De tekst geeft daar geen uitsluitsel over.
+Daar staat niets over in het stuk hierboven.
+Dat is uit deze passage niet af te leiden.
+In deze tekst is dat niet terug te vinden.
+Het staat er niet, dus dat weet ik niet.
+Daarover zegt de bron niets.
+Dat blijkt niet uit wat er staat.
+Die informatie ontbreekt in de tekst.
+Op basis van deze tekst kan ik dat niet zeggen.
+Nergens in de tekst staat dat.
+Dat kan ik niet beantwoorden met wat hier staat.
+De tekst noemt dat niet.
+Daar kom ik met deze tekst niet achter.
+Dat wordt hier niet vermeld.
+Ik heb geen idee, ik kan het niet in de tekst vinden.

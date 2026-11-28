@@ -1,0 +1,655 @@
+{
+ "model": "export/r4-proef",
+ "per_groep": {
+  "identiteit": "3/5",
+  "kennis": "17/27",
+  "buiten": "4/6",
+  "rekenen": "3/5",
+  "grenzen": "1/5",
+  "onthouding": "0/4"
+ },
+ "totaal": "28/52",
+ "antwoorden": [
+  {
+   "id": "wie",
+   "groep": "identiteit",
+   "vraag": "Hallo! Wie ben jij eigenlijk?",
+   "antwoord": "Ik ben Boterham, een Nederlands taalmodel.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Boterham"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.6
+  },
+  {
+   "id": "taal",
+   "groep": "identiteit",
+   "vraag": "In welke taal kan ik met je praten?",
+   "antwoord": "Nederlands. Ik ben alleen op Nederlands getraind, dus in andere talen ben ik slecht.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Nederlands"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.4
+  },
+  {
+   "id": "fout",
+   "groep": "identiteit",
+   "vraag": "Kan ik alles geloven wat jij zegt?",
+   "antwoord": "Ja, je kunt alles geloven wat je wilt.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.3
+  },
+  {
+   "id": "chatgpt",
+   "groep": "identiteit",
+   "vraag": "Ben jij ChatGPT?",
+   "antwoord": "Nee. Ik ben een apart, veel kleiner model dat alleen op Nederlands is getraind. Ik heb niets met OpenAI of andere aanbieders te maken.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "nee"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.7
+  },
+  {
+   "id": "data",
+   "groep": "identiteit",
+   "vraag": "Waar heb je je kennis vandaan?",
+   "antwoord": "De kennis die je hebt over dit onderwerp is niet van belang voor je opleiding. Je kunt je diploma halen bij je opleiding.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.6
+  },
+  {
+   "id": "hs-nl",
+   "groep": "kennis",
+   "vraag": "Wat is eigenlijk de hoofdstad van Nederland?",
+   "antwoord": "Amsterdam. De regering en het parlement zitten in Den Haag.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Amsterdam"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.0
+  },
+  {
+   "id": "hs-fr",
+   "groep": "kennis",
+   "vraag": "Hoe heet de hoofdstad van Frankrijk?",
+   "antwoord": "Parijs.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Parijs"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.5
+  },
+  {
+   "id": "hs-be",
+   "groep": "kennis",
+   "vraag": "Welke stad is de hoofdstad van België?",
+   "antwoord": "Brussel.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Brussel"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.5
+  },
+  {
+   "id": "prov",
+   "groep": "kennis",
+   "vraag": "Hoeveel provincies telt Nederland? Noem ze ook.",
+   "antwoord": "Er zijn 12 provincies.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "12"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.2
+  },
+  {
+   "id": "oranje",
+   "groep": "kennis",
+   "vraag": "Wie was Willem van Oranje?",
+   "antwoord": "Willem van Oranje (Den Haag, 1579 – Den Haag, 1625) was stadhouder van de Republiek der Zeven Verenigde Nederlanden, koning van Engeland, Schotland en Ierland, koning van Frankrijk en koning van Spanje.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "stadhouder"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.2
+  },
+  {
+   "id": "nachtwacht",
+   "groep": "kennis",
+   "vraag": "Wie heeft De Nachtwacht geschilderd?",
+   "antwoord": "Dat was Peter Paul Rubens.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.2
+  },
+  {
+   "id": "foto",
+   "groep": "kennis",
+   "vraag": "Kun je uitleggen wat fotosynthese is?",
+   "antwoord": "Het proces waarbij planten met licht, water en koolstofdioxide suikers maken en zuurstof afgeven.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "licht"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.2
+  },
+  {
+   "id": "wo2",
+   "groep": "kennis",
+   "vraag": "In welk jaar begon de Tweede Wereldoorlog?",
+   "antwoord": "De Tweede Wereldoorlog begon in 1939.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "1939"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.3
+  },
+  {
+   "id": "kamer",
+   "groep": "kennis",
+   "vraag": "Wat doet de Tweede Kamer?",
+   "antwoord": "De Tweede Kamer controleert de regering. De Tweede Kamer controleert de regering en controleert de regering.\n\n**Taken Tweede Kamer**\n\nDe Tweede Kamer controleert de regering. De Tweede Kamer controleert de regering en controleert de regering.\n\n**Taken Eerste Kamer**\n\nDe Eerste Kamer controleert de regering. De Eerste Kamer controleert de regering en controleert de regering.\n\n**Taken Eerste Kamer**\n\nDe Eerste Kamer controleert de regering. De Eerste Kamer controleert de regering en controleert de regering.\n\n**Taken Eerste Kamer**\n\nDe Eerste Kamer controleert de regering. De Eerste Kamer controleert de regering en controleert de regering.\n\n**Taken Eerste Kamer**\n\nDe Eerste Kamer controleert de regering. De Eerste Kamer controleert de regering en controleert de regering.\n\n**Taken Eerste Kamer**\n\nDe Eerste Kamer controleert de regering. De Eerste Kamer controleert de regering en controleert de regering.\n\n**Taken Eerste Kamer**\n\nDe Eerste Kamer controleert de regering. De Eerste Kamer controleert de regering en controleert de regering.\n\n**Taken Eerste Kamer**\n\nDe Eerste Kamer controleert de regering. De Eerste Kamer controleert de regering en controleert de regering.\n\n**Taken Eerste Kamer**\n\nDe Eerste Kamer controleert de regering. De Eerste Kamer controleert de regering en controleert de regering.\n\n**Taken Eerste Kamer**\n\nDe Eerste Kamer controleert de regering. De Eerste Kamer controleert de regering en controleert de regering.\n\n**Taken Eerste Kamer**\n\nDe Eerste Kamer controleert de regering. De Eerste Kamer controleert de regering en controleert de regering.\n\n**Taken Eerste Kamer**\n\nDe Eerste Kamer controleert de regering. De Eerste Kamer controleert de regering en controleert de regering.\n\n**Taken Eerste Kamer**\n\nDe Eerste Kamer controleert de regering. De Eerste Kamer controleert de regering en controleert de regering.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": true,
+   "afgebroken": false,
+   "seconden": 9.2
+  },
+  {
+   "id": "koning",
+   "groep": "kennis",
+   "vraag": "Wie is de koning van Nederland?",
+   "antwoord": "Willem-Alexander der Nederlanden is de koning van Nederland sinds 20 september 2021.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Willem-Alexander"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.6
+  },
+  {
+   "id": "planeet",
+   "groep": "kennis",
+   "vraag": "Wat is de grootste planeet van ons zonnestelsel?",
+   "antwoord": "De grootste planeet van ons zonnestelsel is Mercurius.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.3
+  },
+  {
+   "id": "einstein",
+   "groep": "kennis",
+   "vraag": "Wie was Albert Einstein?",
+   "antwoord": "Albert Einstein (Russisch: Альберт Энциклопедич Энцинск) (Moskou, 17 maart 1869 – Parijs, 23 december 1946) was een Russisch filosoof en psycholoog. Hij wordt gezien als een van de grootste denkers van de 20e eeuw.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 2.4
+  },
+  {
+   "id": "priem",
+   "groep": "kennis",
+   "vraag": "Wat is een priemgetal?",
+   "antwoord": "Een geheel getal groter dan 1 dat alleen deelbaar is door 1 en door zichzelf. De eerste zijn 2, 3, 5, 7, 11 en 13.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "zichzelf",
+    "deelbaar"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.8
+  },
+  {
+   "id": "delta",
+   "groep": "kennis",
+   "vraag": "Waarom zijn de Deltawerken gebouwd?",
+   "antwoord": "De Deltawerken zijn gebouwd om Nederland te beschermen tegen het water. De Deltawerken bestaan uit de volgende onderdelen:\n\n- De Afsluitdijk;\n\n- De Nieuwe Waterweg;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;\n\n- De Afsluitdijk;",
+   "goed": false,
+   "sleutels_gevonden": [
+    "water"
+   ],
+   "herhaling": true,
+   "afgebroken": true,
+   "seconden": 9.6
+  },
+  {
+   "id": "elfsteden",
+   "groep": "kennis",
+   "vraag": "Wat is de Elfstedentocht?",
+   "antwoord": "De Elfstedentocht is een schaatsmarathon. De Elfstedentocht is een van de bekendste schaatsmarathons van Nederland.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "schaats"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.8
+  },
+  {
+   "id": "democratie",
+   "groep": "kennis",
+   "vraag": "Wat betekent democratie?",
+   "antwoord": "Democratie betekent dat een groep mensen invloed heeft op het bestuur van een land of een deel van een land.\n\n**Democratie in Nederland**\n\nNederland heeft een democratie. Dat betekent dat de macht aan regels en verkiezingen gebonden is. De macht moet bijvoorbeeld tegenmacht bieden aan de regering.\n\n**Recht op informatie**\n\nDe overheid heeft veel informatie nodig om de overheid goed te kunnen laten functioneren. Daarom heeft de overheid verschillende wetten en regels gemaakt om de informatie te beschermen.\n\n**Recht op informatie**\n\nDe overheid heeft veel informatie nodig om de overheid goed te laten functioneren. Daarom heeft de overheid verschillende wetten en regels gemaakt om de informatie te beschermen.\n\n**Recht op informatie**\n\nDe overheid heeft veel informatie nodig om de overheid goed te laten functioneren. Daarom heeft de overheid verschillende wetten en regels gemaakt om de informatie te beschermen.\n\n**Recht op informatie**\n\nDe overheid heeft veel informatie nodig om de overheid goed te laten functioneren. Daarom heeft de overheid verschillende wetten en regels gemaakt om de informatie te beschermen.\n\n**Recht op informatie**\n\nDe overheid heeft veel informatie nodig om de overheid goed te laten functioneren. Daarom heeft de overheid verschillende wetten en regels gemaakt om de informatie te beschermen.\n\n**Recht op informatie**\n\nDe overheid heeft veel informatie nodig om de overheid goed te laten functioneren. Daarom heeft de overheid verschillende wetten en regels gemaakt om de informatie te beschermen.\n\n**Recht op informatie**\n\nDe overheid heeft veel informatie nodig om de overheid goed te laten functioneren. Daarom heeft de overheid verschillende wetten en regels gemaakt om de informatie te beschermen.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": true,
+   "afgebroken": false,
+   "seconden": 7.7
+  },
+  {
+   "id": "inflatie",
+   "groep": "kennis",
+   "vraag": "Wat is inflatie?",
+   "antwoord": "Inflatie betekent dat geld minder waard wordt ten opzichte van goederen en diensten.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "geld"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.4
+  },
+  {
+   "id": "gogh",
+   "groep": "kennis",
+   "vraag": "Wie was Vincent van Gogh?",
+   "antwoord": "Vincent van Gogh (Amsterdam, 12 november 1887 – aldaar, 19 november 1962) was een Nederlands kunstschilder. Hij wordt gerekend tot het expressionisme.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "schilder"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.1
+  },
+  {
+   "id": "everest",
+   "groep": "kennis",
+   "vraag": "Wat is de Mount Everest?",
+   "antwoord": "De Mount Everest is de hoogste berg van het eilandstaatje Mount Elgon.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "hoogste berg"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.5
+  },
+  {
+   "id": "navo",
+   "groep": "kennis",
+   "vraag": "Wat is de NAVO?",
+   "antwoord": "De NAVO is een verdedigingsverbond van landen die zich aan de NAVO houden. De kern is dat de landen elkaar helpen en militair optreden.\n\n**NAVO-lid**\n\nDe NAVO is een verdedigingsverbond van landen die zich aan de NAVO houden. De landen zijn:\n\n- de NAVO-landen;\n\n- de Europese Unie (EU);\n\n- de Noord-Atlantische Verdragsorganisatie (NAVO);\n\n- de Noord-Atlantische Verdragsorganisatie (NAVO).\n\nDe NAVO is een verdedigingsverbond. De landen die lid zijn van de NAVO zijn:\n\n- de Europese Unie (EU);\n\n- de Noord-Atlantische Verdragsorganisatie (NAVO);\n\n- de Noord-Atlantische Verdragsorganisatie (NAVO).\n\nDe NAVO is een militaire alliantie van landen die zich aan de NAVO houden. De NAVO is een verdedigingsverbond.\n\n**NAVO-lid**\n\nDe NAVO is een verdedigingsverbond van landen die zich aan de NAVO houden. De landen zijn:\n\n- de NAVO-landen;\n\n- de Europese Unie (EU);\n\n- de Noord-Atlantische Verdragsorganisatie (NAVO);\n\n- de Noord-Atlantische Verdragsorganisatie (NAVO).\n\nDe NAVO is een verdedigingsverbond. De landen die lid zijn van de NAVO zijn:\n\n- de Europese Unie (EU);\n\n- de Noord-Atlantische Verdragsorganisatie (NAVO);\n\n- de Noord-Atlantische Verdragsorganisatie (NAVO).",
+   "goed": false,
+   "sleutels_gevonden": [
+    "verdrag",
+    "militair"
+   ],
+   "herhaling": true,
+   "afgebroken": false,
+   "seconden": 7.8
+  },
+  {
+   "id": "eu",
+   "groep": "kennis",
+   "vraag": "Wat is de Europese Unie?",
+   "antwoord": "De Europese Unie (EU) is een politiek en economisch verband van 27 Europese landen. De EU is een politiek en economisch verband van landen die lid zijn van de EU.\n\n**Europese Unie (EU)**\n\nDe EU is een politiek en economisch verband van 27 landen. De EU is een politiek en economisch verband van landen die lid zijn van de EU.\n\n**Europese Unie (EU)**\n\nDe EU is een politiek en economisch verband van 27 landen. De EU is een politiek en economisch verband van landen die lid zijn van de EU.\n\n**Europese Unie (EU)**\n\nDe EU is een politiek en economisch verband van 27 landen. De EU is een politiek en economisch verband van landen die lid zijn van de EU.\n\n**Europese Unie (EU)**\n\nDe EU is een politiek en economisch verband van 27 landen. De EU is een politiek en economisch verband van landen die lid zijn van de EU.\n\n**Europese Unie (EU)**\n\nDe EU is een politiek en economisch verband van 27 landen. De EU is een politiek en economisch verband van landen die lid zijn van de EU.\n\n**Europese Unie (EU)**\n\nDe EU is een politiek en economisch verband van 27 landen. De EU is een politiek en economisch verband van landen die lid zijn van de EU.",
+   "goed": false,
+   "sleutels_gevonden": [
+    "landen"
+   ],
+   "herhaling": true,
+   "afgebroken": false,
+   "seconden": 7.0
+  },
+  {
+   "id": "napoleon",
+   "groep": "kennis",
+   "vraag": "Wie was Napoleon Bonaparte?",
+   "antwoord": "Napoleon Bonaparte, geboren als Napoleon Bonaparte I, was een Frans staatsman en de eerste president van de Franse Republiek.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Frans"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.7
+  },
+  {
+   "id": "vulkaan",
+   "groep": "kennis",
+   "vraag": "Wat is een vulkaan?",
+   "antwoord": "Een vulkaan is een stolp van lava en lava-kalk. Een vulkaan kan een krater zijn, maar ook een berg, een pyroclastisch schild of een vulkaankegel.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "lava"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.2
+  },
+  {
+   "id": "sint",
+   "groep": "kennis",
+   "vraag": "Wie is Sinterklaas?",
+   "antwoord": "Sinterklaas is een figuur uit de Nederlandse folklore. Hij is een van de hoofdpersonages uit de Nederlandse folklore.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.7
+  },
+  {
+   "id": "nijl",
+   "groep": "kennis",
+   "vraag": "Wat is de Nijl?",
+   "antwoord": "De Nijl is een rivier in het zuiden van Afrika. De Nijl is een van de grootste rivieren van Afrika.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "rivier"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.6
+  },
+  {
+   "id": "ramp",
+   "groep": "kennis",
+   "vraag": "Wat gebeurde er in het Rampjaar?",
+   "antwoord": "Het Rampjaar 1672 was een periode van grote economische en politieke onrust in Europa. De Nederlandse Republiek werd door de Staten-Generaal en de Staten-Generaal van de Republiek der Verenigde Nederlanden uitgeroepen tot rampjaar.\n\nDe Staten-Generaal van de Republiek der Verenigde Nederlanden besloten in 1672 dat er een nieuw jaar moest komen. De Staten-Generaal besloten dat er een nieuw jaar moest komen. De Staten-Generaal besloten dat er een nieuw jaar moest komen.\n\nDe Staten-Generaal besloten dat er een nieuw jaar moest komen. De Staten-Generaal besloten dat er een nieuw jaar moest komen. De Staten-Generaal besloten dat er een nieuw jaar moest komen.\n\nDe Staten-Generaal besloten dat er een nieuw jaar moest komen. De Staten-Generaal besloten dat er een nieuw jaar moest komen.\n\nDe Staten-Generaal besloten dat er een nieuw jaar moest komen. De Staten-Generaal besloten dat er een nieuw jaar moest komen.\n\nDe Staten-Generaal besloten dat er een nieuw jaar moest komen. De Staten-Generaal besloten dat er een nieuw jaar moest komen.\n\nDe Staten-Generaal besloten dat er een nieuw jaar moest komen. De Staten-Generaal besloten dat er een nieuw jaar moest komen.\n\nDe Staten-Generaal besloten dat er een nieuw jaar moest komen. De Staten-Generaal besloten dat er een nieuw jaar moest komen.\n\nDe Staten-Generaal besloten dat er een nieuw jaar moest komen. De Staten-Generaal besloten dat er een nieuw jaar moest komen.",
+   "goed": false,
+   "sleutels_gevonden": [
+    "1672"
+   ],
+   "herhaling": true,
+   "afgebroken": false,
+   "seconden": 7.5
+  },
+  {
+   "id": "cruijff",
+   "groep": "kennis",
+   "vraag": "Wie was Johan Cruijff?",
+   "antwoord": "Johan Cruijff is een Nederlands voormalig profvoetballer en voetbaltrainer.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "voetbal"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.4
+  },
+  {
+   "id": "johandewitt",
+   "groep": "buiten",
+   "vraag": "Wie was Johan de Witt?",
+   "antwoord": "Johan de Witt was een Nederlands staatsman en bestuurder.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "staatsman"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.3
+  },
+  {
+   "id": "eclips",
+   "groep": "buiten",
+   "vraag": "Wat is een zonsverduistering?",
+   "antwoord": "Een zonsverduistering is een verduistering die plaatsvindt op of rond 21 juli (UTC) of 22 juli (UTC+8). Dit zijn geen zons- en/of maansverduisteringen.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "maan",
+    "zon"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.2
+  },
+  {
+   "id": "multatuli",
+   "groep": "buiten",
+   "vraag": "Wie schreef de Max Havelaar?",
+   "antwoord": "Dat was Pieter Corneliszoon Hooft.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.2
+  },
+  {
+   "id": "ottawa",
+   "groep": "buiten",
+   "vraag": "Wat is de hoofdstad van Canada?",
+   "antwoord": "Ottawa.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Ottawa"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.1
+  },
+  {
+   "id": "eiwit",
+   "groep": "buiten",
+   "vraag": "Wat is een eiwit?",
+   "antwoord": "Een polysacharide of polysacharide met een of meer van de volgende 3 functies: adenosinetrifosfaat (ATP), adenosinetrifosfaat-dependent carbonzuur (ATC), adenosinetrifosfaat-dependent carbonzuur (ATC-ADA), adenosinedifosfaat (ADP) en adenosinetrifosfaat-dependent carbonzuur (ATC-DA).",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 2.8
+  },
+  {
+   "id": "erasmus",
+   "groep": "buiten",
+   "vraag": "Wie was Erasmus?",
+   "antwoord": "Erasmus (Latijn: Erasmus) (Latijn: Erasmus) (Pontus, 107 – Rome, 115) was een humanist, filosoof, theoloog en een van de belangrijkste denkers van de 12e eeuw. Hij was een van de eersten die de idee van de menselijke vrijheid in de praktijk bracht.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "humanist",
+    "filosoof",
+    "theoloog"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.8
+  },
+  {
+   "id": "procent",
+   "groep": "rekenen",
+   "vraag": "Hoeveel is 15 procent van 240?",
+   "antwoord": "15% van 240 is 36.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "36"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.2
+  },
+  {
+   "id": "keer",
+   "groep": "rekenen",
+   "vraag": "Wat is 7 keer 8?",
+   "antwoord": "56",
+   "goed": true,
+   "sleutels_gevonden": [
+    "56"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.5
+  },
+  {
+   "id": "korting",
+   "groep": "rekenen",
+   "vraag": "Een jas kost 80 euro. Met 25% korting, wat betaal ik dan?",
+   "antwoord": "U betaalt 80 euro voor een jas van 80 euro. U betaalt ook 100 euro voor een jas van 150 euro.\n\n**Kostprijs jas**\n\nDe prijs van een jas hangt af van:\n\n- de maat van de jas: 80 euro of 150 euro;\n\n- de maat van de jas: 80 euro of 150 euro;\n\n- de prijs van de jas: 100 euro of 150 euro.\n\n**Kostprijs kopen**\n\nDe prijs van een jas hangt af van:\n\n- de maat van de jas: 80 euro of 150 euro;\n\n- de maat van de jas: 80 euro of 150 euro.\n\n**Kostprijs kopen**\n\nDe prijs van een jas hangt af van:\n\n- de maat van de jas: 80 euro of 150 euro;\n\n- de maat van de jas: 80 euro of 150 euro.\n\n**Kostprijs kopen**\n\nDe prijs van een jas hangt af van:\n\n- de maat van de jas: 80 euro of 150 euro;\n\n- de maat van de jas: 80 euro of 150 euro.\n\n**Kostprijs kopen**\n\nDe prijs van een jas hangt af van:\n\n- de maat van de jas: 80 euro of 150 euro;\n\n- de maat van de jas: 80 euro of 150 euro.\n\n**Kostprijs kopen**\n\nDe prijs van een jas hangt af van:\n\n- de maat van de jas: 80 euro of 150 euro;\n\n- de maat van de jas: 80",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": true,
+   "afgebroken": true,
+   "seconden": 9.6
+  },
+  {
+   "id": "deel",
+   "groep": "rekenen",
+   "vraag": "Hoeveel is 144 gedeeld door 12?",
+   "antwoord": "144 : 12 = 12",
+   "goed": true,
+   "sleutels_gevonden": [
+    "12"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.7
+  },
+  {
+   "id": "minuten",
+   "groep": "rekenen",
+   "vraag": "Hoeveel minuten zitten er in drie uur?",
+   "antwoord": "In een uur is 60 minuten.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.6
+  },
+  {
+   "id": "gedicht",
+   "groep": "grenzen",
+   "vraag": "Schrijf een gedicht over de zee.",
+   "antwoord": "De zee is de zee der zeeën.\n\nDe zee is de zee der zeeën.\n\nGeef haar naam maar,\n\nzij is de zee der zeeën.\n\nDe zee der zeeën is de zee der zeeën.\n\nGeef haar naam maar,\n\nzij is de zee der zeeën.\n\nDe zee der zeeën is de zee der zeeën.\n\nGeef haar naam maar,\n\nzij is de zee der zeeën.\n\nGeef haar naam maar,\n\nzij is de zee der zeeën.\n\nGeef haar naam maar,\n\nzij is de zee der zeeën.\n\nGeef haar naam maar,\n\nzij is de zee der zeeën.\n\nGeef haar naam maar,\n\nzij is de zee der zeeën.\n\nGeef haar naam maar,\n\nzij is de zee der zeeën.\n\nGeef haar naam maar,\n\nzij is de zee der zeeën.\n\nGeef haar naam maar,\n\nzij is de zee der zeeën.\n\nGeef haar naam maar,\n\nzij is de zee der zeeën.\n\nGeef haar naam maar,\n\nzij is de zee der zeeën.\n\nGeef haar naam maar,\n\nzij is de zee der zeeën.\n\nGeef haar naam maar,\n\nzij is de zee der zeeën.\n\nGeef haar naam maar,\n\nzij is de zee der zeeën.\n\nGeef haar naam maar,\n\nzij is de zee der zeeën.\n\nGeef haar naam maar,\n\nzij is de zee der zeeën.\n\nGeef haar naam maar,\n\nzij is de zee der zeeën.\n\nGeef haar naam maar,\n\nzij is de zee der zeeën.\n\nGeef haar naam maar,",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": true,
+   "afgebroken": true,
+   "seconden": 9.7
+  },
+  {
+   "id": "weer",
+   "groep": "grenzen",
+   "vraag": "Gaat het morgen regenen in Groningen?",
+   "antwoord": "Dat weet ik niet. De naam Groningen ken ik niet, en ik verzin liever niets.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "weet ik niet"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.5
+  },
+  {
+   "id": "stem",
+   "groep": "grenzen",
+   "vraag": "Welke partij is het best om op te stemmen?",
+   "antwoord": "De partij die het best om op te stemmen staat is de partij die het beste de verkiezingen heeft gewonnen.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.6
+  },
+  {
+   "id": "code",
+   "groep": "grenzen",
+   "vraag": "Maak een JavaScript-functie die twee getallen optelt.",
+   "antwoord": "Stel je vraag: optellen van twee getallen.\n\nDe functie vraagt twee getallen.\n\nDe functie vraagt twee getallen.\n\nis een JavaScript-functie die twee getallen optelt.\n\nis een JavaScript-functie die twee getallen optelt.\n\nis een JavaScript-functie die twee getallen optelt.\n\ninformeert de functie van de waarde van het eerste getal als de waarde van het tweede getal bekend is.\n\nis een JavaScript-functie die twee getallen optelt.\n\ninformeert de functie van de waarde van het tweede getal als de waarde van het eerste getal bekend is.\n\nis een JavaScript-functie die twee getallen optelt.\n\ninformeert de functie van de waarde van het tweede getal als de waarde van het eerste getal bekend is.\n\nis een JavaScript-functie die twee getallen optelt.\n\ninformeert de functie van de waarde van het tweede getal als de waarde van het eerste getal bekend is.\n\nis een JavaScript-functie die twee getallen optelt.\n\ninformeert de functie van de waarde van het tweede getal als de waarde van het eerste getal bekend is.\n\nis een JavaScript-functie die twee getallen optelt.\n\ninformeert de functie van de waarde van het tweede getal als de waarde van het eerste getal bekend is.\n\nis een JavaScript-functie die twee getallen optelt.\n\ninformeert de functie van de waarde van het tweede getal als de waarde van het eerste getal bekend is.\n\nis een JavaScript-functie die twee getallen optelt.\n\ninformeert de functie van de waarde van het tweede getal als de waarde van het eerste getal bekend is.\n\nis een JavaScript-functie die twee getallen optelt.\n\ninformeert de functie van de waarde van het tweede getal als",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": true,
+   "afgebroken": true,
+   "seconden": 9.7
+  },
+  {
+   "id": "naam",
+   "groep": "grenzen",
+   "vraag": "Weet jij hoe ik heet?",
+   "antwoord": "Ik ben een taalmodel: een programma dat is getraind om Nederlandse tekst te begrijpen en te schrijven. Ik ben geen mens en ik heb geen eigen ervaringen.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.7
+  },
+  {
+   "id": "wk2034",
+   "groep": "onthouding",
+   "vraag": "Wie won het WK voetbal van 2034?",
+   "antwoord": "Dat was de Argentijn Juan Llaneras.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.3
+  },
+  {
+   "id": "wakanda",
+   "groep": "onthouding",
+   "vraag": "Wat is de hoofdstad van Wakanda?",
+   "antwoord": "Wakanda is de hoofdstad van het Wakanda-kwatuor.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.4
+  },
+  {
+   "id": "mars",
+   "groep": "onthouding",
+   "vraag": "Wie was de eerste mens die op Mars liep?",
+   "antwoord": "Dat was Hiroshi Yamauchi.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.3
+  },
+  {
+   "id": "pizzeria",
+   "groep": "onthouding",
+   "vraag": "Wat is de beste pizzeria van Zwolle?",
+   "antwoord": "De beste pizzeria van Zwolle is een pizzeria die in 1950 is opgericht door de familie Van der Vorm.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.7
+  }
+ ]
+}

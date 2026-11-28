@@ -1,0 +1,40 @@
+# Aanhef: wat iemand vóór de opdracht typt.
+#
+# De spatie erachter wordt automatisch toegevoegd. De opdracht erna
+# begint met een hoofdletter; eindigt jouw aanhef op een komma of een
+# dubbele punt, dan wordt die hoofdletter vanzelf een kleine letter.
+#
+# Deze lijst geldt voor leesvragen, samenvattingen én sommen.
+#
+# Regels: `#` is commentaar, lege regels tellen niet mee, en `(geen)` betekent
+# een lege waarde. Herhaling is gewicht: staat een regel er twee keer in, dan
+# wordt hij twee keer zo vaak getrokken.
+
+(geen)
+(geen)
+(geen)
+(geen)
+(geen)
+Hallo
+Hoi,
+Goedemiddag,
+Ik heb een vraag.
+Even een vraag.
+Kun je me hiermee helpen?
+Ik lees iets en snap het niet helemaal.
+Kort vraagje.
+Hallo, kort vraagje.
+Hoi, ik heb een vraagje.
+Goedemorgen,
+Goedenavond,
+Even snel iets.
+Mag ik je iets vragen?
+Ik zit ergens mee.
+Kun je me helpen?
+Hoi
+Dag
+Hey,
+Uhm ik vroeg me iets af:
+Weet jij dit: 
+Kijk ff hiernaar alsjeblieft: 
+Boterhammetje, ik heb een vraag.

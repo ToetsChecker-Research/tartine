@@ -1,0 +1,35 @@
+# Somopdrachten die alleen om het antwoord vragen.
+#
+# Het model rekent nog steeds, maar tussen de denktokens; de gebruiker
+# ziet alleen de uitkomst.
+#
+# Regels: `#` is commentaar, lege regels tellen niet mee, en `(geen)` betekent
+# een lege waarde. Herhaling is gewicht: staat een regel er twee keer in, dan
+# wordt hij twee keer zo vaak getrokken.
+
+Reken uit en geef alleen het antwoord.
+Geef alleen het eindantwoord.
+Kun je dit voor me uitrekenen?
+Wat is het antwoord?
+Bereken.
+Reken uit.
+Geef kort het antwoord, zonder uitleg.
+Alleen de uitkomst graag.
+Wat komt hieruit?
+Los op. Antwoord in één regel.
+Geef de uitkomst.
+Hoeveel is het?
+Wat komt eruit?
+Even snel: hoeveel is dit?
+Gewoon het antwoord graag.
+Hoeveel is dit?
+Wat komt eruit?
+Even snel: hoeveel is dit?
+Gewoon het antwoord graag.
+Hoeveel is dit?
+Wat is de uitkomst?
+Geef alleen het getal.
+Kort: wat is het antwoord?
+Reken dit even uit.
+Antwoord graag, zonder uitleg.
+Wat moet hier uitkomen?

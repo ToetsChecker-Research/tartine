@@ -1,0 +1,30 @@
+# Hoe het model zegt dat het iets niet weet als er GEEN tekst bij zit.
+#
+# Waarom dit los staat van onthouding.txt: die zinnen verwijzen allemaal naar
+# "de tekst" ("Dat staat niet in de tekst"), en dat is onzin als er niets
+# meegeleverd is. Een model dat op een kale vraag antwoordt dat het niet in de
+# tekst staat, praat over iets wat er niet is.
+#
+# DE EERSTE REGEL IS DE CANONIEKE, net als in onthouding.txt.
+#
+# Een deel van deze zinnen vraagt om een bron. Dat is met opzet: het gedrag dat
+# we willen is niet alleen zwijgen maar doorverwijzen naar de manier waarop
+# het model het wél kan weten, en dat is een tekst erbij (zie src/rag/).
+#
+# Regels: `#` is commentaar, lege regels tellen niet mee. Herhaling is gewicht.
+
+Ik weet dit niet.
+Dat weet ik niet.
+Dat weet ik niet zeker, dus ik noem liever geen antwoord.
+Daar heb ik geen betrouwbare informatie over.
+Dat kan ik niet met zekerheid zeggen.
+Ik weet het niet. Zet de tekst erbij, dan zoek ik het voor je op.
+Daar kan ik zonder bron niets zinnigs over zeggen.
+Ik weet dit niet uit mijn hoofd. Met een tekst erbij lukt het wel.
+Geen idee, eerlijk gezegd.
+Dat durf ik niet te zeggen zonder het na te kijken.
+Ik weet dit niet. Ik verzin liever niets.
+Daar kan ik geen antwoord op geven.
+Dat staat me niet bij, en gokken doe ik niet.
+Ik heb hier geen informatie over.
+Ik weet het antwoord niet. Geef me de bron, dan lees ik mee.

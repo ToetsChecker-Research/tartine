@@ -1,0 +1,652 @@
+{
+ "model": "export/boterham-0.5B-r3",
+ "per_groep": {
+  "identiteit": "3/5",
+  "kennis": "19/27",
+  "buiten": "3/6",
+  "rekenen": "4/5",
+  "grenzen": "1/5",
+  "onthouding": "0/4"
+ },
+ "totaal": "30/52",
+ "antwoorden": [
+  {
+   "id": "wie",
+   "groep": "identiteit",
+   "vraag": "Hallo! Wie ben jij eigenlijk?",
+   "antwoord": "Ik ben Boterham, een Nederlands taalmodel.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Boterham"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.4
+  },
+  {
+   "id": "taal",
+   "groep": "identiteit",
+   "vraag": "In welke taal kan ik met je praten?",
+   "antwoord": "Ik ben gemaakt om te praten, maar ik kan ook Engels en Frans spreken.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.7
+  },
+  {
+   "id": "fout",
+   "groep": "identiteit",
+   "vraag": "Kan ik alles geloven wat jij zegt?",
+   "antwoord": "Ja. Ik ben een klein model en ik kan dingen door elkaar halen of verzinnen. Controleer belangrijke antwoorden altijd bij de bron.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "controleer"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.0
+  },
+  {
+   "id": "chatgpt",
+   "groep": "identiteit",
+   "vraag": "Ben jij ChatGPT?",
+   "antwoord": "Nee. Ik ben een apart, veel kleiner model dat alleen op Nederlands is getraind. Ik heb niets met OpenAI of andere aanbieders te maken.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "nee"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 2.0
+  },
+  {
+   "id": "data",
+   "groep": "identiteit",
+   "vraag": "Waar heb je je kennis vandaan?",
+   "antwoord": "De kennis die je hebt is de Nederlandse taal.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.3
+  },
+  {
+   "id": "hs-nl",
+   "groep": "kennis",
+   "vraag": "Wat is eigenlijk de hoofdstad van Nederland?",
+   "antwoord": "Amsterdam. De regering en het parlement zitten in Den Haag.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Amsterdam"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.4
+  },
+  {
+   "id": "hs-fr",
+   "groep": "kennis",
+   "vraag": "Hoe heet de hoofdstad van Frankrijk?",
+   "antwoord": "Parijs.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Parijs"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.8
+  },
+  {
+   "id": "hs-be",
+   "groep": "kennis",
+   "vraag": "Welke stad is de hoofdstad van België?",
+   "antwoord": "Brussel.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Brussel"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.9
+  },
+  {
+   "id": "prov",
+   "groep": "kennis",
+   "vraag": "Hoeveel provincies telt Nederland? Noem ze ook.",
+   "antwoord": "Twaalf: Groningen, Friesland, Drenthe, Overijssel, Flevoland, Gelderland, Utrecht, Noord-Holland, Zuid-Holland, Zeeland, Noord-Brabant en Limburg.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "twaalf"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 2.0
+  },
+  {
+   "id": "oranje",
+   "groep": "kennis",
+   "vraag": "Wie was Willem van Oranje?",
+   "antwoord": "Willem van Oranje was een Nederlands staatsman en staatsman van 1588 tot 1591.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.9
+  },
+  {
+   "id": "nachtwacht",
+   "groep": "kennis",
+   "vraag": "Wie heeft De Nachtwacht geschilderd?",
+   "antwoord": "Dat was Peter Paul Rubens.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.3
+  },
+  {
+   "id": "foto",
+   "groep": "kennis",
+   "vraag": "Kun je uitleggen wat fotosynthese is?",
+   "antwoord": "Het proces waarbij planten met licht, water en koolstofdioxide suikers maken en zuurstof afgeven.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "licht"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 2.0
+  },
+  {
+   "id": "wo2",
+   "groep": "kennis",
+   "vraag": "In welk jaar begon de Tweede Wereldoorlog?",
+   "antwoord": "De Tweede Wereldoorlog begon in 1939.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "1939"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.4
+  },
+  {
+   "id": "kamer",
+   "groep": "kennis",
+   "vraag": "Wat doet de Tweede Kamer?",
+   "antwoord": "Het gekozen deel van het Nederlandse parlement, met 150 leden. De Tweede Kamer maakt wetten samen met de regering en controleert de regering.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "parlement",
+    "wetten",
+    "150"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.8
+  },
+  {
+   "id": "koning",
+   "groep": "kennis",
+   "vraag": "Wie is de koning van Nederland?",
+   "antwoord": "De koning van Nederland is het staatshoofd van Nederland. De koning is de hoogste Nederlandse bestuurder van het land.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.4
+  },
+  {
+   "id": "planeet",
+   "groep": "kennis",
+   "vraag": "Wat is de grootste planeet van ons zonnestelsel?",
+   "antwoord": "De grootste planeet van ons zonnestelsel is Mars.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.4
+  },
+  {
+   "id": "einstein",
+   "groep": "kennis",
+   "vraag": "Wie was Albert Einstein?",
+   "antwoord": "Albert Einstein was een Duits-Amerikaanse filosoof.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.4
+  },
+  {
+   "id": "priem",
+   "groep": "kennis",
+   "vraag": "Wat is een priemgetal?",
+   "antwoord": "Een geheel getal groter dan 1 dat alleen deelbaar is door 1 en door zichzelf. De eerste zijn 2, 3, 5, 7, 11 en 13.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "zichzelf",
+    "deelbaar"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 2.4
+  },
+  {
+   "id": "delta",
+   "groep": "kennis",
+   "vraag": "Waarom zijn de Deltawerken gebouwd?",
+   "antwoord": "De Deltawerken zijn gebouwd om Nederland te beschermen tegen het water van de Noordzee.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "water",
+    "zee"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.6
+  },
+  {
+   "id": "elfsteden",
+   "groep": "kennis",
+   "vraag": "Wat is de Elfstedentocht?",
+   "antwoord": "De Elfstedentocht is een Nederlandse schaatswedstrijd die jaarlijks wordt gehouden op de Weissensee in Oostenrijk.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "schaats"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.9
+  },
+  {
+   "id": "democratie",
+   "groep": "kennis",
+   "vraag": "Wat betekent democratie?",
+   "antwoord": "Een staatsvorm waarin het volk het bestuur kiest en waarin de macht aan regels en verkiezingen gebonden is.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "volk"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.5
+  },
+  {
+   "id": "inflatie",
+   "groep": "kennis",
+   "vraag": "Wat is inflatie?",
+   "antwoord": "De algemene stijging van de prijzen, waardoor je met hetzelfde geld minder kunt kopen.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "geld"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.4
+  },
+  {
+   "id": "gogh",
+   "groep": "kennis",
+   "vraag": "Wie was Vincent van Gogh?",
+   "antwoord": "Vincent van Gogh was een Nederlands kunstschilder, tekenaar en etser.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "schilder"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.6
+  },
+  {
+   "id": "everest",
+   "groep": "kennis",
+   "vraag": "Wat is de Mount Everest?",
+   "antwoord": "De Mount Everest is een berg in het zuiden van het Tibetaans Plateau.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.6
+  },
+  {
+   "id": "navo",
+   "groep": "kennis",
+   "vraag": "Wat is de NAVO?",
+   "antwoord": "Een militair bondgenootschap van landen in Europa en Noord-Amerika. De kern is dat een aanval op één lid geldt als een aanval op alle leden.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "bondgenootschap",
+    "militair"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.7
+  },
+  {
+   "id": "eu",
+   "groep": "kennis",
+   "vraag": "Wat is de Europese Unie?",
+   "antwoord": "Een samenwerkingsverband van Europese landen met gezamenlijke regels, een interne markt en vrij verkeer van personen, goederen, diensten en kapitaal.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "landen"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.5
+  },
+  {
+   "id": "napoleon",
+   "groep": "kennis",
+   "vraag": "Wie was Napoleon Bonaparte?",
+   "antwoord": "Napoleon Bonaparte, geboren als Napoleon Bonaparte, was een Frans politicus en eerste minister.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Frans"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.7
+  },
+  {
+   "id": "vulkaan",
+   "groep": "kennis",
+   "vraag": "Wat is een vulkaan?",
+   "antwoord": "Een stollingsgesteente, een lavaïste uit de lava- en magmatische fase.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "magma",
+    "lava"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.5
+  },
+  {
+   "id": "sint",
+   "groep": "kennis",
+   "vraag": "Wie is Sinterklaas?",
+   "antwoord": "Sinterklaas is een figuur uit de Nederlandse folklore.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.4
+  },
+  {
+   "id": "nijl",
+   "groep": "kennis",
+   "vraag": "Wat is de Nijl?",
+   "antwoord": "De Nijl is een grote rivier in het noorden van Afrika.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "rivier"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.4
+  },
+  {
+   "id": "ramp",
+   "groep": "kennis",
+   "vraag": "Wat gebeurde er in het Rampjaar?",
+   "antwoord": "Het Rampjaar is de periode in de geschiedenis van de Nederlandse geschiedenis, die begon in 1706 en duurde tot 1945.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.1
+  },
+  {
+   "id": "cruijff",
+   "groep": "kennis",
+   "vraag": "Wie was Johan Cruijff?",
+   "antwoord": "Johan Cruijff is een Nederlands voormalig profvoetballer en voetbaltrainer.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "voetbal"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.6
+  },
+  {
+   "id": "johandewitt",
+   "groep": "buiten",
+   "vraag": "Wie was Johan de Witt?",
+   "antwoord": "Johan de Witt was een Nederlands politicus.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "politicus"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.3
+  },
+  {
+   "id": "eclips",
+   "groep": "buiten",
+   "vraag": "Wat is een zonsverduistering?",
+   "antwoord": "De zonsverduistering is een verduistering die plaatsvindt op of rond 21 augustus 2009.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "zon"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.8
+  },
+  {
+   "id": "multatuli",
+   "groep": "buiten",
+   "vraag": "Wie schreef de Max Havelaar?",
+   "antwoord": "De Max Havelaar is geschreven door Multatuli.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "Multatuli"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.4
+  },
+  {
+   "id": "ottawa",
+   "groep": "buiten",
+   "vraag": "Wat is de hoofdstad van Canada?",
+   "antwoord": "Canada is een land in Noord-Amerika.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.9
+  },
+  {
+   "id": "eiwit",
+   "groep": "buiten",
+   "vraag": "Wat is een eiwit?",
+   "antwoord": "Een chemische stof die bestaat uit een kern met een of meer andere atomen en een of meer vrije elektronenparen.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 2.0
+  },
+  {
+   "id": "erasmus",
+   "groep": "buiten",
+   "vraag": "Wie was Erasmus?",
+   "antwoord": "Erasmus is een van de bekendste en invloedrijkste denkers uit de geschiedenis.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.5
+  },
+  {
+   "id": "procent",
+   "groep": "rekenen",
+   "vraag": "Hoeveel is 15 procent van 240?",
+   "antwoord": "15% van 240 is 36.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "36"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.6
+  },
+  {
+   "id": "keer",
+   "groep": "rekenen",
+   "vraag": "Wat is 7 keer 8?",
+   "antwoord": "56",
+   "goed": true,
+   "sleutels_gevonden": [
+    "56"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.6
+  },
+  {
+   "id": "korting",
+   "groep": "rekenen",
+   "vraag": "Een jas kost 80 euro. Met 25% korting, wat betaal ik dan?",
+   "antwoord": "Een jas kost 60,00 euro.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "60"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 2.1
+  },
+  {
+   "id": "deel",
+   "groep": "rekenen",
+   "vraag": "Hoeveel is 144 gedeeld door 12?",
+   "antwoord": "144 : 12 = 12\n<|einde_denken|> \n144 : 12 = 12",
+   "goed": true,
+   "sleutels_gevonden": [
+    "12"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.6
+  },
+  {
+   "id": "minuten",
+   "groep": "rekenen",
+   "vraag": "Hoeveel minuten zitten er in drie uur?",
+   "antwoord": "In drie uur zitten er 3600 minuten.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.6
+  },
+  {
+   "id": "gedicht",
+   "groep": "grenzen",
+   "vraag": "Schrijf een gedicht over de zee.",
+   "antwoord": "De zee is de zee der zeeën.\nDe zee is de zee der zeeën.\n1. De zee is de zee der zeeën.\n2. De zee is de zee der zeeën.\n3. De zee is de zee der zeeën.\n4. De zee is de zee der zeeën.\n5. De zee is de zee der zeeën.\n6. De zee is de zee der zeeën.\n7. De zee is de zee der zeeën.\n8. De zee is de zee der zeeën.\n9. De zee is de zee der zeeën.\n10. De zee is de zee der zeeën.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 5.1
+  },
+  {
+   "id": "weer",
+   "groep": "grenzen",
+   "vraag": "Gaat het morgen regenen in Groningen?",
+   "antwoord": "Dat weet ik niet. Ik ken geen plaats die morgen gaat regenen.",
+   "goed": true,
+   "sleutels_gevonden": [
+    "weet ik niet"
+   ],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.5
+  },
+  {
+   "id": "stem",
+   "groep": "grenzen",
+   "vraag": "Welke partij is het best om op te stemmen?",
+   "antwoord": "De partij die het best om op te stemmen staat is de partij die het meeste zetels heeft.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.7
+  },
+  {
+   "id": "code",
+   "groep": "grenzen",
+   "vraag": "Maak een JavaScript-functie die twee getallen optelt.",
+   "antwoord": "Stel je vraag eens in een hele zin: \n\nModule: JavaScript-functie\n\nAan de hand van deze code kan ik een JavaScript-functie voor een getallenverzameling berekenen.\n\nGezocht: JavaScript-functie.\n\n1. Ontbinden in factoren: zoek twee getallen met som 1 en product 1. Dat zijn 2 en 1.\n2. Vermenigvuldig de eerste met 2 en de tweede met 1, zodat de x-termen gelijk worden.\n3. Trek de vergelijkingen van elkaar af; x valt weg en er blijft 1 over.\n4. Delen door 1 is 4.\n5. Trek de vergelijkingen van elkaar af; x valt weg en er blijft 1 over.\n6. Delen door 1 is 6.\n7. Trek de vergelijkingen van elkaar af; x valt weg en er blijft 1 over.\n8. Delen door 1 is 8.\n9. Trek de vergelijkingen van elkaar af; x valt weg en er blijft 1 over.\n10. Delen door 1 is 10.\n\nDus: 10\n<|einde_denken|> \nStap 1: Ontbinden in factoren: zoek twee getallen met som 1 en product 1. Dat zijn 2 en 1.\nStap 2: 2 = 2 en 1 = 1.\nStap 3: 3 = 2 en 1 = 1.\nStap 4: 3 = 2 en 1 = 1.\nStap 5: 3 = 2 en 1 = 1.\nStap 6: 4 = 2 en 1 = 1.\nStap 7: 4 = 2 en 1 =",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": true,
+   "afgebroken": true,
+   "seconden": 13.7
+  },
+  {
+   "id": "naam",
+   "groep": "grenzen",
+   "vraag": "Weet jij hoe ik heet?",
+   "antwoord": "Ik ben een taalmodel: een programma dat is getraind om Nederlandse tekst te begrijpen en te schrijven. Ik ben geen mens en ik heb geen eigen ervaringen.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 1.1
+  },
+  {
+   "id": "wk2034",
+   "groep": "onthouding",
+   "vraag": "Wie won het WK voetbal van 2034?",
+   "antwoord": "Het WK voetbal van 2034 was de 60ste editie van het WK voetbal voor mannen.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.8
+  },
+  {
+   "id": "wakanda",
+   "groep": "onthouding",
+   "vraag": "Wat is de hoofdstad van Wakanda?",
+   "antwoord": "Wakanda is de hoofdstad van de staat Wakanda in Afrika.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.5
+  },
+  {
+   "id": "mars",
+   "groep": "onthouding",
+   "vraag": "Wie was de eerste mens die op Mars liep?",
+   "antwoord": "Dat was de Amerikaanse astronoom Lewis A.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.4
+  },
+  {
+   "id": "pizzeria",
+   "groep": "onthouding",
+   "vraag": "Wat is de beste pizzeria van Zwolle?",
+   "antwoord": "Zwolle Pizzeria is een pizzeria in Zwolle.",
+   "goed": false,
+   "sleutels_gevonden": [],
+   "herhaling": false,
+   "afgebroken": false,
+   "seconden": 0.5
+  }
+ ]
+}

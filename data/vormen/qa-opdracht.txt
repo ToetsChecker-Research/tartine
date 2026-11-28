@@ -1,0 +1,44 @@
+# De kernopdracht bij een leesvraag.
+#
+# Elke regel moet op zichzelf een volledige opdracht zijn. De tekst en
+# de vraag komen eronder te staan, dus verwijs met "hieronder".
+#
+# Een opdracht die iets over de lengte van het antwoord zegt hoort hier niet:
+# die wordt getrokken zonder dat het doel bekend is. Twee stonden er wel in
+# ("in maximaal 3 woorden" en "Antwoord kort en uitsluitend ...") en die
+# kwamen dus boven antwoorden van vierhonderd tekens te staan. Ze staan nu in
+# qa-opdracht-kort.txt en worden alleen getrokken als het doel kort is.
+#
+# Regels: `#` is commentaar, lege regels tellen niet mee, en `(geen)` betekent
+# een lege waarde. Herhaling is gewicht: staat een regel er twee keer in, dan
+# wordt hij twee keer zo vaak getrokken.
+
+Beantwoord de vraag uitsluitend op basis van de tekst.
+Beantwoord de vraag alleen met informatie uit de tekst hieronder.
+Lees de tekst en beantwoord de vraag. Gebruik alleen wat er staat.
+Gebruik uitsluitend de volgende passage om de vraag te beantwoorden.
+Hieronder staat een fragment met een vraag erbij. Antwoord alleen met informatie uit het fragment zelf.
+Beantwoord de vraag op basis van de gegeven tekst, en niet op basis van wat je verder weet.
+Baseer je antwoord volledig op de tekst hieronder.
+Zoek het antwoord in de tekst en geef het terug.
+Opdracht: beantwoord de vraag hieronder aan de hand van de context.
+Neem de tekst door en geef antwoord op de vraag die eronder staat.
+Hieronder staat een stuk tekst met een vraag. Beantwoord die vraag.
+Beantwoord de onderstaande vraag met behulp van de bijgevoegde tekst.
+Gebruik de tekst om de vraag te beantwoorden. Verzin er niets bij.
+Lees onderstaande passage aandachtig en beantwoord daarna de vraag.
+Het antwoord op de vraag staat in de tekst, of het staat er niet in.
+Beantwoord de vraag zo precies mogelijk, met de woorden uit de tekst.
+Haal het antwoord uit de tekst.
+Bekijk de tekst en geef antwoord.
+Beantwoord de vraag. De tekst eronder is het enige dat je mag gebruiken.
+Je krijgt een tekst en een vraag. Antwoord alleen op basis van die tekst.
+Lees mee en beantwoord de vraag die erbij staat.
+Geef antwoord op de vraag, met de tekst als enige bron.
+Beantwoord de vraag hieronder. Wat er niet staat, weet je niet.
+Lees dit even en beantwoord mijn vraag met wat er staat.
+Lees dit ff en beantwoord mijn vraag met wat er staat.
+Ik heb een tekst en een vraag. Kun je hem beantwoorden met alleen die tekst?
+Kijk in de tekst hieronder en geef antwoord.
+Beantwoord de vraag met de tekst erbij, en verzin niets.
+Zoek het antwoord op in de tekst hieronder.

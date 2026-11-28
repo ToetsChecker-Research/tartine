@@ -1,0 +1,26 @@
+# Volledige leesvraagsjablonen, met {context} en {vraag} erin.
+#
+# DE EERSTE REGEL IS DE CANONIEKE: die wordt gebruikt door evalueer.py
+# en generate.py, zodat een meting altijd op dezelfde formulering
+# gebeurt. Verander de volgorde niet zomaar.
+#
+# Een regel die met `!` begint eist een letterlijk antwoord: het
+# onthoudingsantwoord is dan exact "Ik weet dit niet." en niets anders.
+# Zonder `!` mag het model uit onthouding.txt kiezen.
+#
+# Dit wordt gecontroleerd bij het inlezen: staat de zin "Ik weet dit
+# niet." in een regel zonder `!`, dan is dat een fout en niet een
+# vergissing die je pas merkt aan een tegenvallende score.
+#
+# Regels: `#` is commentaar en `\n` is een regelovergang. Herhaling is gewicht.
+
+!Beantwoord de vraag uitsluitend op basis van de tekst. Staat het antwoord er niet in, antwoord dan precies: Ik weet dit niet.\n\nTekst: {context}\n\nVraag: {vraag}
+Lees de context en beantwoord de vraag. Gebruik alleen wat er staat.\n\nContext: {context}\n\nVraag: {vraag}
+Hieronder staat een fragment met een vraag. Antwoord kort, en alleen met informatie uit het fragment zelf.\n\nFragment: {context}\n\nVraag: {vraag}
+{context}\n\nVraag hierover: {vraag}\nAntwoord alleen op basis van bovenstaande tekst.
+!Gebruik uitsluitend de volgende passage.\n\nPassage: {context}\n\n{vraag}\nStaat het antwoord er niet in, schrijf dan precies: Ik weet dit niet.
+Bron: {context}\n\nVraag: {vraag}\nBeantwoord de vraag met informatie uit de bron, of geef aan dat het er niet in staat.
+{context}\n\n{vraag}
+{vraag}\n\nHet antwoord moet uit deze tekst komen:\n\n{context}
+Ik heb een vraag over onderstaande tekst.\n\n{context}\n\n{vraag}\nAls het er niet in staat hoor ik dat graag.
+Opdracht: beantwoord de vraag hieronder op basis van de context.\n\nContext: {context}\n\nVraag: {vraag}

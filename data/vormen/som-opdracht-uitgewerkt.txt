@@ -1,0 +1,38 @@
+# Somopdrachten die om de berekening vragen.
+#
+# Het antwoord bevat dan de tussenstappen, en de denkstap ervoor is
+# kort: een plan plus de uitkomst.
+#
+# Regels: `#` is commentaar, lege regels tellen niet mee, en `(geen)` betekent
+# een lege waarde. Herhaling is gewicht: staat een regel er twee keer in, dan
+# wordt hij twee keer zo vaak getrokken.
+
+Los de volgende opgave op. Laat je berekening zien.
+Beantwoord de volgende wiskundevraag. Leg stap voor stap uit hoe je aan het antwoord komt.
+Werk de volgende som uit.
+Reken de opgave uit en schrijf je tussenstappen op.
+Los op, en laat zien hoe je het doet.
+Bereken het antwoord en licht elke stap toe.
+Maak deze som. Ik wil de tussenstappen zien.
+Laat je uitwerking zien bij de volgende opgave.
+Reken uit, met uitleg erbij.
+Doe deze som stap voor stap.
+Kun je dit uitrekenen en uitleggen hoe je eraan komt?
+Bereken, en schrijf je redenering erbij.
+Werk uit en geef daarna het eindantwoord.
+Los de opgave op en verantwoord elke stap.
+Kun je dit uitrekenen en laten zien hoe?
+Reken het uit en schrijf op wat je doet.
+Ik wil zien hoe je eraan komt.
+Kun je dit uitrekenen en laten zien hoe?
+Reken het uit en schrijf op wat je doet.
+Ik wil zien hoe je eraan komt.
+Bereken dit en licht je stappen toe.
+Werk het uit, stap voor stap.
+Laat je berekening zien bij deze opgave.
+Reken voor hoe dit werkt.
+Los dit op en leg onderweg uit wat je doet.
+Hoe kom je aan het antwoord? Laat het zien.
+Maak deze opgave met je uitwerking erbij.
+Reken dit na en toon je tussenstappen.
+Kun je dit stap voor stap doen?

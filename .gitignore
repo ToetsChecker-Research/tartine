@@ -1,0 +1,90 @@
+# Geheimen
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Aparte omgeving voor EuroEval. Die trekt een eigen torch, transformers en
+# datasets binnen die botsen met de versies waar de training op draait, dus hij
+# staat los van de globale installatie. Herbouwen: zie scripts/euroeval-setup.md
+.venv-euroeval/
+# De cache die euroeval zelf aanlegt: de opgehaalde testsets en een kopie van
+# het model in HF-formaat. Beide zijn afgeleid en het model mag er per se niet in.
+.euroeval_cache/
+
+# Data. Alles hier is te herbouwen uit de fetchers en de scripts, en het loopt
+# in de gigabytes. Wat er wél in moet is de beschrijving: DATASHEET.md en de
+# rapporten hieronder staan wel onder versiebeheer.
+data/corpus/
+data/schoon/
+# Een bewaarde shardset draagt dezelfde 2,6 GB als data/schoon en hoort er dus
+# net zo min in. `BOTERHAM_SCHOON` wijst de bouwers ernaartoe zolang een nieuwe
+# bouw nog moet draaien.
+data/schoon-*/
+data/bin/
+# De ingepakte kopie voor de upload naar de Hub: 11,7 GB, gemaakt met
+# `python scripts/naar_hf_tokens.py inpakken` en daarna overbodig.
+data/bin-gz/
+data/state/
+data/instructie/*.jsonl.gz
+data/instructie/getokend-*.npz
+# De schudemmers van bouw_instructie: werkbestanden die bij elke bouw
+# opnieuw worden opengekapt, samen een paar honderd megabyte.
+data/instructie/*.emmers/
+# De zoekindex: 8,9 GB, volledig afgeleid van data/schoon/ en in elf minuten
+# opnieuw te bouwen met `python -m src.rag.bouw_index`.
+data/rag/
+# De leesbare kopie voor de verkenner: 2,6 GB blokstore plus een metatabel,
+# afgeleid van data/schoon/ en opnieuw te bouwen met
+# `python -m src.data.verkenner --bouw`.
+data/verkenner/
+# Restanten van de eerste opzet, van voor de pijplijn. 160 MB losse tekst die
+# nergens meer door iets wordt gelezen; zie verouderd/ voor het waarom.
+data/raw/
+data/raw_legal/
+
+# Modelgewichten. Een checkpoint is 400 MB tot 1,2 GB en verandert elke
+# evaluatie. In git blijft elke versie voor eeuwig in de geschiedenis staan, ook
+# na verwijderen, dus dit moet er per se buiten.
+*.pt
+*.safetensors
+
+# De metingen juist wel. Dit zijn de bestanden waar de grafieken en de tabellen
+# van het paper uit komen, ze zijn klein, en zonder versiebeheer is
+# geen enkel gerapporteerd getal terug te vinden bij de code die het maakte:
+#   runs/*/log.csv          loss, learning rate, doorvoer, VRAM per stap
+#   runs/*/config.json      alle hyperparameters van die run
+#   runs/*/taken.json       F1, ROUGE-L, onthouding per taak
+#   runs/*/evaluatie.json   perplexiteit per bron
+runs/nacht/
+!runs/**/*.csv
+!runs/**/*.json
+
+# De tokenizer blijft er wel in (2,3 MB). Zonder precies dit bestand is geen
+# enkel checkpoint te reproduceren, want de embeddings hangen aan token-id's.
+
+# Oude versies
+verouderd/
+
+# Losse werkbestanden: krabbels en logs met absolute paden erin.
+scratch_*.json
+logs/
+tokenizer/*.voor-denktokens.json
+
+# Losse kantoorbestanden horen niet in de repo.
+*.docx
+*.pptx
+*.xlsx
+
+# Werkbestanden met contactgegevens die geen script leest, zoals de
+# DUO-lijst van vo-scholen met adressen en telefoonnummers.
+vo.csv
+
+# Windows
+Thumbs.db
+desktop.ini
+export/
+
+# De startbestanden van de fetchers: absolute paden, dus lokaal.
+start/

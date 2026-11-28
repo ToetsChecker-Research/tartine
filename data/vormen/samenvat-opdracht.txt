@@ -1,0 +1,59 @@
+# De opdracht bij een samenvatting.
+#
+# De tekst komt eronder te staan.
+#
+# Regels: `#` is commentaar, lege regels tellen niet mee, en `(geen)` betekent
+# een lege waarde. Herhaling is gewicht: staat een regel er twee keer in, dan
+# wordt hij twee keer zo vaak getrokken.
+
+Schrijf een samenvatting van het bovenstaande document.
+Vat de volgende tekst samen.
+Maak een korte samenvatting van deze tekst.
+Geef kort weer waar deze tekst over gaat.
+Waar gaat deze tekst over?
+Vat samen waar het hier om draait.
+Wat is de kern van deze tekst?
+Beschrijf in het kort wat hier staat.
+Geef een korte inhoudsindicatie van het volgende stuk.
+Schrijf een samenvatting van onderstaande tekst.
+Zet in het kort uiteen wat deze tekst zegt.
+Wat staat er in het kort in deze tekst?
+Geef de hoofdlijn van deze tekst weer.
+Vertel kort wat hier is beslist.
+Waar ging deze zaak over?
+Geef kort weer wat er in deze zaak is beslist.
+Samenvatting van onderstaande tekst:
+Kun je dit voor me samenvatten?
+Wat staat hier in het kort?
+Geef me de korte versie.
+Vat dit samen alsof je het aan iemand uitlegt die het niet gelezen heeft.
+Kun je dit voor me samenvatten?
+Wat staat hier in het kort?
+Geef me de korte versie.
+Vat dit samen alsof je het uitlegt aan iemand die het niet gelezen heeft.
+Waar komt dit stuk op neer?
+Noem de hoofdpunten van deze tekst.
+Wat zijn de belangrijkste punten hieronder?
+Schrijf op wat hier wordt gezegd, korter.
+Geef de strekking van deze tekst.
+Wat is de boodschap van dit stuk?
+Haal de kern uit deze tekst.
+Leg in het kort uit waar dit over gaat.
+Als je dit in een paar zinnen moest navertellen, wat zou je dan zeggen?
+Wat moet ik hiervan weten?
+Geef een samenvatting.
+Kort samenvatten graag.
+Wat wordt hier besloten of geconcludeerd?
+Beschrijf beknopt wat er in deze tekst staat.
+Vertel in het kort wat hier gebeurt.
+Wat is hier aan de hand, kort gezegd?
+Reduceer deze tekst tot de hoofdzaak.
+Geef weer wat hier wordt gesteld.
+Wat is de aanleiding en wat is de uitkomst?
+Zet de belangrijkste punten op een rij.
+Kan je dit samenvatten?
+Kan je dit voor me samenvatten?
+Vat dit even samen.
+Samenvatten graag.
+Wat is de samenvatting hiervan?
+Geef een samenvatting.

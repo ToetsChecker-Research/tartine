@@ -1,0 +1,23 @@
+# De slotzin achter een som.
+#
+# Alleen slotzinnen die bij élke som kloppen. "Let op de eenheid" onder
+# een algebravraag is een instructie die het model moet negeren om goed
+# te antwoorden, en dat leert het instructies negeren.
+#
+# "Controleer je uitkomst voor je hem opschrijft" stond hier en is eruit:
+# de uitwerkingen controleren niets, dus die opdracht werd stelselmatig
+# genegeerd in de data zelf.
+#
+# Regels: `#` is commentaar, lege regels tellen niet mee, en `(geen)` betekent
+# een lege waarde. Herhaling is gewicht: staat een regel er twee keer in, dan
+# wordt hij twee keer zo vaak getrokken.
+
+(geen)
+(geen)
+(geen)
+(geen)
+(geen)
+(geen)
+Neem de tijd en reken zorgvuldig.
+Geef je antwoord op de gevraagde manier.
+Zorg dat je antwoord in de goede vorm staat.

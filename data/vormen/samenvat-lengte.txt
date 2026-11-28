@@ -1,0 +1,23 @@
+# De lengte-eis bij een samenvatting.
+#
+# Komt achter de opdracht. `(geen)` betekent geen lengte-eis.
+#
+# Regels: `#` is commentaar, lege regels tellen niet mee, en `(geen)` betekent
+# een lege waarde. Herhaling is gewicht: staat een regel er twee keer in, dan
+# wordt hij twee keer zo vaak getrokken.
+
+(geen)
+(geen)
+(geen)
+Hou het bij een paar zinnen.
+Maximaal drie zinnen.
+In één alinea.
+Kort en zakelijk.
+Niet langer dan vijf zinnen.
+Zo beknopt mogelijk.
+In hooguit twee zinnen.
+Maximaal honderd woorden.
+Eén of twee zinnen is genoeg.
+Houd het compact.
+Niet langer dan een alinea.
+Zo kort als het kan zonder iets belangrijks weg te laten.

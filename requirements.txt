@@ -1,0 +1,24 @@
+# Kern
+torch>=2.5             # bf16 + scaled_dot_product_attention (FlashAttention)
+#
+# LET OP bij een H100 (sm_90). Deze regel installeert de standaardwiel van PyPI
+# en dat is meestal een cu12x-build; de laptop hier draait toevallig
+# `2.7.1+cu118`. Beide kennen sm_90 (`torch.cuda.get_arch_list()` noemt hem),
+# dus een cu118-build valt niet om op een H100, maar CUDA 11.8 is van vóór
+# Hopper en de cuBLAS- en cuDNN-paden die die kaart snel maken zitten er niet
+# in. Installeer op de trainmachine daarom expliciet:
+#
+#     pip install torch --index-url https://download.pytorch.org/whl/cu124
+#
+# en controleer met `python -c "import torch; print(torch.version.cuda)"` dat
+# er 12.x staat vóór je dertig uur begint.
+numpy>=1.26
+tokenizers>=0.20
+requests>=2.31
+
+# Databronnen
+datasets>=3.0          # Wikimedia via Hugging Face
+huggingface_hub>=0.25  # HF_TOKEN voor de afgeschermde EuroEval-testsets
+
+# Optioneel: officiele benchmarkscores
+# euroeval

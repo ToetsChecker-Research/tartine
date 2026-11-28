@@ -1,0 +1,15 @@
+# Het label voor de vraag.
+#
+# Zelfde reden voor `(geen)` als bij tekstlabel.txt.
+#
+# Regels: `#` is commentaar, lege regels tellen niet mee, en `(geen)` betekent
+# een lege waarde. Herhaling is gewicht: staat een regel er twee keer in, dan
+# wordt hij twee keer zo vaak getrokken.
+
+Vraag
+De vraag
+Mijn vraag
+Vraag hierover
+Vraag daarover
+(geen)
+(geen)

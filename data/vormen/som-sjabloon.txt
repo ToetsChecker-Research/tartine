@@ -1,0 +1,20 @@
+# Volledige somsjablonen, met {vraag} erin.
+#
+# DE EERSTE REGEL IS DE CANONIEKE, die gemeten wordt.
+#
+# `!` betekent: deze opdracht vraagt om de uitwerking. Dat moet kloppen
+# met het antwoord dat erbij hoort, anders leert het model dat "laat je
+# berekening zien" en "geef alleen het antwoord" hetzelfde betekenen.
+#
+# Regels: `#` is commentaar en `\n` is een regelovergang. Herhaling is gewicht.
+
+!Los de volgende opgave op. Laat je berekening zien.\n\n{vraag}
+Reken uit en geef alleen het antwoord.\n\n{vraag}
+!Beantwoord de volgende wiskundevraag. Leg stap voor stap uit hoe je aan het antwoord komt.\n\n{vraag}
+!Opgave: {vraag}\n\nGeef je uitwerking en daarna het antwoord.
+Kun je dit voor me uitrekenen?\n\n{vraag}
+!{vraag}\n\nLaat zien hoe je het berekent.
+!Werk de volgende som uit.\n\n{vraag}
+{vraag}\n\nGeef kort het antwoord.
+Wiskunde-opgave:\n\n{vraag}\n\nAntwoord:
+{vraag}

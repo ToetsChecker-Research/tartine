@@ -1,0 +1,27 @@
+# De slotzin achter een leesvraag, voor antwoorden van élke lengte.
+#
+# Alleen dingen die bij élke vraag kloppen. Een instructie die het model
+# moet negeren om goed te antwoorden leert het model instructies negeren.
+#
+# Dit bestand hield zich niet aan zijn eigen regel. Er stonden negen
+# lengte-eisen in ("Antwoord kort", "Antwoord in zo min mogelijk woorden",
+# "Eén zin is genoeg") en die werden onafhankelijk van het doel getrokken.
+# Gevonden 20-08-2026: een prompt met "Antwoord in zo min mogelijk woorden."
+# boven een doelantwoord van 570 tekens en drie volle zinnen. Het model leert
+# daar precies één ding uit, en dat is dat een lengte-eis vrijblijvend is.
+#
+# De lengte-eisen staan nu in qa-slot-kort.txt en worden alleen getrokken als
+# het antwoord ook echt kort is. Zie qa_variant() in src/prompt.py.
+#
+# Regels: `#` is commentaar, lege regels tellen niet mee, en `(geen)` betekent
+# een lege waarde. Herhaling is gewicht: staat een regel er twee keer in, dan
+# wordt hij twee keer zo vaak getrokken.
+
+(geen)
+(geen)
+(geen)
+(geen)
+(geen)
+Baseer je alleen op de tekst hierboven.
+Gebruik geen kennis van buiten de tekst.
+Antwoord met wat er in de tekst staat.

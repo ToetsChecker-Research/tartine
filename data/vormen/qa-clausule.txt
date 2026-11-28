@@ -1,0 +1,31 @@
+# Wat te doen als het antwoord niet in de tekst staat.
+#
+# Een regel die met `!` begint eist een letterlijk antwoord: het
+# onthoudingsantwoord is dan exact "Ik weet dit niet." en niets anders.
+# Zonder `!` mag het model uit onthouding.txt kiezen.
+#
+# Dit wordt gecontroleerd bij het inlezen: staat de zin "Ik weet dit
+# niet." in een regel zonder `!`, dan is dat een fout en niet een
+# vergissing die je pas merkt aan een tegenvallende score.
+#
+# Regels: `#` is commentaar, lege regels tellen niet mee, en `(geen)` betekent
+# een lege waarde. Herhaling is gewicht: staat een regel er twee keer in, dan
+# wordt hij twee keer zo vaak getrokken.
+
+!Staat het antwoord er niet in, antwoord dan precies: Ik weet dit niet.
+!Als het antwoord er niet in staat, schrijf dan exact: Ik weet dit niet.
+!Ontbreekt het antwoord in de tekst, antwoord dan letterlijk: Ik weet dit niet.
+!Kun je het niet vinden, antwoord dan precies "Ik weet dit niet." en niets anders.
+Staat het antwoord er niet in, geef dat dan aan.
+Als het er niet in staat, hoor ik dat graag.
+Zeg het als het antwoord ontbreekt in de tekst.
+Vind je het niet terug, meld dat dan.
+Als de tekst er niets over zegt, geef dat dan aan.
+Beantwoord de vraag niet als het niet in de tekst staat.
+(geen)
+(geen)
+(geen)
+Weet je het niet uit deze tekst, zeg dat dan gewoon.
+Staat het er niet bij? Zeg dat dan.
+Als je het niet kunt vinden, hoor ik dat liever dan een gok.
+Niet antwoorden is beter dan gokken.

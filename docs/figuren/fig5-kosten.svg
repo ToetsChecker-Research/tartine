@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="553.397187pt" height="357.950312pt" viewBox="0 0 553.397187 357.950312" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-09T17:59:28.832559</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 357.950312 
+L 553.397187 357.950312 
+L 553.397187 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 145.877187 195.563125 
+L 547.637187 195.563125 
+L 547.637187 19.163125 
+L 145.877187 19.163125 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 145.877187 195.563125 
+L 145.877187 19.163125 
+" clip-path="url(#p98ce893be9)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="mf28e461437" d="M 0 0 
+L 0 3 
+" style="stroke: #898781; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mf28e461437" x="145.877187" y="195.563125" style="fill: #898781; stroke: #898781; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="145.877187" y="208.725937" transform="rotate(-0 145.877187 208.725937)">€ 0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 203.337142 195.563125 
+L 203.337142 19.163125 
+" clip-path="url(#p98ce893be9)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mf28e461437" x="203.337142" y="195.563125" style="fill: #898781; stroke: #898781; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="203.337142" y="208.725937" transform="rotate(-0 203.337142 208.725937)">€ 20</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 260.797096 195.563125 
+L 260.797096 19.163125 
+" clip-path="url(#p98ce893be9)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mf28e461437" x="260.797096" y="195.563125" style="fill: #898781; stroke: #898781; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="260.797096" y="208.725937" transform="rotate(-0 260.797096 208.725937)">€ 40</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 318.25705 195.563125 
+L 318.25705 19.163125 
+" clip-path="url(#p98ce893be9)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mf28e461437" x="318.25705" y="195.563125" style="fill: #898781; stroke: #898781; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="318.25705" y="208.725937" transform="rotate(-0 318.25705 208.725937)">€ 60</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 375.717004 195.563125 
+L 375.717004 19.163125 
+" clip-path="url(#p98ce893be9)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mf28e461437" x="375.717004" y="195.563125" style="fill: #898781; stroke: #898781; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="375.717004" y="208.725937" transform="rotate(-0 375.717004 208.725937)">€ 80</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 433.176959 195.563125 
+L 433.176959 19.163125 
+" clip-path="url(#p98ce893be9)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mf28e461437" x="433.176959" y="195.563125" style="fill: #898781; stroke: #898781; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="433.176959" y="208.725937" transform="rotate(-0 433.176959 208.725937)">€ 100</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 490.636913 195.563125 
+L 490.636913 19.163125 
+" clip-path="url(#p98ce893be9)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mf28e461437" x="490.636913" y="195.563125" style="fill: #898781; stroke: #898781; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="490.636913" y="208.725937" transform="rotate(-0 490.636913 208.725937)">€ 120</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_15"/>
+     <g id="text_8">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: end; fill: #52514e" x="142.377187" y="38.022188" transform="rotate(-0 142.377187 38.022188)">H100: voortrainen 0,5B</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_16"/>
+     <g id="text_9">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: end; fill: #52514e" x="142.377187" y="62.294115" transform="rotate(-0 142.377187 62.294115)">L4: alle finetunerondes en proeven</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_17"/>
+     <g id="text_10">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: end; fill: #52514e" x="142.377187" y="86.470417" transform="rotate(-0 142.377187 86.470417)">opslag (block storage)</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_18"/>
+     <g id="text_11">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: end; fill: #52514e" x="142.377187" y="110.694531" transform="rotate(-0 142.377187 110.694531)">IP-adressen</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_19"/>
+     <g id="text_12">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: end; fill: #52514e" x="142.377187" y="134.918646" transform="rotate(-0 142.377187 134.918646)">Scaleway, totaal</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_20"/>
+     <g id="text_13">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: end; fill: #52514e" x="142.377187" y="159.14276" transform="rotate(-0 142.377187 159.14276)">tegoed van Scaleway (gratis)</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_21"/>
+     <g id="text_14">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: end; fill: #52514e" x="142.377187" y="183.366874" transform="rotate(-0 142.377187 183.366874)">zelf betaald</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 145.877187 42.200258 
+L 420.018629 42.200258 
+L 420.018629 27.181307 
+L 145.877187 27.181307 
+z
+" clip-path="url(#p98ce893be9)" style="fill: #cde2fb"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 145.877187 66.424372 
+L 216.409281 66.424372 
+L 216.409281 51.405421 
+L 145.877187 51.405421 
+z
+" clip-path="url(#p98ce893be9)" style="fill: #cde2fb"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 145.877187 90.648486 
+L 149.353515 90.648486 
+L 149.353515 75.629535 
+L 145.877187 75.629535 
+z
+" clip-path="url(#p98ce893be9)" style="fill: #cde2fb"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 145.877187 114.8726 
+L 147.083847 114.8726 
+L 147.083847 99.85365 
+L 145.877187 99.85365 
+z
+" clip-path="url(#p98ce893be9)" style="fill: #cde2fb"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 145.877187 139.096715 
+L 495.233709 139.096715 
+L 495.233709 124.077764 
+L 145.877187 124.077764 
+z
+" clip-path="url(#p98ce893be9)" style="fill: #5598e7"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 145.877187 163.320829 
+L 433.176959 163.320829 
+L 433.176959 148.301878 
+L 145.877187 148.301878 
+z
+" clip-path="url(#p98ce893be9)" style="fill: #e1e0d9"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 145.877187 187.544943 
+L 207.933938 187.544943 
+L 207.933938 172.525992 
+L 145.877187 172.525992 
+z
+" clip-path="url(#p98ce893be9)" style="fill: #0d3a73"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 145.877187 119.475182 
+L 547.637187 119.475182 
+" clip-path="url(#p98ce893be9)" style="fill: none; stroke: #c3c2b7; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 145.877187 195.563125 
+L 145.877187 19.163125 
+" style="fill: none; stroke: #c3c2b7; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 145.877187 195.563125 
+L 547.637187 195.563125 
+" style="fill: none; stroke: #c3c2b7; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="424.210907" y="36.604454" transform="rotate(-0 424.210907 36.604454)">€ 95,42</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="220.60156" y="60.828568" transform="rotate(-0 220.60156 60.828568)">€ 24,55</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="153.545793" y="85.052683" transform="rotate(-0 153.545793 85.052683)">€ 1,21</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="151.276125" y="109.276797" transform="rotate(-0 151.276125 109.276797)">€ 0,42</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="499.425987" y="133.500911" transform="rotate(-0 499.425987 133.500911)">€ 121,60</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="437.369237" y="157.725025" transform="rotate(-0 437.369237 157.725025)">− € 100,00</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="212.126216" y="181.94914" transform="rotate(-0 212.126216 181.94914)">€ 21,60</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start" x="145.877187" y="13.163125" transform="rotate(-0 145.877187 13.163125)">Wat Boterham kostte: € 121,60 bij Scaleway, € 21,60 na het tegoed</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_12">
+    <path d="M 145.877187 307.451125 
+L 547.637187 307.451125 
+L 547.637187 262.091125 
+L 145.877187 262.091125 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_8">
+     <g id="line2d_23">
+      <path d="M 145.877187 307.451125 
+L 145.877187 262.091125 
+" clip-path="url(#p35a5401874)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#mf28e461437" x="145.877187" y="307.451125" style="fill: #898781; stroke: #898781; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="145.877187" y="320.613937" transform="rotate(-0 145.877187 320.613937)">€ 0</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_25">
+      <path d="M 204.230129 307.451125 
+L 204.230129 262.091125 
+" clip-path="url(#p35a5401874)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#mf28e461437" x="204.230129" y="307.451125" style="fill: #898781; stroke: #898781; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="204.230129" y="320.613937" transform="rotate(-0 204.230129 320.613937)">€ 2 mln</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_27">
+      <path d="M 262.58307 307.451125 
+L 262.58307 262.091125 
+" clip-path="url(#p35a5401874)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#mf28e461437" x="262.58307" y="307.451125" style="fill: #898781; stroke: #898781; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="262.58307" y="320.613937" transform="rotate(-0 262.58307 320.613937)">€ 4 mln</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_29">
+      <path d="M 320.936011 307.451125 
+L 320.936011 262.091125 
+" clip-path="url(#p35a5401874)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#mf28e461437" x="320.936011" y="307.451125" style="fill: #898781; stroke: #898781; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="320.936011" y="320.613937" transform="rotate(-0 320.936011 320.613937)">€ 6 mln</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_31">
+      <path d="M 379.288952 307.451125 
+L 379.288952 262.091125 
+" clip-path="url(#p35a5401874)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_32">
+      <g>
+       <use xlink:href="#mf28e461437" x="379.288952" y="307.451125" style="fill: #898781; stroke: #898781; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="379.288952" y="320.613937" transform="rotate(-0 379.288952 320.613937)">€ 8 mln</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_33">
+      <path d="M 437.641893 307.451125 
+L 437.641893 262.091125 
+" clip-path="url(#p35a5401874)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_34">
+      <g>
+       <use xlink:href="#mf28e461437" x="437.641893" y="307.451125" style="fill: #898781; stroke: #898781; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="437.641893" y="320.613937" transform="rotate(-0 437.641893 320.613937)">€ 10 mln</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_35">
+      <path d="M 495.994835 307.451125 
+L 495.994835 262.091125 
+" clip-path="url(#p35a5401874)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_36">
+      <g>
+       <use xlink:href="#mf28e461437" x="495.994835" y="307.451125" style="fill: #898781; stroke: #898781; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="495.994835" y="320.613937" transform="rotate(-0 495.994835 320.613937)">€ 12 mln</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_8">
+     <g id="line2d_37"/>
+     <g id="text_30">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: end; fill: #52514e" x="142.377187" y="277.79344" transform="rotate(-0 142.377187 277.79344)">GPT-NL, overheidssubsidie</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_38"/>
+     <g id="text_31">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: end; fill: #52514e" x="142.377187" y="298.411622" transform="rotate(-0 142.377187 298.411622)">Boterham, zelf betaald</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_13">
+    <path d="M 145.877187 280.647489 
+L 539.75954 280.647489 
+L 539.75954 268.27658 
+L 145.877187 268.27658 
+z
+" clip-path="url(#p35a5401874)" style="fill: #898781"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 145.877187 307.451125 
+L 145.877187 262.091125 
+" style="fill: none; stroke: #c3c2b7; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 145.877187 307.451125 
+L 547.637187 307.451125 
+" style="fill: none; stroke: #c3c2b7; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 145.877187 301.26567 
+L 145.877818 301.26567 
+L 145.877818 288.894761 
+L 145.877187 288.894761 
+z
+" clip-path="url(#p35a5401874)" style="fill: #0d3a73"/>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: end; fill: #ffffff" x="531.881893" y="276.355784" transform="rotate(-0 531.881893 276.355784)">€ 13,5 miljoen</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="150.603776" y="296.973966" transform="rotate(-0 150.603776 296.973966)">€ 21,60: op deze schaal is het onzichtbaar. Het budget van GPT-NL is ongeveer 625.000 keer zo groot.</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #898781" x="145.877187" y="350.543125" transform="rotate(-0 145.877187 350.543125)">Bedragen excl. btw</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start" x="145.877187" y="256.091125" transform="rotate(-0 145.877187 256.091125)">Op dezelfde schaal naast de subsidie voor GPT-NL</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p98ce893be9">
+   <rect x="145.877187" y="19.163125" width="401.76" height="176.4"/>
+  </clipPath>
+  <clipPath id="p35a5401874">
+   <rect x="145.877187" y="262.091125" width="401.76" height="45.36"/>
+  </clipPath>
+ </defs>
+</svg>

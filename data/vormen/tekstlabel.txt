@@ -1,0 +1,23 @@
+# Het label boven het tekstblok.
+#
+# `(geen)` staat er een paar keer in en dat is met opzet: staat er in
+# elk voorbeeld "Tekst:", dan gaat het model op dat woord letten in
+# plaats van op de opdracht.
+#
+# Regels: `#` is commentaar, lege regels tellen niet mee, en `(geen)` betekent
+# een lege waarde. Herhaling is gewicht: staat een regel er twee keer in, dan
+# wordt hij twee keer zo vaak getrokken.
+
+Tekst
+Context
+Fragment
+Passage
+Bron
+Artikel
+Alinea
+Citaat
+Stuk tekst
+Uit de tekst
+(geen)
+(geen)
+(geen)

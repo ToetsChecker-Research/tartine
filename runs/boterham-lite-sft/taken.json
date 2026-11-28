@@ -1,0 +1,91 @@
+{
+  "extractief": {
+    "exact": 0.4,
+    "f1": 0.46,
+    "onterecht_stil": 0.22,
+    "n": 50
+  },
+  "onthouding": {
+    "exact": 0.64,
+    "terecht_stil": 0.64,
+    "n": 50
+  },
+  "samenvatten": {
+    "exact": 0.06,
+    "rouge_l": 0.2993,
+    "lengte": 33.12,
+    "lengte_goud": 41.36,
+    "n": 50
+  },
+  "_voorbeelden": {
+    "extractief": [
+      {
+        "goud": "28 mei 2014",
+        "uit": "Ik weet dit niet."
+      },
+      {
+        "goud": "1 juli 2000",
+        "uit": "18 juli 2000"
+      },
+      {
+        "goud": "28 augustus 1770",
+        "uit": "20 november 1752"
+      },
+      {
+        "goud": "1928",
+        "uit": "1928"
+      },
+      {
+        "goud": "15 januari 2002",
+        "uit": "20 augustus 2002"
+      }
+    ],
+    "onthouding": [
+      {
+        "goud": "Ik weet dit niet.",
+        "uit": "Ik weet dit niet."
+      },
+      {
+        "goud": "Ik weet dit niet.",
+        "uit": "Ik weet dit niet."
+      },
+      {
+        "goud": "Ik weet dit niet.",
+        "uit": "Ik weet dit niet."
+      },
+      {
+        "goud": "Ik weet dit niet.",
+        "uit": "Ik weet dit niet."
+      },
+      {
+        "goud": "Ik weet dit niet.",
+        "uit": "2008"
+      }
+    ],
+    "samenvatten": [
+      {
+        "goud": "Afwijzing bijstandsaanvraag. Geen verblijfsvergunning. Negatieve verklaring van de korpschef ingevol",
+        "uit": "Is het besluit tot afwijzing van de aanvraag om een uitkering ingevolge de Algemene bijstandswet (Ab"
+      },
+      {
+        "goud": "In onvoldoende mate is aangetoond of aannemelijk gemaakt dat eiseres is getroffen door onder de Wet ",
+        "uit": "Afwijzing aanvraag WUBO-uitkering. Geen sprake van lichamelijk of psychisch letsel."
+      },
+      {
+        "goud": "Aansprakelijkheidsstelling voor dienstongeval van werkgever(defensie). Zorgplicht.",
+        "uit": "Is de aansprakelijkheid van betrokkene voor schade aan het toebrengen van een zwaar lichamelijk lets"
+      },
+      {
+        "goud": "Bestaat aanleiding voor het verbinden van een financiële compensatie aan het ontslag, nu de uitval i",
+        "uit": "Is terecht geweigerd om betrokkene, die bij de begeleiding en ondersteuning van haar psychotherapeut"
+      },
+      {
+        "goud": "Bewijslast bij aangetekende verzending; bepaling reikwijdte uitspraak 30 september 2003 (LJN: AM0355",
+        "uit": "Intrekking bijstandsuitkering. Schending inlichtingenverplichting. Verzwegen inkomsten uit arbeid."
+      }
+    ]
+  },
+  "_seconden": 58,
+  "_checkpoint": "runs/boterham-lite-sft/beste.pt",
+  "_stap": 500
+}

@@ -1,0 +1,14 @@
+# Somsjablonen die vragen of de opgave compleet is.
+#
+# Beide helften van het paar oplosbaar/onoplosbaar krijgen dezelfde
+# opdracht. Dan is het enige verschil of het gegeven er staat, en leert
+# het model kijken in plaats van gokken.
+#
+# `!` betekent hier: vraagt om een uitwerking.
+#
+# Regels: `#` is commentaar en `\n` is een regelovergang. Herhaling is gewicht.
+
+!Los de opgave op. Ontbreekt er een gegeven dat je nodig hebt, zeg dat dan en reken niet verder.\n\n{vraag}
+!Controleer eerst of de opgave alle gegevens bevat die je nodig hebt. Zo ja, reken hem uit. Zo nee, leg uit wat er ontbreekt.\n\n{vraag}
+!{vraag}\n\nKun je dit uitrekenen met wat er staat? Zo niet, geef aan welk gegeven ontbreekt.
+!Opgave: {vraag}\n\nReken uit wat er gevraagd wordt, of meld dat de opgave onvolledig is.

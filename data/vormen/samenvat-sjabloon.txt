@@ -1,0 +1,15 @@
+# Volledige samenvatsjablonen, met {tekst} erin.
+#
+#
+# Regels: `#` is commentaar en `\n` is een regelovergang. Herhaling is gewicht.
+
+Vat de volgende uitspraak samen in een paar zinnen.\n\n{tekst}
+Waar gaat deze uitspraak over?\n\n{tekst}
+Geef kort weer wat er in deze zaak is beslist.\n\n{tekst}
+Maak een korte samenvatting van deze tekst.\n\n{tekst}
+Vat samen waar het in deze zaak om draait.\n\n{tekst}
+Wat is de kern van deze uitspraak?\n\n{tekst}
+Beschrijf in een paar zinnen wat hier is beslist.\n\n{tekst}
+Geef een korte inhoudsindicatie van de volgende uitspraak.\n\n{tekst}
+Waar ging deze zaak over? Antwoord kort.\n\n{tekst}
+Samenvatting van onderstaande uitspraak:\n\n{tekst}

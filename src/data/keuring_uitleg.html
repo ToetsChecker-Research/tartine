@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keuring rondleiding</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+  :root {
+    --canvas: #0c0c0c; --achter: #131313; --paneel: #1b1b1a; --kaart: #212121;
+    --rand: #2d2e2d; --tekst: #fefefd; --stil: #a0a19e;
+    --goed: #e3e24e; --twijfel: #d6bce2; --weg: #e2564e;
+    --serif: "DM Serif Display", Georgia, "Times New Roman", serif;
+    --sans: "IBM Plex Sans", ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--canvas); }
+  body { margin: 0; background: var(--canvas); color: var(--tekst);
+         font: 16px/1.65 var(--sans); padding-inline: 20px; }
+  .wrap { max-width: 1040px; margin: 0 auto; }
+  a { color: var(--tekst); }
+  :focus-visible { outline: 2px solid var(--goed); outline-offset: 3px; }
+
+  /* kop */
+  .balk { display: flex; justify-content: space-between; align-items: center;
+          gap: 16px; padding-block: 18px; border-bottom: 1px solid var(--rand); }
+  .merkteken { font: 600 13px var(--sans); letter-spacing: .12em; text-transform: uppercase; }
+  .merkteken span { color: var(--stil); font-weight: 400; letter-spacing: .04em;
+                    text-transform: none; margin-left: 10px; }
+  .knop { display: inline-flex; align-items: center; gap: 10px; text-decoration: none;
+          font: 600 15px var(--sans); background: var(--goed); color: #131313;
+          padding: 10px 18px; border-radius: 8px; border: 0; cursor: pointer; }
+  .knop.stil { background: transparent; color: var(--tekst); border: 1px solid var(--rand); }
+
+  /* opening */
+  .opening { display: grid; grid-template-columns: 1.05fr 1fr; gap: 48px;
+             align-items: center; padding-block: 64px 56px; }
+  h1 { font: 400 clamp(40px, 6vw, 68px)/1.02 var(--serif); margin: 0 0 22px;
+       letter-spacing: -.01em; text-wrap: balance; }
+  h1 em { color: var(--goed); font-style: italic; }
+  .lead { color: var(--stil); font-size: 18px; max-width: 34em; margin: 0 0 28px; }
+  .lead b { color: var(--tekst); font-weight: 500; }
+  .acties { display: flex; gap: 10px; flex-wrap: wrap; }
+
+  /* het nagebouwde scherm */
+  .scherm { background: var(--achter); border: 1px solid var(--rand); border-radius: 12px;
+            overflow: hidden; font-size: 13px; }
+  .scherm .sk { display: flex; gap: 12px; align-items: baseline; padding: 8px 14px;
+                border-bottom: 1px solid var(--rand); color: var(--stil); font-size: 11px; }
+  .scherm .sk b { color: var(--tekst); letter-spacing: .08em; text-transform: uppercase; font-size: 10px; }
+  .scherm .body { padding: 14px; }
+  .merken { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+  .m { border: 1px solid var(--rand); background: var(--paneel); color: var(--stil);
+       border-radius: 999px; padding: 1px 9px; font-size: 11px; white-space: nowrap; }
+  .m.vak { background: var(--twijfel); border-color: var(--twijfel); color: #131313; font-weight: 600; }
+  .m.bron { background: var(--goed); border-color: var(--goed); color: #131313; font-weight: 600; }
+  pre.doc { margin: 0; white-space: pre-wrap; word-wrap: break-word; background: var(--paneel);
+            border: 1px solid var(--rand); border-radius: 8px; padding: 12px 14px;
+            font: 12.5px/1.65 var(--mono); color: var(--tekst); }
+  .veldnaam { font: 600 10px var(--sans); letter-spacing: .1em; text-transform: uppercase;
+              color: var(--stil); margin: 10px 0 4px; }
+  .voet { display: flex; gap: 10px; flex-wrap: wrap; justify-content: space-between;
+          border-top: 1px solid var(--rand); padding: 10px 14px; }
+  .redenrij { display: flex; gap: 5px; flex-wrap: wrap; }
+  .r { font: 11px var(--sans); border: 1px solid var(--rand); background: var(--paneel);
+       color: var(--tekst); border-radius: 6px; padding: 3px 7px; }
+  .r kbd, .toets { font: 500 10px var(--mono); color: var(--stil); border: 1px solid var(--rand);
+       border-radius: 4px; padding: 0 4px; margin-right: 5px; }
+  .r.aan { background: var(--twijfel); border-color: var(--twijfel); color: #131313; }
+  .r.aan kbd { color: #131313; border-color: #131313; }
+  .oordelen { display: flex; gap: 6px; }
+  .o { font: 600 12px var(--sans); border-radius: 6px; padding: 6px 11px; background: transparent;
+       border: 1px solid; cursor: default; }
+  .o.g { color: var(--goed); border-color: var(--goed); }
+  .o.t { color: var(--twijfel); border-color: var(--twijfel); }
+  .o.w { color: var(--weg); border-color: var(--weg); }
+
+  /* secties */
+  section { padding-block: 56px; border-top: 1px solid var(--rand); }
+  .sectiekop { display: grid; grid-template-columns: 220px 1fr; gap: 32px; margin-bottom: 32px; }
+  .oog { font: 500 12px var(--mono); color: var(--stil); letter-spacing: .04em; padding-top: 10px; }
+  h2 { font: 400 clamp(30px, 4vw, 42px)/1.1 var(--serif); margin: 0 0 10px; text-wrap: balance; }
+  .sectiekop p { color: var(--stil); margin: 0; max-width: 60ch; }
+  .inspring { margin-left: 252px; }
+
+  /* vier vakken */
+  .vakken { display: grid; grid-template-columns: auto 1fr 1fr; border: 1px solid var(--rand);
+            border-radius: 12px; overflow: hidden; }
+  .vakken > div { padding: 18px 20px; border-top: 1px solid var(--rand); border-left: 1px solid var(--rand); }
+  .vakken > .kolkop { border-top: 0; font: 600 12px var(--sans); letter-spacing: .1em;
+                      text-transform: uppercase; color: var(--stil); background: var(--achter); }
+  .vakken > .rijkop { border-left: 0; background: var(--achter); min-width: 170px; }
+  .vakken > .leeg { border-top: 0; border-left: 0; background: var(--achter); }
+  .rijkop h3 { font: 400 24px/1.1 var(--serif); margin: 0 0 6px; }
+  .rijkop p { margin: 0; color: var(--stil); font-size: 14px; }
+  .vakken .cel p { margin: 0 0 8px; font-size: 15px; }
+  .vakken .cel small { color: var(--stil); font: 12px/1.5 var(--mono); display: block; }
+
+  /* annotaties */
+  .rondgang { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: start; }
+  .speld { position: relative; }
+  .pin { position: absolute; width: 24px; height: 24px; border-radius: 50%; background: var(--goed);
+         color: #131313; font: 600 12px/24px var(--sans); text-align: center;
+         box-shadow: 0 0 0 4px var(--canvas); }
+  ol.uitleg { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; counter-reset: stap; }
+  ol.uitleg li { display: grid; grid-template-columns: 24px 1fr; gap: 14px; counter-increment: stap; }
+  ol.uitleg li::before { content: counter(stap); width: 24px; height: 24px; border-radius: 50%;
+         background: var(--goed); color: #131313; font: 600 12px/24px var(--sans); text-align: center; }
+  ol.uitleg b { display: block; font-weight: 600; margin-bottom: 2px; }
+  ol.uitleg span { color: var(--stil); font-size: 15px; }
+
+  /* oordelen */
+  .drie { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .oordeelkaart { background: var(--achter); border-radius: 12px; padding: 22px; border-top: 3px solid; }
+  .oordeelkaart.g { border-color: var(--goed); }
+  .oordeelkaart.t { border-color: var(--twijfel); }
+  .oordeelkaart.w { border-color: var(--weg); }
+  .oordeelkaart h3 { display: flex; align-items: baseline; gap: 10px; margin: 0 0 8px;
+                     font: 400 28px/1 var(--serif); }
+  .oordeelkaart.g h3 { color: var(--goed); } .oordeelkaart.t h3 { color: var(--twijfel); }
+  .oordeelkaart.w h3 { color: var(--weg); }
+  .oordeelkaart p { margin: 0 0 12px; }
+  .oordeelkaart ul { margin: 0; padding-left: 18px; color: var(--stil); font-size: 14px; }
+  .oordeelkaart li { margin-bottom: 4px; }
+
+  /* redenen */
+  .tabellen { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .tabel h3 { font: 600 12px var(--sans); letter-spacing: .1em; text-transform: uppercase;
+              color: var(--stil); margin: 0 0 10px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  td { padding: 8px 8px 8px 0; border-top: 1px solid var(--rand); vertical-align: top; }
+  td:first-child { width: 34px; }
+  td:nth-child(2) { font: 500 13px var(--mono); white-space: nowrap; padding-right: 14px; }
+  td:last-child { color: var(--stil); }
+
+  /* oefenen */
+  .oefen { display: grid; grid-template-columns: 1fr 280px; gap: 24px; align-items: start; }
+  .oefen .scherm { font-size: 14px; }
+  .oefen pre.doc { max-height: 340px; overflow: auto; font-size: 13px; }
+  .oefen .o { cursor: pointer; }
+  .oefen .o.g:hover, .oefen .o.g.gekozen { background: var(--goed); color: #131313; }
+  .oefen .o.t:hover, .oefen .o.t.gekozen { background: var(--twijfel); color: #131313; }
+  .oefen .o.w:hover, .oefen .o.w.gekozen { background: var(--weg); color: #131313; }
+  .oefen .r { cursor: pointer; }
+  .kantlijn { background: var(--achter); border-radius: 12px; padding: 20px; display: grid; gap: 14px; }
+  .kantlijn h3 { font: 400 22px/1.15 var(--serif); margin: 0; }
+  .kantlijn p { margin: 0; color: var(--stil); font-size: 14px; }
+  .log { font: 12px/1.6 var(--mono); color: var(--stil); background: var(--paneel);
+         border-radius: 8px; padding: 10px 12px; min-height: 64px; white-space: pre-wrap; }
+  .log b { color: var(--tekst); font-weight: 500; }
+  .stapjes { display: flex; gap: 6px; }
+  .stapjes i { flex: 1; height: 3px; border-radius: 2px; background: var(--rand); }
+  .stapjes i.aan { background: var(--goed); }
+
+  /* weetjes */
+  .weetjes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 32px; }
+  .weetjes h3 { font: 600 15px var(--sans); margin: 0 0 4px; }
+  .weetjes p { margin: 0; color: var(--stil); font-size: 15px; }
+
+  .slot { padding-block: 64px 80px; border-top: 1px solid var(--rand); text-align: left;
+          display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; align-items: end; }
+  .slot h2 { margin: 0; max-width: 18ch; }
+
+  @media (max-width: 860px) {
+    .opening, .rondgang, .oefen, .tabellen { grid-template-columns: 1fr; }
+    .sectiekop { grid-template-columns: 1fr; gap: 6px; }
+    .oog { padding-top: 0; }
+    .inspring { margin-left: 0; }
+    .drie, .weetjes { grid-template-columns: 1fr; }
+    .opening { padding-block: 40px; gap: 32px; }
+  }
+  @media (max-width: 620px) {
+    .vakken { grid-template-columns: 1fr; }
+    .vakken > div { border-left: 0; }
+    .vakken > .kolkop:not(.leeg) { display: none; }
+    .vakken > .leeg { display: none; }
+    .vakken .cel::before { content: attr(data-kop); display: block; font: 600 11px var(--sans);
+       letter-spacing: .1em; text-transform: uppercase; color: var(--stil); margin-bottom: 4px; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .knop { transition: transform .15s ease; }
+    .knop:hover { transform: translateY(-1px); }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="balk">
+  <div class="merkteken">Keuring <span>rondleiding voor beoordelaars</span></div>
+  <a class="knop start" href="/">Begin met keuren</a>
+</header>
+
+<div class="opening">
+  <div>
+    <h1>Een taalmodel wordt wat het leest. <em>Jij</em> kijkt wat erin gaat.</h1>
+    <p class="lead">Boterham is een Nederlands taalmodel dat alleen leert van tekst die
+      vrij te gebruiken is: wetten, Kamerstukken, Wikipedia, open lesmateriaal. Filters
+      halen er al veel rommel uit, maar <b>een filter ziet alleen de fouten waar het op
+      gebouwd is</b>. Daarom kijken mensen mee. Jouw oordeel wordt per bron opgeteld tot
+      een afkeurpercentage, en dat bepaalt welk filter als eerste beter moet.</p>
+    <div class="acties">
+      <a class="knop start" href="/">Begin met keuren</a>
+      <a class="knop stil" href="#oefenen">Eerst oefenen</a>
+    </div>
+  </div>
+
+  <div class="scherm" aria-label="Voorbeeld van het keuringsscherm">
+    <div class="sk"><b>Keuring</b><span>sanne: 41 geoordeeld</span><span>33 goed / 5 twijfel / 3 weg</span></div>
+    <div class="body">
+      <div class="merken"><span class="m vak">finetuning</span><span class="m">Nederlands</span><span class="m bron">wikifeit</span><span class="m">wikipedia</span><span class="m">216 tekens</span></div>
+      <div class="veldnaam">Wat het model te lezen krijgt</div>
+      <pre class="doc">&lt;|gebruiker|&gt;
+Goedemorgen, wie is Geeraard Van Den Daele eigenlijk?
+&lt;|boterham|&gt;</pre>
+      <div class="veldnaam">Wat het model leert antwoorden</div>
+      <pre class="doc">Geeraard Léonce (Gerard) Van den Daele (Kortrijk, 21 juli 1908 – Gent, 1 oktober 1984) was een Belgisch politicus voor de CVP.&lt;|einde|&gt;</pre>
+    </div>
+    <div class="voet">
+      <div class="redenrij"><span class="r"><kbd>q</kbd>niet-in-tekst</span><span class="r aan"><kbd>w</kbd>antwoord-fout</span><span class="r"><kbd>e</kbd>vraag-onzin</span></div>
+      <div class="oordelen"><span class="o g">1 goed</span><span class="o t">2 twijfel</span><span class="o w">3 weg</span></div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="sectiekop">
+    <div class="oog">wat je te zien krijgt</div>
+    <div>
+      <h2>Vier soorten tekst, om de beurt</h2>
+      <p>Het model leert in twee rondes. Eerst leest het heel veel gewone tekst
+        (pretraining), daarna oefent het met vragen en antwoorden (finetuning). Allebei
+        in het Nederlands en in het Engels. Het scherm wisselt ze af, zodat je van alles
+        wat ziet.</p>
+    </div>
+  </div>
+  <div class="vakken">
+    <div class="kolkop leeg"></div>
+    <div class="kolkop">Nederlands</div>
+    <div class="kolkop">Engels</div>
+
+    <div class="rijkop"><h3>Pretraining</h3><p>Eén document. Lees of het nette, lopende tekst is.</p></div>
+    <div class="cel" data-kop="Nederlands"><p>Kamerstukken, rechtspraak, wetten, Wikipedia, het Belgisch Staatsblad, open lesmateriaal.</p><small>let op: kopteksten, menu's, verhaspelde letters</small></div>
+    <div class="cel" data-kop="Engels"><p>Engelse Wikipedia, open-access boeken, wetenschappelijke artikelen, oude romans.</p><small>let op: of het echt Engels is, en leesbaar</small></div>
+
+    <div class="rijkop"><h3>Finetuning</h3><p>Een vraag en het antwoord dat het model moet leren geven.</p></div>
+    <div class="cel" data-kop="Nederlands"><p>Leesvragen bij een tekst, sommen, meerkeuze, samenvattingen van vonnissen, en vragen waarop het eerlijk "ik weet het niet" moet zeggen.</p><small>let op: klopt het antwoord, en staat het in de tekst</small></div>
+    <div class="cel" data-kop="Engels"><p>Rekenopgaven met uitwerking, gesprekken, vertalingen tussen Nederlands en Engels.</p><small>let op: klopt de som, klopt de vertaling</small></div>
+  </div>
+</section>
+
+<section>
+  <div class="sectiekop">
+    <div class="oog">het scherm</div>
+    <div>
+      <h2>Een rondgang langs het scherm</h2>
+      <p>Je ziet steeds één item. Oordeel, en het volgende staat er meteen.</p>
+    </div>
+  </div>
+  <div class="rondgang">
+    <div class="speld">
+      <div class="scherm">
+        <div class="sk"><b>Keuring</b><span>sanne: 42 geoordeeld</span><span>34 goed / 5 twijfel / 3 weg</span></div>
+        <div class="body">
+          <div class="merken"><span class="m vak">pretraining</span><span class="m">Engels</span><span class="m bron">wikinews_en</span><span class="m">cc-by-2.5</span><span class="m">1.157 tekens</span></div>
+          <pre class="doc">Trial of alleged Brazilian "chainsaw massacre" deputy begins
+
+The trial of the former Brazilian deputy Hildebrando Pascoal was scheduled to began on March 8 at 8:30 AM in Brasília. However the trial began about an hour later, because Pascoal needed to talk to his lawyer.
+
+Pascoal has been in jail for about 6 years.
+
+Sources</pre>
+        </div>
+        <div class="voet">
+          <div class="redenrij"><span class="r aan"><kbd>q</kbd>kopregel</span><span class="r"><kbd>w</kbd>navigatie</span><span class="r"><kbd>d</kbd>leeg</span></div>
+          <div class="oordelen"><span class="o g">1 goed</span><span class="o t">2 twijfel</span><span class="o w">3 weg</span></div>
+        </div>
+      </div>
+      <span class="pin" style="top:-10px; left:88px">1</span>
+      <span class="pin" style="top:36px; left:-10px">2</span>
+      <span class="pin" style="top:130px; right:-10px">3</span>
+      <span class="pin" style="bottom:22px; left:-10px">4</span>
+      <span class="pin" style="bottom:22px; right:-10px">5</span>
+    </div>
+    <ol class="uitleg">
+      <li><div><b>Je teller</b><span>Hoeveel jij hebt geoordeeld, en hoe dat verdeeld is. Iedereen heeft een eigen teller op naam.</span></div></li>
+      <li><div><b>De labels</b><span>Paars zegt of het pretraining of finetuning is, geel uit welke bron of taak het komt. Daarnaast de taal, de licentie en de lengte.</span></div></li>
+      <li><div><b>De hele tekst</b><span>Er wordt niets afgekapt, dus een lang document is echt lang. Scroll door tot "einde van het document": juist onderaan staan vaak voetteksten en rommel. Dit voorbeeld is voor de uitleg ingekort, en het losse woord "Sources" aan het eind is zo'n restje.</span></div></li>
+      <li><div><b>Redenen, als het niet goed is</b><span>Klik een of meer redenen aan, of druk de letter. Bij "goed" hoeft er geen reden bij.</span></div></li>
+      <li><div><b>Je oordeel</b><span>Goed, twijfel of weg. Klikken of 1, 2, 3. Daarmee gaat het oordeel meteen weg en komt het volgende item.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="sectiekop">
+    <div class="oog">oordelen</div>
+    <div>
+      <h2>Goed, twijfel of weg</h2>
+      <p>De vraag is steeds dezelfde: <b style="color:var(--tekst);font-weight:500">zou je willen dat het model precies dit leert?</b> Of het onderwerp je interesseert doet er niet toe.</p>
+    </div>
+  </div>
+  <div class="drie">
+    <div class="oordeelkaart g">
+      <h3><span class="toets">1</span>goed</h3>
+      <p>Leesbare tekst of een kloppend antwoord. Mag zo in de training.</p>
+      <ul><li>saai of ambtelijk is prima</li><li>een kleine typefout mag</li><li>ouderwets maar correct Nederlands mag</li></ul>
+    </div>
+    <div class="oordeelkaart t">
+      <h3><span class="toets">2</span>twijfel</h3>
+      <p>Grotendeels in orde, maar er zit iets in dat je niet zeker weet.</p>
+      <ul><li>een stukje menu of kopregel in verder goede tekst</li><li>antwoord klopt waarschijnlijk, maar je kunt het niet nagaan</li></ul>
+    </div>
+    <div class="oordeelkaart w">
+      <h3><span class="toets">3</span>weg</h3>
+      <p>Dit zou het model iets verkeerds leren, of het is geen tekst.</p>
+      <ul><li>fout antwoord, of een som die niet klopt</li><li>verhaspelde letters, lege tabellen, formulieren</li><li>een naam of adres dat weg had gemoeten</li></ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sectiekop">
+    <div class="oog">redenen</div>
+    <div>
+      <h2>Welke letter bij welke fout</h2>
+      <p>De knoppen onderaan passen zich aan het soort item aan. Houd je muis boven een knop voor deze uitleg.</p>
+    </div>
+  </div>
+  <div class="tabellen">
+    <div class="tabel">
+      <h3>Pretraining: een document</h3>
+      <table>
+        <tr><td><span class="toets">q</span></td><td>kopregel</td><td>kop- of voettekst van de bron staat er nog in</td></tr>
+        <tr><td><span class="toets">w</span></td><td>navigatie</td><td>menu, kruimelpad, cookiemelding of knoptekst</td></tr>
+        <tr><td><span class="toets">e</span></td><td>sjabloon</td><td>invulformulier waarvan alleen de getallen verschillen</td></tr>
+        <tr><td><span class="toets">r</span></td><td>ocr</td><td>letterherkenning verhaspeld, losse letters, rare spaties</td></tr>
+        <tr><td><span class="toets">t</span></td><td>opmaak</td><td>tabel of lijst plat geslagen tot onleesbare tekst</td></tr>
+        <tr><td><span class="toets">y</span></td><td>taal</td><td>niet de taal die erboven staat, of half vertaald</td></tr>
+        <tr><td><span class="toets">a</span></td><td>pii</td><td>naam, adres of nummer dat weggehaald had moeten worden</td></tr>
+        <tr><td><span class="toets">s</span></td><td>dubbel</td><td>vrijwel gelijk aan iets dat je net gezien hebt</td></tr>
+        <tr><td><span class="toets">d</span></td><td>leeg</td><td>te kort of zonder inhoud</td></tr>
+        <tr><td><span class="toets">f</span></td><td>spelling</td><td>spelling van voor 1947, of anderszins verouderd</td></tr>
+      </table>
+    </div>
+    <div class="tabel">
+      <h3>Finetuning: vraag en antwoord</h3>
+      <table>
+        <tr><td><span class="toets">q</span></td><td>niet-in-tekst</td><td>antwoord staat niet in de meegegeven tekst</td></tr>
+        <tr><td><span class="toets">w</span></td><td>antwoord-fout</td><td>antwoord is inhoudelijk onjuist</td></tr>
+        <tr><td><span class="toets">e</span></td><td>vraag-onzin</td><td>de vraag slaat nergens op of is onbeantwoordbaar</td></tr>
+        <tr><td><span class="toets">r</span></td><td>te-makkelijk</td><td>antwoord is uit de vraag zelf af te lezen</td></tr>
+        <tr><td><span class="toets">t</span></td><td>vorm</td><td>antwoord volgt de gevraagde vorm niet</td></tr>
+        <tr><td><span class="toets">y</span></td><td>denkstap</td><td>het denkblok klopt niet of hoort er niet</td></tr>
+        <tr><td><span class="toets">a</span></td><td>onthouding</td><td>zegt onterecht dat het iets niet weet</td></tr>
+        <tr><td><span class="toets">s</span></td><td>moest-zwijgen</td><td>geeft een antwoord terwijl het niet kon weten</td></tr>
+        <tr><td><span class="toets">d</span></td><td>rommel</td><td>brontekst is onleesbaar, dus de taak deugt ook niet</td></tr>
+        <tr><td><span class="toets">f</span></td><td>dubbel</td><td>vrijwel gelijk aan iets dat je net gezien hebt</td></tr>
+      </table>
+    </div>
+  </div>
+  <p class="inspring" style="color:var(--stil); font-size:15px; max-width:62ch; margin-top:24px">
+    Tekens als <code style="font-family:var(--mono);color:var(--tekst)">&lt;|gebruiker|&gt;</code>,
+    <code style="font-family:var(--mono);color:var(--tekst)">&lt;|denken|&gt;</code> en
+    <code style="font-family:var(--mono);color:var(--tekst)">&lt;|einde|&gt;</code> horen erbij.
+    Ze vertellen het model wie er praat en waar het nadenkt. Die hoef je niet af te keuren.</p>
+</section>
+
+<section id="oefenen">
+  <div class="sectiekop">
+    <div class="oog">oefenen</div>
+    <div>
+      <h2>Probeer het met vier echte voorbeelden</h2>
+      <p>Dit zijn items uit de keuring zelf. Wat je hier kiest wordt nergens opgeslagen, dus je kunt rustig uitproberen hoe de toetsen werken.</p>
+    </div>
+  </div>
+  <div class="oefen">
+    <div class="scherm">
+      <div class="sk"><b>Keuring</b><span id="oefen-teller">oefenen: 0 van 4</span></div>
+      <div class="body">
+        <div class="merken" id="oefen-merken"></div>
+        <div id="oefen-velden"></div>
+      </div>
+      <div class="voet">
+        <div class="redenrij" id="oefen-redenen"></div>
+        <div class="oordelen">
+          <button class="o g" type="button" data-oordeel="goed">1 goed</button>
+          <button class="o t" type="button" data-oordeel="twijfel">2 twijfel</button>
+          <button class="o w" type="button" data-oordeel="weg">3 weg</button>
+        </div>
+      </div>
+    </div>
+    <aside class="kantlijn">
+      <div class="stapjes" id="oefen-stapjes"><i></i><i></i><i></i><i></i></div>
+      <h3 id="oefen-vraag"></h3>
+      <p id="oefen-hint"></p>
+      <div class="log" id="oefen-log" aria-live="polite">Wat je kiest verschijnt hier, zoals het in het bestand komt te staan.</div>
+    </aside>
+  </div>
+</section>
+
+<section>
+  <div class="sectiekop">
+    <div class="oog">goed om te weten</div>
+    <div><h2>Voor je begint</h2></div>
+  </div>
+  <div class="weetjes">
+    <div><h3>Je naam</h3><p>Bij de eerste keer vraagt de pagina je voornaam. Die staat bij je oordelen en wordt in je browser onthouden.</p></div>
+    <div><h3>Het houdt niet op</h3><p>Er komen steeds nieuwe teksten bij. Stop wanneer je wilt; alles wat je al gedaan hebt is bewaard.</p></div>
+    <div><h3>Vergist? Druk u</h3><p>Met <span class="toets">u</span> neem je je laatste oordeel terug en krijg je dat item opnieuw te zien.</p></div>
+    <div><h3>Je ziet wat anderen zien</h3><p>Iedereen krijgt dezelfde volgorde. Zo is te meten hoe vaak jullie het eens zijn, en dat maakt de uitkomst geloofwaardig. Overleg dus niet: kijk zelf.</p></div>
+    <div><h3>Twijfel mag</h3><p>Liever eerlijk twijfel dan een gok. Weet je bij een antwoord echt niet of het klopt, kies dan twijfel.</p></div>
+    <div><h3>Op je telefoon</h3><p>Werkt ook, dan tik je de knoppen onderaan in plaats van toetsen te drukken.</p></div>
+  </div>
+</section>
+
+<footer class="slot">
+  <h2>Klaar? Het eerste item staat al klaar.</h2>
+  <a class="knop start" href="/">Begin met keuren</a>
+</footer>
+
+</div>
+
+<script>
+// Op de keuringsserver gaat de knop naar het keuringsscherm, met de code uit de
+// link erbij. Elders (bijvoorbeeld als losse pagina gedeeld) is er geen scherm
+// om naartoe te gaan.
+(function () {
+  const opServer = location.pathname === "/uitleg";
+  document.querySelectorAll(".start").forEach(a => {
+    if (opServer) a.href = "/" + location.search;
+    else a.hidden = true;
+  });
+  if (!opServer) {
+    const slot = document.querySelector(".slot h2");
+    slot.textContent = "Open de link die je gekregen hebt, dan staat het eerste item klaar.";
+  }
+})();
+
+const REDENEN = {
+  corpus: [["q","kopregel"],["w","navigatie"],["e","sjabloon"],["r","ocr"],["t","opmaak"],
+           ["y","taal"],["a","pii"],["s","dubbel"],["d","leeg"],["f","spelling"]],
+  instructie: [["q","niet-in-tekst"],["w","antwoord-fout"],["e","vraag-onzin"],["r","te-makkelijk"],
+               ["t","vorm"],["y","denkstap"],["a","onthouding"],["s","moest-zwijgen"],["d","rommel"],["f","dubbel"]],
+};
+
+const VOORBEELDEN = [
+  { soort: "instructie", merken: ["finetuning", "Engels", "som", "gsm8k", "651 tekens"],
+    prompt: "<|gebruiker|>\nSolve the following problem. End with the final number.\n\nHenley bought 300 candies and shared them with her two brothers. However, they realized 40% of them were sour, and they had to separate those out. If they then shared the good candies equally, how many candies did each get?\n<|boterham|>\n",
+    antwoord: "<|denken|>\nIf the number of candies was 300, and 40% percent were sour, then there were 40/100*300 =120 sour candies.\nThe number of good candies was 300-120=180\nThe number of people who received candy is Henley, 1+ 2 brothers = 3 people\nif they divided the good candies equally, each person got 180/3 = 60 candies.\n<|einde_denken|>\n60<|einde|>",
+    vraag: "Klopt de som?",
+    hint: "Reken het even na. Een fout in de uitwerking leert het model verkeerd rekenen, ook als het eindgetal toevallig goed is." },
+  { soort: "instructie", merken: ["finetuning", "Nederlands", "onbegrepen", "gegenereerd", "92 tekens"],
+    prompt: "<|gebruiker|>\nfveq acn\n<|boterham|>\n",
+    antwoord: "Dat is me niet duidelijk. Kun je het uitleggen?<|einde|>",
+    vraag: "Onzin als vraag: is dat fout?",
+    hint: "Niet per se. Deze taak leert het model juist om door te vragen als iemand iets onbegrijpelijks typt. Kijk dus of het antwoord past bij wat er gevraagd is." },
+  { soort: "corpus", merken: ["pretraining", "Engels", "wikinews_en", "cc-by-2.5", "1.157 tekens"],
+    tekst: "Trial of alleged Brazilian \"chainsaw massacre\" deputy begins\n\nThe trial of the former Brazilian deputy Hildebrando Pascoal was scheduled to began on March 8 at 8:30 AM in Brasília. However the trial began about an hour later, because Pascoal needed to talk to his lawyer.\n\nPascoal, the former police officer Reginaldo Rocha de Souza and the alleged drug dealer Alexandre Alves da Silva are in trial because they are accused of murdering the police officer Walter Ayala in September 1997.\n\nThere are several other serious accusations against Pascoal, including: dealing with the drug cartel, leading death squads, robbery and political corruption.\n\nThe case was widely discussed in Brazil because a witness (whose identity could not be revealed since its life was in danger) said that Pascoal personally cut off the arms and legs of a man with a chainsaw. Another one told Pascoal killed at least 60 people.\n\nPascoal says he is innocent and that all the accusations were forged by his enemies: the former Court President of Acre, Jersino José da Silva and the Federal Prosecutor, Luiz Francisco de Souza.\n\nPascoal has been in jail for about 6 years.\n\nSources",
+    vraag: "Kijk naar het einde.",
+    hint: "Het artikel zelf is nette tekst. Maar het laatste woord is een losgeraakte kop van de webpagina. Dat is een klein restje: twijfel met de reden kopregel is hier een redelijk oordeel." },
+  { soort: "instructie", merken: ["finetuning", "Nederlands", "wikifeit", "wikipedia", "216 tekens"],
+    prompt: "<|gebruiker|>\nGoedemorgen, wie is Geeraard Van Den Daele eigenlijk?\n<|boterham|>\n",
+    antwoord: "Geeraard Léonce (Gerard) Van den Daele (Kortrijk, 21 juli 1908 – Gent, 1 oktober 1984) was een Belgisch politicus voor de CVP.<|einde|>",
+    vraag: "Is dit een goed antwoord?",
+    hint: "Het antwoord komt uit Wikipedia en beantwoordt de vraag. Dat je de persoon niet kent maakt het niet fout. Alleen als je zeker weet dat iets niet klopt is het antwoord-fout." },
+];
+
+let stap = 0, gekozen = new Set();
+const $ = id => document.getElementById(id);
+
+function veld(kop, inhoud) {
+  const w = document.createElement("div");
+  const k = document.createElement("div"); k.className = "veldnaam"; k.textContent = kop;
+  const p = document.createElement("pre"); p.className = "doc"; p.textContent = inhoud;
+  w.append(k, p); return w;
+}
+
+function teken() {
+  const v = VOORBEELDEN[stap % VOORBEELDEN.length];
+  $("oefen-teller").textContent = "oefenen: " + (stap % 4 + 1) + " van 4";
+  $("oefen-merken").innerHTML = "";
+  v.merken.forEach((t, i) => {
+    const s = document.createElement("span");
+    s.className = "m" + (i === 0 ? " vak" : i === 2 ? " bron" : "");
+    s.textContent = t; $("oefen-merken").append(s);
+  });
+  const velden = $("oefen-velden"); velden.innerHTML = "";
+  if (v.soort === "corpus") velden.append(veld("Het document", v.tekst));
+  else velden.append(veld("Wat het model te lezen krijgt", v.prompt),
+                     veld("Wat het model leert antwoorden", v.antwoord));
+  $("oefen-vraag").textContent = v.vraag;
+  $("oefen-hint").textContent = v.hint;
+  document.querySelectorAll("#oefen-stapjes i").forEach((el, i) =>
+    el.classList.toggle("aan", i <= stap % 4));
+  tekenRedenen();
+}
+
+function tekenRedenen() {
+  const v = VOORBEELDEN[stap % VOORBEELDEN.length];
+  const rij = $("oefen-redenen"); rij.innerHTML = "";
+  REDENEN[v.soort].forEach(([toets, naam]) => {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "r" + (gekozen.has(naam) ? " aan" : "");
+    b.innerHTML = "<kbd>" + toets + "</kbd>" + naam;
+    b.onclick = () => wissel(naam);
+    rij.append(b);
+  });
+}
+
+function wissel(naam) {
+  gekozen.has(naam) ? gekozen.delete(naam) : gekozen.add(naam);
+  tekenRedenen();
+}
+
+function oordeel(welk) {
+  const v = VOORBEELDEN[stap % VOORBEELDEN.length];
+  const r = [...gekozen];
+  $("oefen-log").innerHTML = "<b>" + welk + "</b>  " + v.merken[0] + "/" +
+    (v.merken[1] === "Engels" ? "en" : "nl") + "/" + v.merken[2] +
+    (r.length ? "\nredenen: " + r.join(", ") : "\ngeen reden") +
+    "\n\nVolgende voorbeeld staat klaar.";
+  gekozen = new Set(); stap++; teken();
+}
+
+document.querySelectorAll("#oefenen [data-oordeel]").forEach(b =>
+  b.addEventListener("click", () => oordeel(b.dataset.oordeel)));
+
+// Toetsen alleen als het oefenblok in beeld is, anders scrolt 1/2/3 niet mee.
+let inBeeld = false;
+new IntersectionObserver(e => { inBeeld = e[0].isIntersecting; }, {threshold: .3})
+  .observe($("oefenen"));
+document.addEventListener("keydown", e => {
+  if (!inBeeld || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.key === "1") oordeel("goed");
+  else if (e.key === "2") oordeel("twijfel");
+  else if (e.key === "3") oordeel("weg");
+  else {
+    const v = VOORBEELDEN[stap % VOORBEELDEN.length];
+    const r = REDENEN[v.soort].find(x => x[0] === e.key);
+    if (r) wissel(r[1]);
+  }
+});
+teken();
+</script>
+</body>
+</html>

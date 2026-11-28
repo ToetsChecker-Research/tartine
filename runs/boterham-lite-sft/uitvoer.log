@@ -1,0 +1,22 @@
+﻿
+======================================================================
+BOTERHAM FINETUNING  |  boterham-lite-sft
+======================================================================
+  hardware   : NVIDIA GeForce RTX 4060 Laptop GPU | torch.bfloat16
+  basis      : runs\boterham-lite\beste.pt | stap 3,250 | val-loss 2.4995
+  model      : 100.1M params
+  data       : uit cache (getokend-2048.npz)
+  voorbeelden: 35,566 train / 725 val   extractief=17,687  onthouding=11,724  samenvatten=6,155
+  tokens     : 14.2M totaal, waarvan 0.58M antwoord (4.1% telt mee voor de loss)
+  batches    : 9,172 micro-batches per epoch van 2048 tokens, 7.5% padding
+  budget     : 3 epochs = 859 optimizerstappen van 32 micro-batches
+  lr         : 5.0e-05 met cosine tot 2.5e-06, warmup 25 stappen
+  slaapstand : geblokkeerd zolang deze run draait
+
+  vooraf     : val-loss 3.5247   extractief=4.369  onthouding=6.204  samenvatten=2.843
+
+   stap     loss      val        lr     tok/s    VRAM  voortgang
+----------------------------------------------------------------------
+     10   3.0830      nan  2.00e-05     5,778    7.0G       1.2%
+     20   1.9383      nan  4.00e-05     4,952    7.0G       2.3%
+     30   1.3948      nan  5.00e-05     5,824    7.0G       3.5%

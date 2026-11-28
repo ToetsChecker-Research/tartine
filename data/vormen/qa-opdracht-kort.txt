@@ -1,0 +1,20 @@
+# Kernopdrachten bij een leesvraag die om een kort antwoord vragen.
+#
+# Alleen getrokken als het doelantwoord ook echt kort is; de grens staat als
+# KORT_ANTWOORD_TEKENS in src/prompt.py. Ze stonden tot 20-08-2026 in
+# qa-opdracht.txt en kwamen dus ook boven antwoorden van vierhonderd tekens.
+#
+# "in maximaal 3 woorden" verwees daar bovendien naar "de bovenstaande tekst"
+# terwijl de tekst eronder komt te staan. Dat is hier rechtgezet.
+#
+# Elke regel moet op zichzelf een volledige opdracht zijn. De tekst en de vraag
+# komen eronder te staan, dus verwijs met "hieronder".
+#
+# Regels: `#` is commentaar, lege regels tellen niet mee, en `(geen)` betekent
+# een lege waarde. Herhaling is gewicht: staat een regel er twee keer in, dan
+# wordt hij twee keer zo vaak getrokken.
+
+Beantwoord de vraag over de tekst hieronder in maximaal 3 woorden.
+Antwoord kort en uitsluitend met wat er in de tekst staat.
+Geef het antwoord in een paar woorden, en alleen uit de tekst hieronder.
+Zoek het antwoord in de tekst hieronder en geef het kort terug.

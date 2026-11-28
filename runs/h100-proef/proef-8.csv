@@ -1,0 +1,2 @@
+stap,tokens,train_loss,val_loss,lr,tokens_per_sec,vram_gb,seconden
+10,163840,9.91644,nan,1.1999999999999999e-05,17460,28.55,9

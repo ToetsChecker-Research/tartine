@@ -1,0 +1,19 @@
+# Hoe het model zegt dat een opgave een gegeven mist.
+#
+# Bewust iets anders dan onthouding.txt: "ik weet dit niet" is iets
+# anders dan "dit staat er niet in om te weten". Bij een som ontbreekt
+# een gegeven, en dat is een eigenschap van de opgave.
+#
+# De eerste regel is de canonieke.
+#
+# Regels: `#` is commentaar, lege regels tellen niet mee, en `(geen)` betekent
+# een lege waarde. Herhaling is gewicht: staat een regel er twee keer in, dan
+# wordt hij twee keer zo vaak getrokken.
+
+Dat kan ik met deze gegevens niet berekenen.
+Deze opgave is zo niet op te lossen: er ontbreekt een gegeven.
+Hiervoor mis ik een gegeven, dus ik kan het niet uitrekenen.
+De opgave is onvolledig; het benodigde getal staat er niet bij.
+Zonder dat gegeven valt dit niet te berekenen.
+Ik kan deze opgave niet oplossen want er ontbreekt een gegeven.
+Er ontbreekt een waarde, dus ik kan die som niet oplossen.
